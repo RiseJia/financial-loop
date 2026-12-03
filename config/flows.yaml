@@ -1,0 +1,44 @@
+# 资金流向代理配置（finloop flows）
+# groups：按资产类别分组的 ETF（用 ETF 而非指数：指数没有成交量）。
+# leverage_pairs：[多头杠杆, 空头杠杆, 含义]——投机温度计。
+# weekly：输出近 6 周逐周代理的标的。
+# 注意：这些都是价量**代理**，真实申赎流量见调研报告引用与 docs/flows.md。
+
+groups:
+  宽基与区域:
+    - {symbol: SPY, name: 标普500}
+    - {symbol: QQQ, name: 纳指100}
+    - {symbol: IWM, name: 罗素2000}
+    - {symbol: EFA, name: 发达市场(非美)}
+    - {symbol: EEM, name: 新兴市场}
+  AI/半导体/软件:
+    - {symbol: SMH, name: 半导体(VanEck)}
+    - {symbol: SOXX, name: 半导体(iShares)}
+    - {symbol: IGV, name: 软件}
+  板块:
+    - {symbol: XLK, name: 科技}
+    - {symbol: XLC, name: 通信服务}
+    - {symbol: XLY, name: 可选消费}
+    - {symbol: XLF, name: 金融}
+    - {symbol: XLI, name: 工业}
+    - {symbol: XLE, name: 能源}
+    - {symbol: XLV, name: 医疗}
+    - {symbol: XLP, name: 必需消费}
+    - {symbol: XLU, name: 公用事业}
+  债券与现金:
+    - {symbol: TLT, name: 20年+国债}
+    - {symbol: IEF, name: 7-10年国债}
+    - {symbol: SGOV, name: 0-3月国债(现金替代), accrual: true}
+    - {symbol: HYG, name: 高收益债}
+    - {symbol: LQD, name: 投资级债}
+  商品与加密:
+    - {symbol: GLD, name: 黄金}
+    - {symbol: SLV, name: 白银}
+    - {symbol: USO, name: 原油}
+    - {symbol: IBIT, name: 比特币现货}
+
+leverage_pairs:
+  - [SOXL, SOXS, 3倍半导体（AI投机温度）]
+  - [TQQQ, SQQQ, 3倍纳指（成长投机温度）]
+
+weekly: [SMH, QQQ, SPY, GLD, TLT, IBIT]

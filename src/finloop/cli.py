@@ -8,6 +8,7 @@
   筛选与分析
     finloop screen --tier X         产业链需求vs估值横截面打分
     finloop analyze TICKER          个股完整分析报告
+    finloop flows [--since DATE]    资金流向代理（价量；真实流量见调研引用）
     finloop macro                   多资产总览（股指/利率/美元/黄金/原油/加密+相对强弱+风险偏好）
     finloop watchlist               自选股行情快照
   策略与信号
@@ -363,6 +364,23 @@ def cmd_dca(args):
         print(md)
 
 
+def cmd_flows(args):
+    """资金流向代理：成交额强度 + CMF/净上涨量方向 + 杠杆温度计 + 逐周时间线。"""
+    from .flows import build_flows_report
+    from .config import reports_dir
+    import datetime as dt
+
+    md = build_flows_report(since=args.since)
+    if args.write:
+        out_dir = reports_dir() / "flows"
+        out_dir.mkdir(parents=True, exist_ok=True)
+        path = out_dir / f"{dt.date.today().isoformat()}.md"
+        path.write_text(md, encoding="utf-8")
+        print(f"资金流向代理已写入：{path}")
+    else:
+        print(md)
+
+
 def cmd_watchlist(args):
     from .config import load_watchlist
     from .data import get_last_quote
@@ -471,6 +489,11 @@ def main(argv: list[str] | None = None):
     p.add_argument("--rf", type=float, default=0.03, help="未投现金年化利率，默认 0.03")
     p.add_argument("--write", action="store_true", help="写入 reports/research/")
     p.set_defaults(func=cmd_dca)
+
+    p = sub.add_parser("flows", help="资金流向代理（价量）：成交额强度/CMF/净上涨量/杠杆温度计/逐周时间线")
+    p.add_argument("--since", default=None, help="额外输出自该日期（YYYY-MM-DD）以来的窗口统计")
+    p.add_argument("--write", action="store_true", help="写入 reports/flows/YYYY-MM-DD.md")
+    p.set_defaults(func=cmd_flows)
 
     p = sub.add_parser("watchlist", help="自选股行情快照")
     p.set_defaults(func=cmd_watchlist)

@@ -69,6 +69,7 @@ finloop portfolio
 finloop size NVDA
 
 # 查看自选股列表
+finloop flows --since 2026-10-20   # 资金流向代理（价量）：成交额强度/CMF/净上涨量/杠杆温度计/逐周时间线
 finloop macro            # 多资产总览：股指/利率/美元/黄金/原油/加密 + 相对强弱 + 风险偏好读数（--write 存档）
 finloop watchlist
 ```
@@ -100,6 +101,7 @@ tests/             # 指标与信号的单元测试（离线合成数据）
 - [docs/intraday.md](docs/intraday.md) — 日内交易决策框架
 - [docs/backtesting.md](docs/backtesting.md) — 回测原理：策略的抽象、引擎会计、四大陷阱、事件研究
 - [docs/data_quality.md](docs/data_quality.md) — 数据质量解决方案：校验管线、降级、双源对账、诚实边界
+- [docs/flows.md](docs/flows.md) — 资金流向：申赎流量 vs 仓位 vs 价量代理三层证据，为什么成交量不是资金流
 - [docs/macro.md](docs/macro.md) — 多资产总览：bp/%/点数三种口径、代理的诚实标注、相对强弱与规则化风险偏好读数
 - [docs/research_loop.md](docs/research_loop.md) — 调研循环：退出准则的设计与自动化（loop-status）
 - [docs/portfolio.md](docs/portfolio.md) — **个人投资使用手册**：上线前检查清单、操作节奏、纪律的代码强制点

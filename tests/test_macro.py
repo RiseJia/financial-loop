@@ -134,3 +134,13 @@ def test_report_falls_back_to_proxy_and_labels_it():
     assert "^VIX→VIXY" in md
     assert "无真实 VIX" in md                    # 代理不进打分
     assert "VIXY/SPY" in md and "风险偏好读数" in md
+
+
+def test_risk_score_vix_term_structure_inversion_overrides_level():
+    """VIX 18（水平看似平静）但 VIX/VIX3M = 1.05（倒挂）→ 波动率规则 -1。"""
+    base = {"SPY": _snap(), "QQQ": _snap()}
+    calm = risk_score({**base, "^VIX": _snap(level=18.0), "^VIX3M": _snap(level=20.0)}, {}, vix_is_proxy=False)
+    inv = risk_score({**base, "^VIX": _snap(level=18.0), "^VIX3M": _snap(level=17.1)}, {}, vix_is_proxy=False)
+    rule = lambda r: [x for x in r["rules"] if x[0].startswith("波动率")][0]
+    assert rule(calm)[1] == 1 and "0.90" in rule(calm)[2]
+    assert rule(inv)[1] == -1 and "倒挂" in rule(inv)[2]

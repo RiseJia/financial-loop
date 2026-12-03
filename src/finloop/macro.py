@@ -125,7 +125,8 @@ def risk_score(snaps: dict[str, dict], rs: dict[str, dict] | None = None,
     规则（每条 ±1/0，阈值写死且公开，便于反驳）：
       趋势：SPY 在 200 日线上方 +1 / 下方 -1；QQQ 同理。
       信用：HYG/IEF 比值 1 月变动 > +0.5% 为 +1，< -0.5% 为 -1（高收益债相对国债的风险偏好）。
-      波动：VIX 水平 <20 +1 / 20-30 0 / >30 -1（仅真实 VIX；代理 ETF 跳过）。
+      波动：VIX 水平 <20 +1 / 20-30 0 / >30 -1（仅真实 VIX；代理 ETF 跳过）；
+            VIX/VIX3M > 1（期限结构倒挂）时无论水平一律 -1。
       防御轮动：(XLP, XLV 均值 − SPY) 的 1 月收益差 > +2pp 为 -1（防御领涨），< -2pp 为 +1。
       美元：UUP/DXY 1 月涨幅 > +2% 为 -1（美元走强≈全球流动性收紧），其余 0。
     标签：总分 ≥3 risk-on；≤-2 risk-off；其余 mixed。
@@ -152,10 +153,21 @@ def risk_score(snaps: dict[str, dict], rs: dict[str, dict] | None = None,
         rules.append(("信用 HYG/IEF", 0, "数据不足"))
 
     vix = snaps.get("^VIX")
+    vix3m = snaps.get("^VIX3M")
     if vix and not vix_is_proxy:
         lvl = vix["level"]
         v = 1 if lvl < 20 else (-1 if lvl > 30 else 0)
-        rules.append(("波动率 VIX", v, f"VIX = {lvl:.1f}"))
+        ev = f"VIX = {lvl:.1f}"
+        # 期限结构优先于水平：VIX/VIX3M > 1（倒挂）= 近月恐慌溢价高于远月，
+        # 2026-11 两段去杠杆（11/5–6、11/17–25）都在倒挂期内；VIX 18 也可能伴随倒挂。
+        if vix3m and vix3m.get("level"):
+            ratio = lvl / vix3m["level"]
+            ev += f"，VIX/VIX3M = {ratio:.2f}"
+            if vix.get("date") and vix3m.get("date") and vix["date"] != vix3m["date"]:
+                ev += f"（日期不齐：VIX {vix['date']} vs VIX3M {vix3m['date']}）"
+            if ratio > 1.0:
+                v, ev = -1, ev + "（倒挂）"
+        rules.append(("波动率 VIX", v, ev))
     else:
         rules.append(("波动率 VIX", 0, "无真实 VIX（代理 ETF 不计分）"))
 

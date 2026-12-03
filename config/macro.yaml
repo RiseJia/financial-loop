@@ -33,6 +33,15 @@ groups:
       name: VIX
       kind: level
       proxy: {symbol: VIXY, name: VIX短期期货ETF(含展期损耗), kind: price}
+    - symbol: "^VIX3M"
+      name: VIX3M(3个月隐含波动)
+      kind: level
+    - symbol: "^VVIX"
+      name: VVIX(VIX的波动率)
+      kind: level
+    - symbol: "^MOVE"
+      name: MOVE(美债隐含波动)
+      kind: level
   商品与另类:
     - symbol: GC=F
       name: 黄金期货

@@ -1,0 +1,357 @@
+{
+ "topic": "10/20 以来的宏观与多资产复盘",
+ "summary": "2026-10-20 到 12-03 之间，路径 A 只兑现了一半，出现的是一条新路径 C：「油价回落，但经济过热，Fed 仍要加息」。油这条腿兑现了：Brent 从 10/30 约 $118 的高点，跌到 11/16 约 $92；WTI 从约 $100 跌到 $87.6。原因是霍尔木兹出口恢复到接近战前，加上 11/3 中期选举民主党拿下两院后，市场押注美伊降温。Fed 这条腿没有兑现：Q3 GDP 二次估计上修到 4.3%，10 月非农 +165K（预期约 6 万），10 月核心 CPI 月率 0.3%，Fed 10/28 按兵不动但有两票主张加息，12/8–9 会议的加息概率从约 67% 升到 77%（11/6），11 月中旬第三方报道约 89%。实际利率与美元一起走强（10Y TIPS 2.88%，DXY 创 19 个月新高），对流动性敏感、久期长的资产打击最大：比特币 -27%（11 月现货 ETF 净流出约 $5.78B）、黄金 -11%（GLD 流出）、SMH -17%。11/11 黄仁勋辞职（NVDA 一周 -19%）和 AI 融资担忧又叠加在上面，11/20 VIX 收约 35.9（盘中约 40），比特币同日触及 $57,716。资金流显示的不是投降式出逃，而是结构分化：加密与黄金 ETF 流出，但 11/20 当周美股 ETF 仍净流入约 $41B，BofA 报告过创纪录的现金流出，Hartnett 认为恐慌还不够。估值上，标普 forward PE 降到 17.7（11/5，FactSet），是 2023 年以来最低，但这主要来自 EPS 预期年内上修 33.6%；按 10Y 5.08% 算，股权风险溢价只有约 0.4–0.6pp。宏观象限从「再通胀→滞胀风险」转为「增长上行、核心通胀黏、流动性收紧」：滞胀尾部变小，长久期资产的修复还没开始。下一个分水岭是 12/4 非农、12/9 FOMC 加点阵图、12/10 CPI。",
+ "facts": [
+  {
+   "claim": "10/28 FOMC 维持联邦基金利率 3.75–4.00% 不变，投票 10–2，Cook 与 Hammack 两票异议，主张加息",
+   "value": "维持 3.75–4.00%；10–2；两票主张加息",
+   "asof": "2026-10-28",
+   "source_url": "https://admiralmarkets.com/analytics/traders-blog/warsh-press-conference-october-2026",
+   "confidence": "high"
+  },
+  {
+   "claim": "Warsh 发布会：委员会的 predominant focus 在物价稳定一侧，承认尚未实现物价稳定，未给明确前瞻指引；称政治（中期选举）没有影响决定",
+   "value": "鹰派措辞，无明确 12 月指引",
+   "asof": "2026-10-28",
+   "source_url": "https://www.wealthmanagement.com/fixed-income/fed-holds-rates-says-more-data-will-help-next-decision",
+   "confidence": "medium"
+  },
+  {
+   "claim": "Warsh 宣布从 2027 年秋季起，每年 8 次会议中有 1 次不对利率投票、专门讨论政策策略",
+   "value": "8 次会议中 1 次为策略会",
+   "asof": "2026-10-28",
+   "source_url": "https://www.newsquawk.com/headlines/fed-chair-warsh-says-decided-to-change-fomc-schedule-next-fall-and-8-meetings-is-right-number-a-year-one-meeting-will-not-have-a-vote-on-policy-rate-and-will-be-focused-on-strategy",
+   "confidence": "medium"
+  },
+  {
+   "claim": "下一次 FOMC 为 12/8–9，12/9 公布决议，附新的经济预测（SEP/点阵图）",
+   "value": "2026-12-08/09",
+   "asof": "2026-11-06",
+   "source_url": "https://foxbusiness.com/economy/us-jobs-report-october-2026",
+   "confidence": "high"
+  },
+  {
+   "claim": "CME FedWatch：12 月加息 25bp 概率从一周前约 67% 升到 76.8%（10 月非农公布后）",
+   "value": "约 67% → 76.8%",
+   "asof": "2026-11-06",
+   "source_url": "https://247wallst.com/investing/2026/11/07/odds-of-a-december-rate-hike-jump-to-77-after-a-blowout-jobs-report/",
+   "confidence": "medium"
+  },
+  {
+   "claim": "第三方报道：市场对 12 月加息定价约 89%，美元指数处于 19 个月高位，10 年期 TIPS 实际收益率 2.88%（11/19）",
+   "value": "加息概率约 89%；TIPS 10Y 2.88%",
+   "asof": "2026-11-19",
+   "source_url": "https://www.tradingnews.com/news/gold-drops-to-3871-4150-upside-target-as-central-banks-defend-the-floor",
+   "confidence": "low"
+  },
+  {
+   "claim": "10 月非农 +165K（预期约 5.9–6.5 万），失业率 4.2%→4.1%，U-6 升至 7.9%，前两月合计上修 +84K，平均时薪同比 +3.1%",
+   "value": "+165K；失业率 4.1%；时薪同比 +3.1%",
+   "asof": "2026-11-06",
+   "source_url": "https://abc13.com/story/us-employers-added-surprising-165000-jobs-october-unemployment-rate-dipped-41/20020018/",
+   "confidence": "high"
+  },
+  {
+   "claim": "10 月 CPI（约 11/10–11 公布）：总体月率 +0.4%、核心月率 +0.3%，均高于预期；因 2025 年 10 月政府停摆期间未采集价格，BLS 无法给出官方同比",
+   "value": "月率 +0.4% / 核心 +0.3%；无官方同比",
+   "asof": "2026-11-11",
+   "source_url": "https://stockanalysis.com/news/us-cpi-rises-october-2026/",
+   "confidence": "high"
+  },
+  {
+   "claim": "《纽约时报》自行估算 10 月 CPI 同比约 4.0%（9 月官方 3.7%），核心约 2.8%（9 月 2.6%）；均非 BLS 官方数",
+   "value": "约 4.0% / 核心约 2.8%（估算）",
+   "asof": "2026-11-11",
+   "source_url": "https://cbsnews.com/news/october-cpi-report-elevated-inflation",
+   "confidence": "medium"
+  },
+  {
+   "claim": "11 月 CPI 定于 12/10 公布（FOMC 决议次日）；11 月非农定于 12/4 8:30 ET 公布",
+   "value": "CPI 12/10；非农 12/4",
+   "asof": "2026-11-11",
+   "source_url": "https://news.ifyouspent.com/en/news/october-cpi-report-explained-november-2026",
+   "confidence": "medium"
+  },
+  {
+   "claim": "Q3 实际 GDP 初值年化 3.4%（10/29 发布），11/25 二次估计上修至 4.3%；三次估计排在 12/23",
+   "value": "3.4% → 4.3%",
+   "asof": "2026-11-25",
+   "source_url": "https://bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
+   "confidence": "high"
+  },
+  {
+   "claim": "9 月核心 PCE 月率 +0.3%、同比 3.1%（二手来源；与 9 月核心 CPI 同比 2.6% 的相对大小反常，需用 BEA 原文核对）",
+   "value": "月率 +0.3%，同比 3.1%",
+   "asof": "2026-10-30",
+   "source_url": "https://www.babypips.com/news/headline-us-q3-gdp-core-pce-december-fed-rate-hike-focus-2026-10-30",
+   "confidence": "low"
+  },
+  {
+   "claim": "Brent 在 10/30（周五）结算接近 $118/桶，为 4 月以来最高；油价高企与伊朗战争及海湾供应中断有关",
+   "value": "约 $118",
+   "asof": "2026-10-30",
+   "source_url": "https://engineeringnews.co.za/article/opec-keeps-december-oil-output-targets-steady-ahead-of-tougher-call-for-2027-2026-11-02",
+   "confidence": "medium"
+  },
+  {
+   "claim": "截至 11/9 的一周 Brent 下跌 16%，是新冠疫情开始以来最大单周跌幅",
+   "value": "周跌 16%",
+   "asof": "2026-11-09",
+   "source_url": "https://www.nationthailand.com/news/world/40073309",
+   "confidence": "medium"
+  },
+  {
+   "claim": "11/16 WTI 跌 3.2% 至约 $85.72、Brent 约 $92.44：经霍尔木兹的出口恢复，市场预期供应过剩；同日伊朗革命卫队称两艘油轮触雷",
+   "value": "WTI 约 $85.72；Brent 约 $92.44",
+   "asof": "2026-11-16",
+   "source_url": "https://www.nationthailand.com/news/40073582",
+   "confidence": "medium"
+  },
+  {
+   "claim": "截至 11/20 当周 WTI 有望周跌约 7%，连续第三周下跌；霍尔木兹原油运量回到接近战前水平",
+   "value": "周跌约 7%，三连跌",
+   "asof": "2026-11-20",
+   "source_url": "https://www.khaleejtimes.com/business/energy/oil-prices-third-straight-weekly-decline-strong-middle-east-export-flows",
+   "confidence": "medium"
+  },
+  {
+   "claim": "高盛 11/15 报告：预计 2027 年 Brent 均价 $88，2027 年 12 月降至 $78（供应过剩）",
+   "value": "2027 均价 $88 / 年末 $78",
+   "asof": "2026-11-15",
+   "source_url": "https://boereport.com/2026/11/15/oil-prices-fall-on-expectations-of-coming-supply-surplus/amp/",
+   "confidence": "medium"
+  },
+  {
+   "claim": "OPEC+ 11/1 会议维持 12 月产量目标不变（连续第三个月），约 200 万桶/日减产延续至 2026 年底，并通过用于设定 2027 年基准的产能评估机制；11/29 部长级会议结果本轮未查到",
+   "value": "12 月产量不变；11/29 结果未知",
+   "asof": "2026-11-01",
+   "source_url": "https://worldoil.com/news/2026/11/1/opec-subgroup-keeps-oil-production-quotas-unchanged-for-december/",
+   "confidence": "high"
+  },
+  {
+   "claim": "11/3 中期选举：据报道民主党拿下众议院与参议院；11/4 道指涨超 1,000 点，美债上涨，油价下跌（市场期待白宫在伊朗问题上降级）",
+   "value": "民主党控制两院（报道）；道指 +1,000 点以上",
+   "asof": "2026-11-04",
+   "source_url": "https://www.wsmv.com/2026/11/04/stock-futures-rise-after-democrats-take-control-congress/?outputType=amp",
+   "confidence": "medium"
+  },
+  {
+   "claim": "11/5 AI 相关股抛售抹去选举后涨幅，纳指进入调整区间，NVDA 拖累三大指数",
+   "value": "纳指进入调整（距高点 -10% 以上）",
+   "asof": "2026-11-05",
+   "source_url": "https://www.cboe.com/insights/posts/market-swims-in-a-sea-of-red",
+   "confidence": "medium"
+  },
+  {
+   "claim": "8-K 显示：NVIDIA 董事会于 11/11 接受黄仁勋辞去总裁、CEO 与董事职务，即时生效，11/12 公告；CFO Colette Kress 任临时 CEO，公司未说明原因",
+   "value": "CEO 辞职，Kress 代理",
+   "asof": "2026-11-12",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvidiaannouncesceotransiti.htm",
+   "confidence": "high"
+  },
+  {
+   "claim": "11/12 早盘 NVDA 跌近 12%，从前一周五起累计最多跌 19%，市值损失超过 $855B",
+   "value": "-12%（日内）；-19%（周内）",
+   "asof": "2026-11-12",
+   "source_url": "https://techcrunch.com/2026/11/12/nvidias-jensen-huang-resigns-chipmaker-names-cfo-colette-kress-as-interim-ceo/amp",
+   "confidence": "medium"
+  },
+  {
+   "claim": "NVDA FQ3 FY27（11/17）：营收 $115.8B（同比 +103%），高于自身指引 $108B 与一致预期约 $109B；数据中心 $107.6B；FQ4 指引 $130B±3%（含额外一周）、毛利率 71–72%、不计中国数据中心算力收入；当日收盘 $155.39",
+   "value": "营收 $115.8B；FQ4 指引 $130B",
+   "asof": "2026-11-17",
+   "source_url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/",
+   "confidence": "high"
+  },
+  {
+   "claim": "11/20（周五）VIX 收约 35.9（涨 26%，2025 年 4 月以来最高收盘），盘中约 40；当日标普 -3.70%、纳指综合 -5.28%、费城半导体跌超 8%、NVDA 约 -7%；Cboe 称这是 AI 交易平仓，走势有序，并非恐慌",
+   "value": "VIX 收约 35.9，盘中约 40",
+   "asof": "2026-11-20",
+   "source_url": "https://stockanalysis.com/news/vix-touches-40-highest-since-tariff-turmoil/",
+   "confidence": "medium"
+  },
+  {
+   "claim": "比特币 11/20 盘中最低 $57,716（2024 年 9 月以来最低），此前 24 小时多头爆仓约 $2B；10/28–11/27 累计跌 26.3%，收于略低于 $60,000",
+   "value": "低点 $57,716；跌 26.3%",
+   "asof": "2026-11-27",
+   "source_url": "https://coinstats.app/news/59727aeb01d6df283a1e53f4a2fd6dfc3ae59583cee4009db01fbe74d7dc6c79_Bitcoin-price-decline-hits-263-as-ETF-outflows-set-a-578B-November-record/",
+   "confidence": "medium"
+  },
+  {
+   "claim": "【资金流｜口径：Farside，美国现货比特币 ETF，月度净申赎，美元】11 月（截至 11/27）净流出 $5.78B，创 11 月纪录，IBIT 贡献最大；DefiLlama 口径月中为 -$3.77B，两者不可直接比较",
+   "value": "-$5.78B（11/1–11/27）",
+   "asof": "2026-11-27",
+   "source_url": "https://coinstats.app/news/59727aeb01d6df283a1e53f4a2fd6dfc3ae59583cee4009db01fbe74d7dc6c79_Bitcoin-price-decline-hits-263-as-ETF-outflows-set-a-578B-November-record/",
+   "confidence": "medium"
+  },
+  {
+   "claim": "【链上｜口径：CryptoQuant，持有 1,000–10,000 BTC 的地址】9/30–11/21 合计净增持 121,117 BTC",
+   "value": "+121,117 BTC",
+   "asof": "2026-11-21",
+   "source_url": "https://en.cryptonomist.ch/2026/11/28/bitcoin-price-decline-3/",
+   "confidence": "low"
+  },
+  {
+   "claim": "黄金在 11 月中下旬跌至 2025 年 9 月以来最低；报道归因于美元走强、实际收益率上升和 12 月加息预期；SPDR Gold（GLD）出现多年来最大单日流出",
+   "value": "一年多来最低；GLD 流出",
+   "asof": "2026-11-18",
+   "source_url": "https://news.ifyouspent.com/en/news/gold-lowest-in-over-a-year-november-2026-explained",
+   "confidence": "medium"
+  },
+  {
+   "claim": "FactSet：标普 500 forward 12M PE 为 17.7（11/5，价格 7353.73、forward EPS $415.82），低于 5 年均值 19.8 和 10 年均值 19.1，是 2023-11 以来最低；年初为 22.0；年初至今价格 +7.4%，forward EPS 预期 +33.6%",
+   "value": "17.7x",
+   "asof": "2026-11-05",
+   "source_url": "https://insight.factset.com/lowest-forward-12-month-p/e-ratio-for-the-sp-500-in-more-than-3-years",
+   "confidence": "high"
+  },
+  {
+   "claim": "二手引用 FactSet 11/13 报告：标普 forward PE 回升至 18.3，trailing PE 25.4（5 年均值 24.4）",
+   "value": "forward 18.3x；trailing 25.4x",
+   "asof": "2026-11-13",
+   "source_url": "https://www.heygotrade.com/en/news/sp-500-forward-pe-ratio-three-year-low/",
+   "confidence": "medium"
+  },
+  {
+   "claim": "【推算，非来源原数】股权风险溢价 ERP = 1/forward PE − 10Y：按 17.7x 和 10Y 5.08%（本地 yfinance 12/02）≈ 5.65% − 5.08% ≈ +0.57pp；按 18.3x ≈ +0.38pp",
+   "value": "约 +0.4 至 +0.6pp",
+   "asof": "2026-12-02",
+   "source_url": "https://insight.factset.com/lowest-forward-12-month-p/e-ratio-for-the-sp-500-in-more-than-3-years",
+   "confidence": "medium"
+  },
+  {
+   "claim": "【资金流｜口径：ICI，美国货币基金总资产，周度，美元】截至 11/11 当周总资产 $7.98T，周减 $35.7B；零售 $3.11T（-$4.40B），机构 $4.87T（-$31.3B，主要是政府型基金）",
+   "value": "$7.98T（周 -$35.7B）",
+   "asof": "2026-11-11",
+   "source_url": "https://www.ici.org/research/stats/mmf?form=MG0AV3",
+   "confidence": "medium"
+  },
+  {
+   "claim": "【资金流｜口径：BofA Flow Show（EPFR 数据），周度，美元；所属周未能确认，据摘要为 11 月中旬】现金 -$29.5B、股票 +$23.0B（ETF +$37.2B、共同基金 -$14.2B）、债券 +$19.9B、黄金 -$1.2B；日本股票 +$6.7B（2013-05 以来最大），中国股票 -$11.3B（2026-01 以来最大）",
+   "value": "现金 -$29.5B / 股票 +$23.0B / 黄金 -$1.2B",
+   "asof": "2026-11 中旬（周别未核实）",
+   "source_url": "https://www.newsquawk.com/headlines/bofas-weekly-flow-report-notes-usd-295bln-out-of-cash-usd-230bln-into-stocks-usd-199bln-into-bonds-usd-12bln-out-of-gold",
+   "confidence": "low"
+  },
+  {
+   "claim": "【资金流｜口径：BofA Flow Show（EPFR），周度，美元；周别未核实】另一份摘要：现金创纪录流出 $172.2B（部分与税务因素有关），股票 +$11.3B，其中美股 +$17.4B，欧股 -$4.7B（2024-11 以来最大流出）",
+   "value": "现金 -$172.2B（纪录）",
+   "asof": "2026-11 中旬（周别未核实）",
+   "source_url": "https://www.newsquawk.com/headlines/bofa-flow-show-",
+   "confidence": "low"
+  },
+  {
+   "claim": "【资金流｜口径：BofA（EPFR），截至 11/4 当周，Investing.com 转述】货币基金约 +$140B、股票基金约 +$89B、债券约 +$12B、加密 -$1.8B、科技基金 +$9.8B（量级可疑，可能存在小数点转述误差）",
+   "value": "MMF 约 +$140B；股票约 +$89B",
+   "asof": "2026-11-04",
+   "source_url": "https://ng.investing.com/news/stock-market-news/stocks-crypto-struggle-at-the-highs-as-bubble-in-expectations-builds-bofa-2209784",
+   "confidence": "low"
+  },
+  {
+   "claim": "BofA Hartnett 11/17：基金经理调查（FMS）显示的投资者恐惧还不够，不足以构成买点；建议未来几个月维持 risk-off",
+   "value": "恐惧不足 / 维持 risk-off",
+   "asof": "2026-11-17",
+   "source_url": "https://stocktwits.com/news-articles/markets/equity/bofa-says-ai-euphoria-is-over-after-fund-managers-cut-tech-exposure-by-most-since-2006/cNbawnMR9WF",
+   "confidence": "medium"
+  },
+  {
+   "claim": "【资金流｜口径：Trackinsight 经 ETF Central，美国上市 ETF，周度净流入，美元】截至 11/20 当周股票 ETF +$41.09B、固收 ETF +$7.66B",
+   "value": "股票 ETF +$41.09B",
+   "asof": "2026-11-20",
+   "source_url": "https://www.etfcentral.com/news/the-weekly-etf-market-monitor-november-16-20-2026",
+   "confidence": "medium"
+  },
+  {
+   "claim": "【资金流｜口径：FactSet，美国上市 ETF，月度，美元】10 月净流入 $204.2B（环比 +45%），月末 AUM $16.5T；First Trust 同月口径为 $188.1B",
+   "value": "+$204.2B（10 月）",
+   "asof": "2026-10-31",
+   "source_url": "https://insight.factset.com/u.s.-etf-monthly-summary-october-2026-results",
+   "confidence": "medium"
+  },
+  {
+   "claim": "【资金流｜口径：Benzinga，单只 ETF，一个月窗口，未注明日期】SOXX 流出 $4.68B，SMH 流入 $108M",
+   "value": "SOXX -$4.68B / SMH +$0.108B",
+   "asof": "未注明（2026 年下半年）",
+   "source_url": "https://www.benzinga.com/node/63406849",
+   "confidence": "low"
+  },
+  {
+   "claim": "10 月非农公布后，2Y 收益率升至约 4.51–4.52%，10Y 约 4.86%（与本地 yfinance 10Y 10/19 5.14%、12/02 5.08% 的路径存在冲突，需用 Treasury.gov 核对）",
+   "value": "2Y 约 4.52%；10Y 约 4.86%",
+   "asof": "2026-11-06",
+   "source_url": "https://www.webull.com/news/15883683924537344",
+   "confidence": "low"
+  },
+  {
+   "claim": "Micron 于 11/19 公告：FQ1 财报电话会定于 12/17 2:30pm MT",
+   "value": "2026-12-17",
+   "asof": "2026-11-19",
+   "source_url": "https://finviz.com/news/425476/micron-technology-to-report-fiscal-first-quarter-results-on-december-17-2026",
+   "confidence": "high"
+  },
+  {
+   "claim": "Broadcom 财报定于 12/9（周三），AI 半导体收入对照公司自己 $21.7B 的指引；截至 11 月下旬 Oracle 投资者关系网站尚未公布财报日",
+   "value": "AVGO 12/9；ORCL 未定",
+   "asof": "2026-11-28",
+   "source_url": "https://www.techi.com/marvell-broadcom-micron-december-earnings-guidance-shares-since-lumentum-deal/",
+   "confidence": "medium"
+  },
+  {
+   "claim": "【本地数据，yfinance】10/19→12/02：SPY -3.6%、QQQ -7.3%、IWM +2.1%、SMH -17.0%、DXY 101.81→104.84、10Y 5.14%→5.08%、黄金期货 -10.8%、WTI -12.9%、BTC -26.8%",
+   "value": "见 claim",
+   "asof": "2026-12-02",
+   "source_url": "finloop 本地日报 2026-12-02（yfinance）",
+   "confidence": "high"
+  }
+ ],
+ "interpretations": [
+  "【解读｜路径判定】实际兑现的是路径 C：油价回落，但经济过热，Fed 仍加息。路径 A 要三个环节同时成立，本期只成立了一个。① 油价回落：成立，Brent 从约 $118 跌到约 $92，WTI -13%。② Fed 暂停：没有成立，12 月加息概率从约 67% 升到 77–89%。③ 长久期修复：没有成立，10Y 只回落 6bp，QQQ -7%，SMH -17%。路径 B（滞胀加油价冲高）也没有兑现，因为油价跌了。驱动 Fed 的变量已经从「能源通胀」换成了「增长再加速加上核心通胀黏」：GDP 4.3%、非农 +165K、核心 CPI 月率 0.3%。",
+  "【解读｜共同因子】这一期资产表现可以用一个因子解释：实际利率和美元同时上行（TIPS 10Y 约 2.88%，DXY +3%）。按对流动性的敏感度排序，跌幅依次是 BTC -27% > SMH -17% > 黄金 -11% > QQQ -7% > SPY -4%，IWM 反而 +2%。这与上一轮「黄金对 Fed 路径比对地缘更敏感」的结论一致：伊朗局势缓和，金价没有因此上涨，反而跟着实际利率下跌。",
+  "【解读｜半导体 -17% 的拆分】三股力量叠加。(a) 治理和关键人物冲击：黄仁勋 11/11 辞职，NVDA 一周 -19%，原因未披露。(b) 财报超预期但涨幅回吐：FQ3 营收比自身指引高 $7.8B，FQ4 指引环比约 +12%，需求锚并没有失效。(c) AI 融资担忧叠加加息定价。基本面与价格背离，说明这是估值倍数和风险溢价在压缩，而不是 2018/2022 式的库存周期；它更接近上一轮提示的 2000 式「融资先断」风险。但本轮没有查到已确认的信用事件，这只能算待验证的假说。",
+  "【解读｜资金流的结构】去风险集中在高 beta 的另类资产：现货 BTC ETF 11 月 -$5.78B（Farside 口径），GLD 大额流出。宽基股票 ETF 仍在净流入（11/20 当周 +$41B，Trackinsight 口径），BofA 口径下还出现过大额现金流出。这些口径各不相同，不能相加。整体图像是「卖主题、买指数」，不是投降式出逃。Hartnett 的「恐慌不够」和 Cboe 的「VIX 涨得有序」都指向同一个结论：指数层面的情绪出清还没有发生。",
+  "【解读｜估值】标普 forward PE 17.7 看上去比 5 年均值 19.8 便宜，但便宜来自分母：EPS 预期年内上修 33.6%，主要集中在 AI 和能源。ERP 约 0.4–0.6pp，在历史上偏薄，说明现在不是估值保护区。真正需要盯的变量是盈利修正的方向（MU 12/17、AVGO 12/9、ORCL 待定），而不是 PE 本身。",
+  "【解读｜美元与利率】DXY 升 3% 有两个来源：美国增长领先叠加 Fed 仍在加息周期，带来利差；11/20 风险事件中还有避险买盘。10Y 只比 10/20 低 6bp，说明油价和中期选举带来的利多被加息预期抵消了。如果 11/6 当天 10Y 确实曾在 4.86% 附近（来源可信度低），那么月内先下后上，说明久期交易被 11 月中下旬的数据和鹰派定价打断了。",
+  "【解读｜中期选举】民主党控制国会，意味着政府分治和更强的财政监督，财政扩张的尾部风险下降，选举后美债与股票同时上涨。但效果只维持了一天，11/5 AI 股抛售就把涨幅抹掉了。对市场来说，选举是油价、伊朗这条线的催化剂，不是利率这条线的。",
+  "【解读｜宏观象限】增长：从「名义强、实际弱」转为「实际也强」（GDP 4.3%，就业反弹）。通胀：总体随能源回落，核心黏在月率 0.3%。流动性：进一步收紧（预期加息、实际利率上行、美元走强）。象限从「再通胀→滞胀风险」移到「过热加紧缩（增长驱动的紧缩）」。滞胀尾部变小，但对 AI 长久期资产来说，估值压力的来源从油价换成了实际利率。",
+  "【解读｜现金】按 NYT 估算的 10 月 CPI 约 4% 计，3M T-bill 和货币基金名义约 4%（最新值本轮未查到），实际收益仍然约等于 0。如果 12/9 加息，现金收益还会上升约 25bp。现金仓仍然合理，只是没有奖励，这一点与 10/20 的判断一致。"
+ ],
+ "implications_for_framework": [
+  "macro_regime 节点：在 A/B 之外新增路径 C「油价回落 + 增长过热 + Fed 继续加息」，并写明判定条件：油价低于 $95，且 Fed 加息或点阵图显示 2027 年仍有加息，且核心 CPI 月率 ≥0.3%。当前状态记为「A 的油价环节已兑现，Fed 环节未兑现，C 正在兑现」。",
+  "现金仓规则：原规则写的是「路径 A 确认 → 现金可降到 40–50%」。A 的确认条件需要 Fed 暂停，目前没有满足，所以不应据此下调现金仓目标。建议为路径 C 单设一档中间区间，例如 50–60%，留待 12/9 FOMC 后再判定。纪律仓按原规则继续执行，不因宏观读数暂停。",
+  "12 月「事件 → 改变判断的结果」预先承诺日历：12/4 非农（≥150K 且失业率 ≤4.1% → 12 月加息基本锁定，C 权重上调）；12/9 FOMC 加点阵图（加息且 2027 年点阵仍上移 → C/B 权重上调；按兵不动或「最后一次加息」措辞 → 恢复 A）；12/9 AVGO（AI 半导体收入对照 $21.7B 指引）；12/10 11 月 CPI（核心月率 ≥0.3% → 紧缩延续）；12/17 MU FQ1（对照上一轮 $60–63B 指引与 HBM 定价）；12/18 三巫日（按日历推算）；12/23 Q3 GDP 三次估计；ORCL 日期待定（融资与 capex 检查点）。",
+  "chip_heat 与 AI 链：价格层显著恶化（SMH 自 10/19 -17%，20 日 -12%），但基本面检查表仍是 0 项翻负，NVDA 超预期且 FQ4 指引环比约 +12%。建议把「牛市中继」置信度从 60–65% 下调到约 55%，等 AVGO 和 MU 两个检查点。NVDA 节点新增「关键人物 / 治理风险」触发器，CEO 辞职原因未披露，标为黄灯。",
+  "全局触发器「AI 融资层收缩」维持黄灯：本轮没有查到已确认的信用事件。下一轮优先补 CoreWeave CDS、ORCL 信用利差、AI 相关债券的月度发行量。",
+  "新增资金流登记表（research_state 的 flows 段）。每条记录写清数据商、窗口、单位和 as-of：BofA/EPFR 周度基金流、ICI 周度货币基金、Trackinsight/FactSet ETF 周度和月度、Farside 现货 BTC ETF 日度和月度、WGC 黄金 ETF 月度、Goldman Prime Book。规则：不同口径不相加、不横比，周别未核实的数据标为 low。",
+  "估值模块：把 ERP（1/forward PE − 10Y）和「forward EPS 年初至今修正幅度」作为固定输出。当前 ERP 约 0.4–0.6pp，且属于「E 驱动的便宜」，应标注为「盈利修正敏感」，而不是「估值保护」。",
+  "资产角色表：黄金由「方向未定」改为「Fed 路径资产」，实际利率和美元同时上行时不承担对冲功能。BTC 确认为高 beta 风险资产，对 ETF 资金流敏感，把 Farside 日度流出作为观察指标。",
+  "数据质量：10 月 CPI 因 2025 年停摆没有官方同比，macro 工具要能处理同比缺失，并改用月率年化。BEA 页面出现「lapse in appropriations」字样，需要确认是否存在新的政府停摆风险，可能影响 12 月数据发布。",
+  "数据源：WebFetch 对多数站点被网络白名单拦截（例如 portfolio-adviser.com）。2Y、3M T-bill、TIPS、DXY、HY OAS 等应通过 FRED 接入，不依赖网页搜索；这与上一轮 frontier 的 FRED 待办一致，建议提升优先级。"
+ ],
+ "open_questions": [
+  "12 月加息的最新 CME FedWatch 概率（12 月初）是多少？11/19 前后的约 89% 来自低可信度来源，需要用 CME 直接核对。",
+  "12/9 点阵图：2026 年末与 2027 年中位数会不会再上移？SEP 对 2026 年核心 PCE 的预测会怎样？",
+  "OPEC+ 11/29 部长级会议对 2027 年配额与基准做了什么决定？美伊之间是否已签正式协议，还是只是「和谈预期」？",
+  "黄仁勋辞职的真实原因（报道提到私人丑闻和间谍传闻，均未证实）是否会延伸成监管或出口管制层面的事件？",
+  "11/6 当天 10Y 是否真的回落到约 4.86%？这与本地 yfinance 路径冲突，需要用 Treasury.gov 每日收益率曲线核对；当前 2Y 与 2s10s 利差是多少？",
+  "9 月核心 PCE 同比 3.1% 高于核心 CPI 2.6%，与常态相反，需要核对 BEA 原文；10 月 PCE 什么时候发布？",
+  "BEA 页面的 lapse in appropriations 提示，是否意味着 12 月存在新的政府停摆，进而影响 12/4 非农和 12/10 CPI 的发布？",
+  "BofA Flow Show 那两份 11 月中旬报告分别属于哪一周？截至 11/18 和 11/25 的周度数据是多少？11 月 FMS 的现金比例和科技仓位具体是多少？",
+  "XLC 20 日 +9% 在 AI 链普跌中逆势走强，驱动是什么（GOOGL/META 的个股事件）？",
+  "SOXX 一个月 -$4.68B 的流出属于哪个窗口？上一轮观察到的 SOXL 杠杆散户买入，在 11/20 之后是否已平仓？"
+ ],
+ "unavailable": [
+  "CME FedWatch 12 月会议的最新（12 月初）概率：没有查到 11/19 之后的可信数据",
+  "12 月点阵图的市场或卖方预期",
+  "OPEC+ 11/29 会议结果及油价反应",
+  "10 月核心 PCE（发布日期与数值）",
+  "最新的 2Y 收益率、2s10s 利差、3 个月 T-bill 收益率（官方来源），以及货币基金 7 日收益率（Crane/VMFXX）",
+  "DXY 外部来源的点位与 11 月峰值（只有本地 yfinance 104.84 和「19 个月高位」的定性描述）",
+  "纳指 100 forward PE、Shiller CAPE 的 2026-11 数值",
+  "FactSet 11/20 版 Earnings Insight 的 forward PE（只有一份 PDF 摘要提到 17.1，日期未确认）",
+  "BofA Flow Show 截至 11/18、11/25 的周度数据（日期已核实的版本）；EPFR 原始数据；Goldman Prime Book 11 月数据",
+  "美国 ETF 11 月全月资金流（FactSet/VettaFi/ETF.com 尚未查到）；WGC 2026-11 黄金 ETF 月度流量（28.6t/$2.1B 那条的日期无法确认）",
+  "VIX 11/20 峰值的 Cboe 官方数据（收约 35.9 与盘中约 40 来自二手来源）",
+  "Oracle FQ2 财报日期",
+  "WebFetch 被会话网络白名单拦截（portfolio-adviser.com 等），无法抓取原文，全部数字来自搜索摘要"
+ ]
+}

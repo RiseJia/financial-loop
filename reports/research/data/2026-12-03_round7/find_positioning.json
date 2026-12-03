@@ -1,0 +1,228 @@
+{
+ "topic": "仓位与情绪：拥挤度与反向信号",
+ "summary": "11 月发生了两段去杠杆，都由 AI/半导体领跌：第一段在 11/5，中期选举后 VIX 单日 +70%，Cboe 看跌期权成交量创纪录；第二段在 11/13–11/20，周五 VIX 收 35.9，CNN Fear & Greed 跌到 9.7–14。VIX 期限结构两次倒挂，11/23 起回落，到 12/2 VIX 降至 18.38。情绪和波动率这一层，11 月中下旬已经到了「极度恐惧」，正在修复；系统性资金（vol-control/CTA）的机械抛售也基本做完（Nomura 估算 vol-control 卖出约 $61B，Citadel 称 11 月期权到期后短期 gamma 大量释放）。机构这一层没有出清：BofA 11 月 FMS（调查日 11/6–12）现金反而从 3.9% 降到 3.6%，仍在 BofA「现金<4% = 卖出信号」区间，只有 3% 的人预期衰退，Hartnett 维持「战术性 risk-off」。也就是说，机构是在股票内部轮动，没有提高现金（这和本地数据 IWM +2.1%、SPY -3.6% 一致）。AI/半导体的拥挤度大幅下降但还没清零：FMS「做多半导体」82%（7 月）→45%（10 月）→39%（11 月），仍是最拥挤交易；科技净超配 37%→12%，是 2006 年以来最大的单月降幅；Goldman Prime 科技多空比 1.5，为 2016 年以来最低；但有一处未注明日期的报道称对冲基金半导体净敞口仍在 5 年 98 分位。判断：大盘为「中性」（情绪已出清、机构未出清、宏观有 12 月加息约 78% 的逆风）；AI/半导体为「拥挤多头出清进行中（约六到七成），尚未到可以无条件反向」。12 月 FMS（预计 12 月中旬发布）的现金比例与拥挤度，是确认「出清是否完成」最关键的下一份数据。",
+ "facts": [
+  {
+   "claim": "BofA 11 月全球基金经理调查（FMS）现金比例从 3.9% 降到 3.6%，为 8 月以来最低；另有一处来源写 3.7%。调查日 11/6–11/12，样本 169–193 人，管理资产 $461–526B",
+   "value": "现金 3.6%（前值 3.9%）",
+   "asof": "2026-11-17（调查 11/6–11/12）",
+   "source_url": "https://www.benzinga.com/node/63390257",
+   "confidence": "medium"
+  },
+  {
+   "claim": "FMS 11 月最拥挤交易仍是「做多全球半导体」，占 39%：7 月峰值 82%，10 月 45%（上一轮报告的 10 月读数）",
+   "value": "39%（10 月 45%，7 月 82%）",
+   "asof": "2026-11-17",
+   "source_url": "https://cryptobriefing.com/bofa-fund-managers-cut-tech-allocation/",
+   "confidence": "medium"
+  },
+  {
+   "claim": "FMS 11 月科技股净超配从 37% 降到 12%，据报道是 2006 年 6 月以来最大的单月降幅，但仍是净超配，不是低配",
+   "value": "科技净超配 12%（前值 37%）",
+   "asof": "2026-11-17",
+   "source_url": "https://www.wealthprofessional.ca/investments/equity-markets/us-fund-managers-drop-tech-to-a-net-12-overweight-bofa/394053",
+   "confidence": "medium"
+  },
+  {
+   "claim": "FMS 11 月：认为企业「过度投资」的比例达纪录 38%；只有 3% 的受访者预期衰退",
+   "value": "过度投资 38%（纪录）；预期衰退 3%",
+   "asof": "2026-11-17",
+   "source_url": "https://fourweekmba.com/ai-record-38-of-fund-managers-now-say-companies-overinvest/",
+   "confidence": "medium"
+  },
+  {
+   "claim": "FMS 11 月最大尾部风险：AI 泡沫 34%，AI 超大规模云厂商信用事件 31%（有来源写 45%，疑似混入 2025 年 11 月数据）；Hartnett 维持「战术性 risk-off」，认为调查里的恐惧不够，还不足以买入",
+   "value": "AI 泡沫 34% / AI hyperscaler 信用事件 31%",
+   "asof": "2026-11-17",
+   "source_url": "https://stocktwits.com/news-articles/markets/equity/bofa-says-ai-euphoria-is-over-after-fund-managers-cut-tech-exposure-by-most-since-2006/cNbawnMR9WF",
+   "confidence": "low"
+  },
+  {
+   "claim": "AAII 散户调查（截至 11/18 当周）：看涨 33.3%，中性 24.4%，看跌 42.2%（周降 9.2pt）；看跌已连续 41 周高于历史均值 31.5%",
+   "value": "牛-熊差 ≈ -8.9pt（历史均值约 +6.5pt）",
+   "asof": "2026-11-18",
+   "source_url": "https://www.aaii.com/latest/article/571354-aaii-sentiment-survey-pessimism-backtracks",
+   "confidence": "high"
+  },
+  {
+   "claim": "AAII（截至 11/11 当周）：看涨 30.8%，中性 17.8%，看跌 51.4%；近一年看跌高点是 9/16 当周的 53.3%",
+   "value": "牛-熊差 ≈ -20.6pt",
+   "asof": "2026-11-11",
+   "source_url": "https://www.aaii.com/sentimentsurvey",
+   "confidence": "medium"
+  },
+  {
+   "claim": "CNN Fear & Greed 在 11/20（周五）跌入「极度恐惧」：一说 9.7（Kobeissi Letter），一说 14，为 3 月以来最低",
+   "value": "9.7–14（0–100 刻度）",
+   "asof": "2026-11-20",
+   "source_url": "https://247wallst.com/investing/2026/11/21/wall-streets-fear-index-just-hit-9-7-history-says-the-sp-500-could-rally-10-5-in-3-weeks/",
+   "confidence": "medium"
+  },
+  {
+   "claim": "第一次波动率尖峰：11/5（中期选举后的周四）VIX 从 16.61 升到 28.18，单日 +70%，据称是 1990 年以来第三大单日涨幅",
+   "value": "VIX 28.18（+70%）",
+   "asof": "2026-11-05",
+   "source_url": "https://www.marketindex.com.au/news/wall-street-panic-sell-off-sends-vix-up-almost-70-heres-what-usually-happens-next",
+   "confidence": "medium"
+  },
+  {
+   "claim": "11/9 Saxo 期权简报：VIX 现货 25.64，期限结构倒挂；11 月期货 22.25（比现货低 13.2%），12 月期货 21.10。ApexVol 显示 11/12 曲线已恢复向上倾斜，VIX 18.82",
+   "value": "倒挂约 11/5–11/11，11/12 回到 contango",
+   "asof": "2026-11-09 / 2026-11-12",
+   "source_url": "https://www.home.saxo/en-gb/content/articles/options/the-spike-settles-the-curve-stays-inverted---options-brief---9-november-2026-09112026",
+   "confidence": "medium"
+  },
+  {
+   "claim": "第二次尖峰：标普 500 单日 -3.70%（AI capex 担忧加 Fed 收紧预期），VIX 收 35.90；按与 Saxo 11/24 简报的交叉推算，这一天为 11/20 周五",
+   "value": "VIX 35.90",
+   "asof": "2026-11-20（日期为推算）",
+   "source_url": "https://www.equiti.com/sc-en/news/stock-market/sp-500-drops-more-than-3-percent-as-semiconductor-stocks-lead-market-selloff/",
+   "confidence": "medium"
+  },
+  {
+   "claim": "Saxo 11/24 简报（反映 11/23 收盘）：VIX 26.62，VIX3M/VIX 从 0.86 升到 0.96，即 VIX/VIX3M 约从 1.16 降到 1.04，仍倒挂但在快速走平。同日 Nvidia 宣布领导层变动（Huang 回归），纳指 +6.5%，VIX -26%",
+   "value": "VIX/VIX3M ≈ 1.04（前一交易日 ≈ 1.16）",
+   "asof": "2026-11-23",
+   "source_url": "https://www.home.saxo/en-gb/content/articles/options/one-session-flattens-the-fear-curve---options-brief---24-november-2026-24112026",
+   "confidence": "medium"
+  },
+  {
+   "claim": "Cboe 看跌期权单日成交 1,123 万张创纪录（前纪录 1,022 万张，2025-04-04）；全市场期权成交 1.12 亿张，比 10 月日均高 53%，看跌占比略超一半",
+   "value": "Put 成交 11.23M 张（纪录）",
+   "asof": "2026-11-05",
+   "source_url": "https://www.roic.ai/news/us-options-trading-hits-all-time-record-amid-market-rout-11-06-2026",
+   "confidence": "medium"
+  },
+  {
+   "claim": "MOVE 指数（ICE 美债隐含波动率）11/20 收 106.3，前值 96.0；2026 年低点为 8/14 的 69.58，9 月曾升破 100",
+   "value": "106.3",
+   "asof": "2026-11-20",
+   "source_url": "https://www.thetrading.tools/move-index",
+   "confidence": "low"
+  },
+  {
+   "claim": "Nomura 的 Charlie McElligott 估算 vol-control 基金潜在卖出约 $61B；11/5 被模型列为历史上最大的一次卖出再平衡（此前最大为 6/5 的 $51.3B）。抛售中途交易商负 gamma 约为每 1% 波动 $7B",
+   "value": "vol-control 卖出约 $61B；交易商 gamma 约 -$7B/1%",
+   "asof": "2026-11-11",
+   "source_url": "https://www.home.saxo/en-gb/content/articles/equities/who-moves-markets---inside-the-mechanics-of-a-sell-off-11112026",
+   "confidence": "medium"
+  },
+  {
+   "claim": "Citadel Securities 称市场进入去风险阶段，CTA、vol-control、风险平价都在减敞口；其 12 月/年末报告称 11 月期权到期时大部分短期、破坏稳定性的 gamma 已经释放",
+   "value": "定性：系统性资金去杠杆，11 月到期后 gamma 释放",
+   "asof": "2026-11（报告具体日期未确认）",
+   "source_url": "https://www.citadelsecurities.com/news-and-insights/december-year-end/",
+   "confidence": "low"
+  },
+  {
+   "claim": "Goldman Prime（对冲基金）：美股连续第二周净卖出，科技名义净卖出最大，科技多空比降到 1.5，为 2016 年以来最低；长仓资金持续卖出 Nvidia，转向超大规模云厂商",
+   "value": "科技多空比 1.5（2016 年以来最低）",
+   "asof": "2026-11-17",
+   "source_url": "https://hedgeweek.com/news/hedge-funds-sell-us-equities-for-second-week-as-technology-positions-unwind",
+   "confidence": "medium"
+  },
+  {
+   "claim": "Goldman Prime 10 月口径（截至 10/15 的 5 个交易日）：科技减仓速度为十年来最快；全书净杠杆 48.6%，一年低点；科技仍占全球 Prime book 23.5%，处于 5 年 90 分位",
+   "value": "净杠杆 48.6%；科技占比 23.5%（90 分位）",
+   "asof": "2026-10-15",
+   "source_url": "https://247wallst.com/investing/2026/10/20/hedge-funds-dumped-tech-stocks-at-the-fastest-pace-in-a-decade-goldman-says/",
+   "confidence": "medium"
+  },
+  {
+   "claim": "一篇未注明日期的报道称，对冲基金连续 4 周卖出半导体后，半导体净敞口仍在过去 5 年的 98 分位，Goldman 认为这不是体制性转向",
+   "value": "半导体净敞口 98 分位（5 年）",
+   "asof": "未知（推测为 2026 年秋）",
+   "source_url": "https://thenextweb.com/news/hedge-funds-sell-chip-stocks-fourth-week",
+   "confidence": "low"
+  },
+  {
+   "claim": "BofA/EPFR：截至 11/4 当周科技基金流入 $9.8B，4 周累计 +$44.6B，为 7 月以来最多；Hartnett 称中期选举标志着「AI 股权集中度见顶」，偏好科技债而非科技股",
+   "value": "科技基金 +$9.8B/周；4 周 +$44.6B",
+   "asof": "2026-11-04",
+   "source_url": "https://fourweekmba.com/ai-bofa-marks-peak-ai-concentration-as-tech-funds-draw-44-6b/",
+   "confidence": "low"
+  },
+  {
+   "claim": "LSEG Lipper（Reuters 口径，共同基金加 ETF，美元，周度）：截至 11/25 当周美国股票基金净流出 $30.57B，为 9/9 以来最大；全球股票基金净流出 $22.73B。归因为 AI 投资回报担忧与 Fed 鹰派表态。注意：检索结果没法排除这是 2025 年同期数据",
+   "value": "美股基金 -$30.57B/周；全球股票基金 -$22.73B/周",
+   "asof": "2026-11-25（年份存疑）",
+   "source_url": "https://www.aol.com/articles/investors-snap-nine-week-buying-123649762.html",
+   "confidence": "low"
+  },
+  {
+   "claim": "空头兴趣：AMD 空头股数在 Q3 财报后升 27%，到 4,901 万股（占流通股 2.97%），结算日 11/13，前值 3,860 万股（10/30）",
+   "value": "49.01M 股，2.97% float",
+   "asof": "2026-11-13",
+   "source_url": "https://www.benzinga.com/node/63625643",
+   "confidence": "medium"
+  },
+  {
+   "claim": "CFTC TFF（E-mini S&P 500，期货）：10/13 资产管理人净多 915,835 张，杠杆基金净空 408,726 张（11 月数据检索不到）；8/18 杠杆基金 ES 净空 281K 张（占 OI -13.6%），NQ 净空 62K 张（占 OI -20.7%），接近 3 年空头极值",
+   "value": "ES：AM +915,835 / LF -408,726（10/13）",
+   "asof": "2026-10-13",
+   "source_url": "https://tradingster.com/cot/futures/fin/13874A",
+   "confidence": "low"
+  },
+  {
+   "claim": "半导体指数单日 -12.25%，为史上第二差的单日表现，SOXX/SMH 截至 11/5 的一周跌约 20–23%；MarketWatch 称 11/20 当周芯片股周市值蒸发 $2.3T，为 25 年来最差一周",
+   "value": "SOX 单日 -12.25%；周市值 -$2.3T",
+   "asof": "2026-11-05 / 2026-11-20",
+   "source_url": "https://247wallst.com/investing/2026/11/06/chip-stocks-just-had-their-second-worst-day-on-record/",
+   "confidence": "medium"
+  },
+  {
+   "claim": "感恩节当周，市场对 12 月 FOMC 加息的定价概率升到约 78%（来自市场综述，非 CME 原始数据）",
+   "value": "12 月加息概率约 78%",
+   "asof": "2026-11-27 前后",
+   "source_url": "https://finimize.com/content/wall-street-tiptoed-back-into-beaten-down-ai-stocks",
+   "confidence": "low"
+  },
+  {
+   "claim": "本地日报（yfinance，12/2 收盘）：VIX 18.38，5 日 -35%；SPY 738.86（相对 10/19 -3.6%），QQQ -7.3%，IWM +2.1%，SMH 455.42（-17.0%，20 日 -12.2%）；20 日最强板块 XLC +9.0%",
+   "value": "VIX 18.38；SMH 20 日 -12.2%",
+   "asof": "2026-12-02",
+   "source_url": "file:///home/user/financial-loop/reports/research/2026-10-20_market_overview.md（基准）及本地 finloop 日报",
+   "confidence": "high"
+  }
+ ],
+ "interpretations": [
+  "【仓位温度计】（读数口径见 facts；分位为历史常态或经验阈值。凡注明「据训练知识」的属于 2026-06 前的常识性阈值，不是本次检索结果）\n| 层 | 指标 | 当前读数 | 常态/阈值 | 信号方向 |\n|---|---|---|---|---|\n| 机构 | BofA FMS 现金 | 3.6%（11/6–12） | BofA 现金规则：≤4.0% 卖出、≥5.0% 买入（据训练知识）；长期均值约 4.8% | 偏空：未出清 |\n| 机构 | FMS 预期衰退占比 | 3% | 极低 = 自满 | 偏空 |\n| AI | FMS 最拥挤：做多半导体 | 39%（7 月 82%→10 月 45%） | 仍排第一；降到 <25% 或不再第一才算出清 | 出清进行中 |\n| AI | FMS 科技净超配 | 12%（前值 37%） | 2006 年以来最大单月降幅 | 偏逆向多（机构快速去仓） |\n| AI | FMS 最大尾部风险 | AI 泡沫 34% + AI 云厂信用事件 31% | 担忧已高度共识化 | 偏逆向多（担忧已部分定价） |\n| 对冲基金 | GS Prime 科技多空比 | 1.5（2016 年以来最低） | 低 = 已大幅去杠杆 | 逆向多 |\n| 对冲基金 | GS Prime 半导体净敞口 | 98 分位（日期不明） | >80 分位 = 拥挤 | 偏空：未出清（低置信） |\n| 系统性 | vol-control 与 CTA | Nomura 估 vol-control 卖出约 $61B；Citadel 称 CTA/vol-control/风险平价均已减仓 | 波动回落后会机械回补 | 逆向多（2–6 周维度） |\n| 系统性 | 交易商 gamma | 抛售中约 -$7B/1%；11 月到期后释放 | 负 gamma 放大波动 | 已缓解 |\n| 散户 | AAII 牛-熊差 | -8.9pt（11/18）；前一周 -20.6pt | 均值约 +6.5pt；<-20 为经典逆向买点 | 逆向多（11/11 当周触发） |\n| 散户 | CNN F&G | 9.7–14（11/20） | <25 极度恐惧 | 逆向多（已部分兑现：11/23 纳指 +6.5%） |\n| 期权 | Cboe 看跌成交量 | 11.23M 张纪录（11/5） | 纪录级 = 恐慌对冲峰值 | 逆向多 |\n| 波动率 | VIX/VIX3M | 两次倒挂：约 11/5–11/11；约 11/13–11/23 以后（11/23 ≈1.04，前一日 ≈1.16）；12/2 VIX 18.38，推断已回到 contango | >1 = 恐慌；重回 <0.9 = 恐慌结束 | 恐慌期结束，逆向买点窗口已大部分过去 |\n| 利率 | MOVE | 106.3（11/20） | 2026 低点 69.6；>100 偏高 | 偏空（估值与杠杆约束） |\n| 资金流 | LSEG Lipper 美股基金 | -$30.57B/周（截至 11/25，年份存疑） | 大额周流出 = 投降式赎回 | 逆向多（低置信） |\n| 宏观 | 12 月加息概率 | 约 78% | — | 偏空 |",
+  "大盘判断为「中性」，介于两种状态之间。情绪、期权、波动率和系统性资金这四层，在 11/5 和 11/20 两次都触到了极端，具备「已出清」的特征；但 FMS 在第一次冲击之后反而把现金降到 3.6%，只有 3% 的人预期衰退。机构层用的是轮动（卖半导体、买云厂商和小盘，本地数据 IWM +2.1%、XLC 20 日 +9%），而不是投降。BofA 的历史经验是：真正的大级别买点需要 FMS 现金升到 5% 以上。现在差得很远，而且有 12 月加息和 MOVE>100 两个宏观逆风。",
+  "AI/半导体判断为「拥挤多头出清进行中，大约完成六到七成」。证据有三个：FMS 拥挤度从 82% 降到 39%；科技超配从 37% 降到 12%，是 2006 年以来最大单月降幅；GS 对冲基金科技多空比为 2016 年以来最低，说明出清已大幅推进。没完成的地方：半导体仍是 FMS 第一拥挤交易；对冲基金半导体净敞口可能仍在高分位（98 分位一说，日期不明）；AMD 等个股空头兴趣在上升，空头还在加码，不是在回补；SMH 20 日 -12.2%，价格仍是下降趋势。和上一轮相比，状态从「极端拥挤回到拥挤」推进到了「出清进行中」，但还没到「已出清可反向」。",
+  "反向信号在哪：最强的散户与波动率逆向信号（AAII -20.6、F&G 个位数到十几、看跌成交量纪录、VIX 倒挂）集中出现在 11/11–11/20，11/23 已经兑现了一次大反弹（纳指 +6.5%）。到 12/2 VIX 回到 18，这一组「恐慌型」买点基本用掉了。接下来还剩的反向燃料是系统性资金：vol-control 和 CTA 在 11 月大幅减仓，如果实现波动率继续下降，它们会在未来数周机械回补，对大盘偏正面，对高 beta 的半导体弹性更大。",
+  "关于时序的提醒：11 月 FMS 调查在 11/6–12，早于第二次冲击（11/13–11/20）和 Nvidia 领导层事件，现金 3.6% 这个读数可能已经过时。12 月 FMS 才是检验「机构是否投降」的第一份干净数据。",
+  "口径提醒：BofA/EPFR（科技基金周流入 $9.8B）、LSEG Lipper（美股基金周流出 $30.57B）、Goldman Prime（对冲基金名义买卖与分位）、CFTC TFF（合约张数）是四个互不可比的口径，不能相加或直接比较方向强度。上表只用各自的方向和相对历史位置。",
+  "关于事件背景的提醒：检索结果提到中期选举（11/3）后的 AI 抛售，以及 Nvidia CEO 黄仁勋辞任（约 11/16）、11/23 回归，这些都来自二手综述，尚未用一手来源核实。它们只影响「为什么跌」，不改变上面基于仓位读数的结论。"
+ ],
+ "implications_for_framework": [
+  "research_state.yaml 中 macro_regime 的触发器「VIX/VIX3M >1.0 且 HY 利差 >400bp」：VIX 这一条腿在 11 月触发了两次（约 11/5–11/11；约 11/13 至 11/23 之后），HY 利差本轮没有核实。建议把 status 改为 watch 或 partially_triggered，note 写明两次倒挂的时段与 11/23 的 VIX/VIX3M ≈1.04，下一轮补 HY OAS。",
+  "「FOMC 12/8-9 再加息 25bp」触发器：感恩节前后的加息定价约 78%（低置信，需 CME FedWatch 核实），建议状态由 ok 改为 watch（概率高）。",
+  "建议在 macro_regime 下新增「仓位温度计」子模块（positioning_thermometer），固定以下指标和阈值，每轮刷新：FMS 现金（≤4.0 卖出 / ≥5.0 买入）、FMS 最拥挤交易及占比、FMS 科技净超配、GS Prime 科技多空比与半导体净敞口分位、AAII 牛-熊差（<-20 逆向买入）、CNN F&G（<20）、VIX/VIX3M（>1 持续 ≥3 日为恐慌，回到 <0.9 为恐慌结束）、MOVE（>110 警戒）、CFTC TFF 的 ES/NQ 资产管理人与杠杆基金净头寸占 OI 比。",
+  "AI 产业链的仓位状态从上一轮的「从极端拥挤回到拥挤」更新为「出清进行中（约 60–70%）」。可以反向加仓 AI/半导体的仓位条件（需同时满足）：① FMS 做多半导体不再是第一拥挤交易，或降到 <25%；② GS Prime 半导体净敞口 <70 分位；③ SMH regime 脱离下降趋势市，或动量不再为 -4/4。在这之前，机会仓只按原有的节点触发器开仓。",
+  "对 80–90% 现金的执行含义：纪律仓按 12–18 个月分批照常进行，不受情绪读数影响。机会仓「恐慌型」的触发窗口（VIX 倒挂、AAII <-20、F&G <15）在 11/11–11/23 出现过又已经关闭，事后要复盘是否按规则执行。下一个机会仓检查点：12 月 FMS 现金是否 ≥4.5%，以及 12/8-9 FOMC 结果。",
+  "数据基建：本会话无法访问 cftc.gov、morningstar.com、paperjam.lu，COT 只能靠二手检索，覆盖不到 11 月。建议在环境中放行 publicreporting.cftc.gov（Socrata API，TFF 数据集），由 finloop 本地拉取 ES/NQ/ZN/ZT/VX/GC/CL 的周度头寸。同时把 ^VIX3M、^VVIX、^MOVE 加进 yfinance 日报，本地算 VIX/VIX3M，不再依赖检索。",
+  "config/flows.yaml 里的 ETF 价量代理只能反映方向。真实申赎要写入报告时，统一标注数据商（EPFR / LSEG Lipper / ICI）和窗口，在 docs/flows.md 里加一张「口径对照表」，防止跨口径相加。"
+ ],
+ "open_questions": [
+  "12 月 BofA FMS（预计 12 月中旬发布）：现金是否从 3.6% 升到 ≥4.5%？「做多半导体」是否仍是最拥挤交易？这是判断机构是否投降的关键数据。",
+  "CFTC TFF 11/24 与 12/1 两期：杠杆基金是否回补了 NQ 空头？资产管理人是否下调了 ES 净多（10/13 为 +915,835 张）？10Y/2Y 杠杆基金的基差交易空头是否因 MOVE>100 被迫平仓？",
+  "12/2 的 VIX/VIX3M 实际读数：是否已回到 <0.9 的正常 contango？倒挂合计持续了几个交易日？",
+  "Goldman Prime 11 月下旬到 12 月初：半导体净敞口分位是否已跌破 90？98 分位那篇报道的确切日期？对冲基金在 11/23 反弹中是在回补空头还是重新加多？",
+  "Goldman/UBS 的 CTA 模型现在对美股是净空还是接近零？如果波动率继续下降，未来 1 个月预估回补规模多大？",
+  "LSEG Lipper「美股基金周流出 $30.57B」是否确属 2026-11-25 当周（检索无法排除是 2025 年数据）？同期 EPFR/BofA Flow Show 的读数？",
+  "Nvidia 领导层事件（黄仁勋辞任与回归）的一手事实与时间线，以及它对 AI 板块风险溢价的持久影响。",
+  "HY OAS 现值：是否接近 400bp？这决定 macro_regime 的系统性压力触发器能否完整触发。"
+ ],
+ "unavailable": [
+  "BofA FMS 12 月：尚未发布（通常在 12 月中旬）。",
+  "BofA Sell Side Indicator 与 Bull & Bear Indicator 的 2026 年 11 月读数：检索未找到（最近一次是 2026 年 5 月的 Bull & Bear 8.0 卖出信号）。",
+  "CFTC COT 2026 年 11 月各期（E-mini S&P、Nasdaq 100、10Y/2Y、黄金、WTI、VIX 期货）：cftc.gov 在本会话网络中无法解析，检索也没有收录 11 月的二手解读；只拿到 10/13 的 ES 和 8 月的 ES/NQ。",
+  "Goldman/UBS 2026 年 11 月 CTA 敞口估算：未找到带日期的报道（有一篇未注明日期的「CTA 美股净空 $19B / 未来一周全球卖出 $100B」，无法确定时间，未采用）。",
+  "SpotGamma 当前 gamma 水平、0DTE 占总期权成交比例（2026 年 11 月）：未找到。",
+  "Investors Intelligence 牛熊比例：本轮未检索到。",
+  "S&P 500 中位数做空比例（Goldman 口径）与「最拥挤做空」名单：未找到；半导体只有 AMD、ADI 个股数据。",
+  "黄金与 WTI 的管理资金（managed money）净多 11 月变化：未找到。",
+  "最新一周（截至 12/2）的 EPFR 或 LSEG Lipper 资金流：未找到。",
+  "WebFetch 无法访问 morningstar.com、en.paperjam.lu、www.cftc.gov（不在本会话允许的网络域名内）。要读原文，需要在环境网络设置中放行这些域名。"
+ ]
+}

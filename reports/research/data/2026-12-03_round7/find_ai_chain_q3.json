@@ -1,0 +1,274 @@
+{
+ "topic": "AI 产业链 Q3 财报季核对",
+ "summary": "【事实】Q3 财报季基本面几乎全部超预期。NVDA FQ3 营收 $115.8B，比自身 $108B 指引高 7.2%，Q4 指引 $130B；SK hynix 营业利润 ₩83.3T，营业利润率 80%，HBM4 出货将于 Q4 超过 HBM3E，「砍单」传闻正式证伪；四大云厂云收入加速（AWS +39%、Azure +48%、Google Cloud +103%），GOOGL 称 2027 capex「显著增加」，AMZN 称「meaningfully more」，四家都没有给出 2027 的具体数字，也没有一家说「持平」；TSMC 10 月营收创纪录（+59.7%）；Vertiv 有机订单增长超过 100%。但 10/19 到 12/02，SMH 跌 17%（11/20 盘中最深 -27%），NVDA 跌 30%（最深 -42%），MU、ASML 各跌约 20%，AVGO 反而 +1.7%。11/5 SOX 单日 -12.25%，是有记录以来第二大单日跌幅；11/20 再跌 10.7%，VIX 收于 35.9。【解读】这次下跌主要不是需求问题，而是几件事叠加：仓位去杠杆（BofA FMS 科技净超配从 37% 降到 12%，是 2006 年以来最大单月降幅；对冲基金去杠杆速度追平 2020 年 3 月）；NVDA 治理冲击（Huang 11/12 辞职、11/20 传出 SEC 会计调查、约 11/23 传出回归）；Fed 12/9 大概率加息；对华出口管制加码；以及 Anthropic IPO 吸走资金。资金流呈现「机构卖、散户和杠杆 ETF 买」的剪刀差（SOXL 截至 11/20 当周流入约 $2.7B，SOXX 11/25 单日流入 $1.85B），说明机构仓位已大幅出清，但散户还没投降。新出现的真正负面有三条：一是 TrendForce 首次给出存储价格见顶的时间（中国云厂削减 2027 订单，DRAM 涨幅 2H27 走平、2028 转跌，NAND 1Q27 起下跌）；二是 HY 端的 neocloud 融资基本关闭（CoreWeave 债券收益率 16–18%、宣布不再发无担保债）、Oracle 发 IG 债要付 7–8.65% 票息；三是市场开始惩罚 capex 和 FCF 转负。建议把「牛市中继」置信度从 60–65% 下调到 50–60%（点估计 55%）：上轮列的四个推翻条件没有一个完全触发，但有两个部分触发（存储价格路径、信用分层），价格结构也已破位（SMH 在 200 日线下方 13.5%，NVDA 和 ASML 出现死亡交叉）。",
+ "facts": [
+  {
+   "claim": "NVIDIA FQ3 FY27 业绩：营收 $115.8B（同比 +103%），数据中心 $107.6B（环比 +21%、同比 +110%），GAAP 毛利率 74.8%，non-GAAP EPS $2.68；比自身 $108B 指引高 7.2%，比一致预期约 $109B 也高",
+   "value": "营收 $115.8B / DC $107.6B / GM 74.8%",
+   "asof": "2026-11-17",
+   "source_url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx",
+   "confidence": "high"
+  },
+  {
+   "claim": "NVIDIA Q4 FY27 指引：营收 $130.0B ±3%（报道称该季多一周），毛利率 71–72%（比 Q3 低约 3pp），不计入中国数据中心算力收入；FY28 营收增长展望从 70% 上调到约 75%；供应承诺从 $279B 增至 $390B，主要是长协锁定的内存；Vera Rubin NVL72 已开始出货，称为「公司史上最快的产品爬坡」。Rubin 占 DC 收入的比例未查到",
+   "value": "Q4 指引 $130B（标题口径环比 +12.3%）；FY28 增长约 75%；供应承诺 $390B",
+   "asof": "2026-11-17",
+   "source_url": "https://www.guru3d.com/story/nvidia-q3-fy2027-usd-1158-billion-revenue-data-center-usd-1076-billion-usd-130-billion-q4/",
+   "confidence": "medium"
+  },
+  {
+   "claim": "Jensen Huang 于 11/12 辞去 NVIDIA CEO 和董事职务（起因：11/8 公开道歉的个人丑闻，以及董事会对「外国情报针对」的独立调查），CFO Colette Kress 出任临时 CEO；当日 NVDA 盘中 -14%，收盘 -4.3%",
+   "value": "11/12 NVDA 收盘 -4.3%（本地 yfinance 收盘 $166.19）",
+   "asof": "2026-11-12",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvidiaannouncesceotransiti.htm",
+   "confidence": "high"
+  },
+  {
+   "claim": "约 11/23 传出 Huang 将回任 NVIDIA CEO，标普单日约 +4.5%；本地 yfinance 显示当日 NVDA +31.5%（收 $165.05）、SMH +15.0%。回任的正式条款未核实（仅有新闻标题）",
+   "value": "NVDA 11/23 +31.5%；SPY +4.7%",
+   "asof": "2026-11-23",
+   "source_url": "https://247wallst.com/videos/stocks-roar-as-the-sp-500-jumps-about-4-5-on-news-jensen-huang-is-returning-as-nvidia-ceo/",
+   "confidence": "medium"
+  },
+  {
+   "claim": "11/20 芯片股暴跌：NVDA -14.0%，SOX 约 -10.7%，标普 -3.7%（道指和标普进入回调区间）。同日两则未经公司证实的报道：Reuters 称 SEC 执法部门在审查 NVIDIA 的会计问题；郭明錤调查称 Google 将 Broadcom 设计的 TPU 8i 2027 年出货削减约 100 万颗（约 20%），转向 MediaTek 设计的 TPU 8t，AVGO 当日 -11~12%",
+   "value": "NVDA -14.0% / SOX -10.7% / AVGO -12.2%（本地）",
+   "asof": "2026-11-20",
+   "source_url": "https://www.trefis.com/stock/nvda/articles/627754/what-sent-nvidia-stock-lower-on-friday/2026-11-23",
+   "confidence": "medium"
+  },
+  {
+   "claim": "11/5 费城半导体指数单日 -12.25%，收于 9,011.14，是有记录以来第二大单日跌幅、2020/3/16 以来最大；单日蒸发市值约 $1.5T；没有公认的单一原因（监管担忧、对冲基金获利了结、capex 放缓担忧各有说法）。本地数据：当日 MU -17.5%、TSM -10.8%、AVGO -10.4%、NVDA -9.3%，VIX 收 28.18",
+   "value": "SOX -12.25%",
+   "asof": "2026-11-05",
+   "source_url": "https://247wallst.com/investing/2026/11/06/chip-stocks-just-had-their-second-worst-day-on-record/",
+   "confidence": "medium"
+  },
+  {
+   "claim": "10/19 到 12/02 个股与 ETF 表现（本地 yfinance 日报，收盘价）：NVDA 217.09→151.72（-30.1%，11/20 低点 -42.2%）；MU 904.90→719.51（-20.5%，低点 -34.3%）；ASML -20.4%；TSM -11.8%（低点 -24.2%）；AVGO +1.7%（低点 -9.0%）；SMH -17.0%（低点 -27.1%）；VIX 收盘峰值 35.89（11/20）→ 18.38（12/02）。AMD、INTC 不在自选池，本地无数据",
+   "value": "SMH -17.0% / NVDA -30.1% / AVGO +1.7%",
+   "asof": "2026-12-02",
+   "source_url": "/home/user/financial-loop/reports/2026-12-02.md",
+   "confidence": "high"
+  },
+  {
+   "claim": "META Q3：营收 $64.6B（+26%）；Q3 capex（含融资租赁本金）$34.91B；2026 capex 区间从 $130–145B 收窄到 $135–145B（下沿上调）；不给 2027 capex 数字，只说「将继续激进投资」；2027 年 Reality Labs 亏损收窄到约 $15B；股价基本没动",
+   "value": "2026 capex $135–145B；2027 未量化",
+   "asof": "2026-10-21",
+   "source_url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx",
+   "confidence": "high"
+  },
+  {
+   "claim": "Alphabet Q3：Google Cloud 营收 $30.7B（+103%），营业利润率 36.2%（去年同期 23.7%）；单季 capex $51.4B，单季 FCF -$9.1B；2026 capex 指引维持 $195–205B（多数来源），2027「显著增加」；Cloud backlog 约 $561B。「2027 capex 超 $300B」只有单一来源，未证实",
+   "value": "Cloud +103%；capex $51.4B；FCF -$9.1B；backlog 约 $561B",
+   "asof": "2026-10-28",
+   "source_url": "https://9to5google.com/2026/10/28/alphabet-q3-2026-earnings/",
+   "confidence": "medium"
+  },
+  {
+   "claim": "Microsoft FQ1 FY27：Azure +48%（指引约 45% 恒定汇率）；单季 capex $45.2B，低于市场预期的 >$50B（CFO 解释为第三方产能交付延迟），下季将超过 $50B；CY2026 capex 口径约 $170B（此前约 $175B），差异来自长期租赁摊销从 15 年改为 25 年，CFO 称投资规模不变",
+   "value": "Azure +48%；CY26 capex 约 $170B（会计口径）",
+   "asof": "2026-10-28",
+   "source_url": "https://fortune.com/2026/10/28/microsofts-cloud-growth-accelerates-and-so-too-does-the-spending/",
+   "confidence": "medium"
+  },
+  {
+   "claim": "Amazon Q3：AWS 营收 $46.0B（+39.3%，近五年最快），AWS 营业利润 $17.8B；backlog $578B；重申 2026 现金 capex 约 $220B，2027「meaningfully more」；Jassy 称 AWS 2027、2028 年增速都将超过 40%；过去 12 个月 FCF -$42.4B；盘后股价 -7~9%",
+   "value": "AWS +39.3%；2026 capex 约 $220B；TTM FCF -$42.4B",
+   "asof": "2026-10-29",
+   "source_url": "https://www.constellationr.com/insights/news/aws-q3-revenue-growth-surges-39-capex-stings-amazons-cash-flow",
+   "confidence": "medium"
+  },
+  {
+   "claim": "SK hynix 3Q26（初步、未审计）：营收 ₩104.6T（首次破百万亿），营业利润 ₩83.3T（利润率 80%），一致预期约 ₩77T；预计 4Q26 HBM4 的出货和收入都将超过 HBM3E；DRAM/HBM 产能已订到 2029 年、签了 14 份长协，预计短缺延续到 2030 年；净利 ₩39.8T（环比 -58%，营业外净损失 ₩32.6T）；宣布 2026 年约 ₩100T 股东回报，其中回购 ₩20T",
+   "value": "营业利润 ₩83.3T / HBM4 4Q 超过 HBM3E",
+   "asof": "2026-10-28",
+   "source_url": "https://koreajoongangdaily.com/business/sk-hynix-says-dram-hbm-booked-through-2029-as-profit-soars-to-62b/12942008",
+   "confidence": "high"
+  },
+  {
+   "claim": "TrendForce（11/25–27 发布）：中国云厂削减 2027 年存储订单；2027 年 DRAM 营收预测下调至 $1.15T（+69%）；常规 DRAM 合约价季度涨幅在 2027 年逐季收窄，2H27 可能走平，2028 年下跌（熊市情形下 4Q27 就反转）；另有报道称 NAND 价格从 1Q27 开始下跌。1Q27 DRAM 合约价的具体百分比未查到",
+   "value": "DRAM 涨幅 2H27 走平、2028 转跌；NAND 1Q27 起跌",
+   "asof": "2026-11-27",
+   "source_url": "https://trendforce.com/presscenter/news/20261127-13327.html",
+   "confidence": "medium"
+  },
+  {
+   "claim": "AMD Q3：营收约 $13.4B（+45%），non-GAAP EPS $2.09；数据中心 $8.5B（+97%，占总营收 63.9%，Q2 为 58.2%），驱动是 EPYC 需求和 MI450 发布；Q4 指引约 $17B ±3%（同比 +66%、环比 +27%），毛利率约 55%；Helios 机柜已在 Anthropic、Meta、Microsoft、OpenAI、OCI 运行工作负载；FCF $554M（去年同期 $1.53B）。数据中心收入中 CPU/GPU 的拆分未披露",
+   "value": "DC $8.5B +97%；Q4 指引 $17B",
+   "asof": "2026-11-03",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/0000002488/000000248826000188/q32026991.htm",
+   "confidence": "high"
+  },
+  {
+   "claim": "Intel Q3：营收 $16.5B（+21%）；DCAI $7.3B（+78%，环比 +17%，CFO 称是 15 年来最强的数据中心增长）；CEO 称首要任务是增加 Xeon 供给（Xeon 需求「extraordinary」）；CCG $8.1B（-5%）；Foundry $6.7B（+58%）；Q4 指引 $15–16B（低于 Q3），non-GAAP 毛利率约 38%；PC 疲软至少持续到 2027 上半年；单一来源称盘前跌超 25%（未交叉验证）。11/19 宣布首个外部 18A 客户，CEO 说「I just cannot supply enough」，股价当日 +8%",
+   "value": "DCAI +78%；Q4 指引 $15–16B",
+   "asof": "2026-10-29",
+   "source_url": "https://www.verdict.co.uk/intel-q3-2026-results/",
+   "confidence": "medium"
+  },
+  {
+   "claim": "Vertiv Q3：净销售 $4.313B（+61%），有机 +55%；有机订单同比超过 +100%；调整后营业利润率 25.2%；2026 全年有机增长指引上调至 37–39%，销售 $14.45–14.85B；Q4 有机增长约 50%；股价 +14%。Q3 backlog 金额和 book-to-bill 在搜索结果中未找到",
+   "value": "有机 +55%；有机订单 >+100%",
+   "asof": "2026-10-28",
+   "source_url": "https://investors.vertiv.com/news/news-details/2026/Vertiv-Reports-Strong-Third-Quarter-2026-with-Net-Sales-Growth-of-61-Organic-Orders-Growth-over-100-and-Diluted-EPS-Growth-of-91-Adjusted-Diluted-EPS-Growth-of-78-Raises-Full-Year-2026-Guidance-Across-All-Key-Metrics/",
+   "confidence": "high"
+  },
+  {
+   "claim": "TSMC 10 月营收 NT$586.9B，同比 +59.7%、环比 +14.7%，创 2026 年单月新高；1–10 月累计 NT$4,485.6B（+43.3%）；Q4 指引 US$52.3–54.3B 不变。11 月营收约 12/10 公布",
+   "value": "NT$586.9B（+59.7%）",
+   "asof": "2026-11-10",
+   "source_url": "https://pr.tsmc.com/english/news/3349",
+   "confidence": "high"
+  },
+  {
+   "claim": "CoreWeave Q3：营收 $3.66B（+168%）；backlog 从约 $104B 增至 $132.5B；2026 营收指引上调至 $13.0–13.3B；净亏损 $709M；Q4 利息支出指引 $1.05–1.15B；总债务约 $47B；财报后股价约 +25%",
+   "value": "营收 $3.66B / backlog $132.5B / 债务约 $47B",
+   "asof": "2026-11-10",
+   "source_url": "https://letsdatascience.com/news/coreweave-beats-q3-revenue-estimates-raises-2026-guidance-ba-f4170a31",
+   "confidence": "medium"
+  },
+  {
+   "claim": "CoreWeave 信用：5 年 CDS 11/5 一度超过 1,289bp（Deutsche Bank 数据，CNBC 转述），之后回落到约 1,155bp；2032 年 9.625% 票据收益率 11/6 超过 16%；11/24 债价创历史新低、收益率约 17–18%；2031 年票据利差从 744bp（9/28）扩大到 1,346bp（11/25）；公司 11 月表示不再发行无担保债。以上来自二手聚合源，数字互有出入",
+   "value": "CDS 约 1,155–1,289bp；债收益率 16–18%",
+   "asof": "2026-11-25",
+   "source_url": "https://techjacksolutions.com/ai-brief/coreweave-2032-bonds-16-percent-yield-q3-earnings/",
+   "confidence": "low"
+  },
+  {
+   "claim": "AI 债券发行（口径：单笔发行金额，美元）：10/29–11/4 五笔超大规模云厂债合计约 $66.9B（Goldman 统计，经二手转述）；Oracle 发行 $10B 五档固定利率债，票息 7.000–8.650%（11/4 交割），同日申请发行 $10B 普通股；Oracle 5 年 CDS 10 月创纪录 325.45bp。LSEG：截至 11/4 美国 IG 年内发行 $1.88T，AMZN/GOOGL/META/MSFT/ORCL 合计超过 $370.7B，约占五分之一",
+   "value": "一周约 $66.9B；Oracle 票息最高 8.65%",
+   "asof": "2026-11-04",
+   "source_url": "https://fourweekmba.com/ai-five-hyperscaler-bond-deals-raise-66-9b-oracle-pays-8-65/",
+   "confidence": "medium"
+  },
+  {
+   "claim": "资金流｜BofA 周报（底层为 EPFR 基金流，经 Investing.com 二手转述）：科技基金截至 11/4 当周净流入 $9.8B，4 周累计 +$44.6B。注意这是暴跌前的数据，暴跌后（11/5–11/25）的 BofA 周度数据未查到",
+   "value": "+$9.8B（周）/ +$44.6B（4 周）",
+   "asof": "2026-11-04",
+   "source_url": "https://fourweekmba.com/ai-bofa-marks-peak-ai-concentration-as-tech-funds-draw-44-6b/",
+   "confidence": "low"
+  },
+  {
+   "claim": "资金流｜LSEG Lipper（全球基金，周度，美元）：科技行业基金截至 11/11 当周净流入 $2.62B；年初至今累计约 $222B。与 BofA/EPFR 口径不同，不能相加",
+   "value": "+$2.62B（周）；年初至今 +$222B",
+   "asof": "2026-11-11",
+   "source_url": "https://cryptobriefing.com/global-equity-funds-98-billion-inflows/",
+   "confidence": "low"
+  },
+  {
+   "claim": "仓位｜BofA 11 月全球基金经理调查（FMS，口径为净超配占比）：科技净超配从 10 月的 37% 降到 12%，是 2006 年 6 月以来最大的单月降幅；Hartnett 的解读是投资者在要求公司暂停 AI 支出，并建议未来几个月保持 risk-off，因为调查显示的恐惧「还不够买入」",
+   "value": "科技净超配 37% → 12%",
+   "asof": "2026-11-18",
+   "source_url": "https://www.wealthprofessional.ca/investments/equity-markets/us-fund-managers-drop-tech-to-a-net-12-overweight-bofa/394053",
+   "confidence": "medium"
+  },
+  {
+   "claim": "资金流｜美国半导体 ETF（口径：单只 ETF 净申购，美元，来源为媒体和 Unusual Whales 的估算）：SOXL（3 倍杠杆）截至 11/20 当周流入约 $2.7B，截至 11 月下旬一个月累计 $4.4–5.2B（单一来源）；SOXX 11/25 单日流入约 $1.85B（11/11 以来最大）；SMH 11 月至今约 +$2.9B（单一报告）；韩国散户 20 个交易日净买入 SOXL 约 $1.3B",
+   "value": "SOXL 约 +$2.7B（周）；SOXX +$1.85B（单日）",
+   "asof": "2026-11-25",
+   "source_url": "https://cryptobriefing.com/soxl-inflows-traders-buy-chip-dip/",
+   "confidence": "low"
+  },
+  {
+   "claim": "对冲基金仓位（仅有新闻标题，数据商未标明，可能是 Goldman/MS 主经纪数据）：11/03「AI 股 3 周蒸发 $5T，对冲基金 2023 年以来首次低配 AI」；11/09 花旗 CEO Fraser 称抛售由对冲基金主导；11/16「对冲基金去杠杆速度为 2020 年 3 月以来最快」",
+   "value": "2023 年以来首次低配 AI；去杠杆追平 2020/3",
+   "asof": "2026-11-16",
+   "source_url": "https://247wallst.com/investing/2026/11/03/ai-stocks-lose-5-trillion-in-3-weeks-as-hedge-funds-go-underweight-ai-for-the-first-time-since-2023/",
+   "confidence": "low"
+  },
+  {
+   "claim": "FOMC 10/28 维持 3.75–4.00% 不变，投票 10-2（Cook、Hammack 主张加息）；下次会议 12/9（含 SEP）。各来源给出的 12 月加息概率在 70–88% 之间；11/6 公布的 10 月非农超预期，11/10 公布的 CPI 高于预期；12/02 有标题称「Fed 下周将加息」",
+   "value": "利率 3.75–4.00%；12 月加息概率约 70–88%",
+   "asof": "2026-10-28",
+   "source_url": "https://investinglive.com/central-banks/recap-fed-holds-at-3-75-4-in-10-2-vote-as-cook-dissents-for-a-hike-december-move-in-focus/",
+   "confidence": "medium"
+  },
+  {
+   "claim": "Anthropic 11/19 IPO：认购约 7 倍，首日收盘比发行价高 17%，当天 NVDA/AMD/MU 走弱；有报道称 Altimeter 认购约 $5B；11/24 跌破发行价",
+   "value": "首日 +17%；11/24 破发",
+   "asof": "2026-11-24",
+   "source_url": "https://decrypt.co/383669/nvidia-amd-micron-ai-stocks-sink-anthropic-ipo-price",
+   "confidence": "medium"
+  },
+  {
+   "claim": "对华芯片管制加码（仅有新闻标题）：11/16「更严格的美国芯片规则」，AMD/AVGO/CRWV 下跌；11/24–25「新出口管制」冲击设备股（AMAT -6%、LRCX -7%），荷兰对新的 US-China 管制有抵触",
+   "value": "设备股单日 -6~7%",
+   "asof": "2026-11-25",
+   "source_url": "https://finance.yahoo.com/markets/stocks/article/amd-broadcom-stocks-sink-on-tighter-us-chips-rules-coreweave-drops-143342994.html",
+   "confidence": "low"
+  },
+  {
+   "claim": "GPU 租金（各指数口径不同，不能直接比较）：Silicon Data neocloud H100 $2.97/GPU-hr（11/5），B200 $6.94/hr（11/19）；AIMultiple H100 11 月按需中位数 $3.92；Ornn B200 在 10/11–10/25 上涨 30.2% 至 $9.70。没有同一口径、可确认 11 月方向的数据",
+   "value": "H100 $2.97–3.92；B200 $6.94–9.70",
+   "asof": "2026-11-19",
+   "source_url": "https://aimultiple.com/gpu-index",
+   "confidence": "low"
+  },
+  {
+   "claim": "本地多资产读数（yfinance，12/02–12/03）：SMH 在 200 日线下方 13.5%，处于 52 周区间 35% 位置；SMH/QQQ 比值 3 个月 -12.0%；QQQ 在 200 日线下方 2.6%；HYG/IEF 1 个月 +0.5%（宽信用未失控）；DXY 105.0（52 周区间 99% 位置）；黄金 YTD -15.3%；BTC YTD -36%；NVDA 11/27、ASML 11/30 出现死亡交叉；风险偏好读数 mixed（-1）",
+   "value": "SMH 在 200 日线下 -13.5%；HYG/IEF 1 个月 +0.5%",
+   "asof": "2026-12-03",
+   "source_url": "/home/user/financial-loop/reports/macro/2026-12-03.md",
+   "confidence": "high"
+  }
+ ],
+ "interpretations": [
+  "【基本面强、股价跌：读成「估值/仓位/治理/利率」冲击，不读成需求冲击】上轮列的四个需求锚都兑现了：NVDA 超指引 7.2%、FY28 增长上调到 75%；三家云收入加速（39%/48%/103%）；backlog 合计 GOOGL 约 $561B + AWS $578B + CRWV $132.5B；SK 产能订到 2029 年。11/5、11/20、11/24 三次大跌都没有对应的需求坏消息，有据可查的催化是仓位去杠杆、NVDA 治理和 SEC 传闻、Fed 加息预期、对华管制和 Anthropic IPO 吸金。用 Q3 non-GAAP EPS $2.68 年化约 $10.7 计算，NVDA 现价 $151.7 约为 14 倍年化 run-rate（计算值，不是一致预期）。估值压缩幅度远大于盈利修正幅度。",
+  "【capex 闸门：公司这边 ok，资本市场这边转黄】没有一家下修 2026 capex，GOOGL 和 AMZN 对 2027 的口头表态都是「增加」。但 GOOGL 单季 FCF -$9.1B、AMZN 过去 12 个月 FCF -$42.4B，AMZN 盘后 -7~9%、META 不涨，BofA FMS 解读为「投资者要求暂停 AI 支出」。这正是 2000 式路径的第一环：市场惩罚 capex，倒逼管理层收敛。决定性检查点改为 1 月底 Q4 财报里第一次量化的 2027 capex 数字。",
+  "【NVDA 指引的细节】Q4 标题指引 $130B 环比 +12.3%，与上季指引的隐含环比（96.2→108，+12.3%）完全一样。但如果按报道 Q4 多出一周（14 周），换算成 13 周约 $120.7B，环比只有约 +4%，明显比 Q3 实际 +20% 慢。毛利率指引下降约 3pp，供应承诺增量主要是高价内存长协，说明价值在往存储环节转移。上轮「指引环比不再加速」这条触发器处于模糊地带：标题口径没减速，周数调整后在减速。",
+  "【存储周期第一次有了可标注的终点】TrendForce 给出「2H27 走平、2028 转跌」，加上中国云厂削减 2027 订单、NAND 1Q27 起跌，这是本轮第一条带时间点的周期见顶证据。股价通常比合约价见顶早 2–3 个季度，MU 自 10/19 跌 20%（最深 -34%）、SK hynix 一个月跌 16%，可能已经在提前定价。与之并存的是「量已锁定」：SK 订到 2029，NVDA 有 $390B 内存长协。所以更可能是「价格见顶、量还在」的温和版本，而不是 2022 那种合约价断崖。",
+  "【融资层分层，比总量更重要】上轮的 fired 条件「10–11 月发行 <$30B/月」方向错了：IG 发行反而井喷，一周约 $67B，5 家云厂年内超过 $370B，约占美国 IG 的五分之一。真正的信号在价格和分层：IG 名字 Oracle 要付 7–8.65% 票息、还同时增发 $10B 股权；HY 的 neocloud（CoreWeave）债价 74 美分、收益率 16–18%，并自称不再发无担保债，等于 HY 融资通道基本关闭。宽信用（HYG/IEF）没有恶化，所以压力目前局限在 AI 债务融资者，还没有系统化。",
+  "【资金流剪刀差】机构这边：FMS 科技超配 37%→12%（2006 年以来最大单月降幅），对冲基金去杠杆追平 2020/3，2023 年以来首次低配 AI；零售和 ETF 这边：SOXL 截至 11/20 当周约 +$2.7B，SOXX 11/25 单日 +$1.85B，韩国散户持续买入。逆向解读：机构仓位已大幅出清（利于中继），但零售还没投降，VIX 8 个交易日内从 35.9 跌回 18.4、恐惧消退得很快，说明底部过程可能还没走完。这与 Hartnett「恐惧还不够买」的判断一致。",
+  "【个股分化的含义】AVGO 在 Google 削减 TPU 8i 的传闻下仍 +1.7%，NVDA 却 -30%，说明 NVDA 跑输里很大一块是公司特有因素（CEO 风波、SEC 传闻、中国收入归零、管制），不能直接外推成整条 AI 链的需求判断。ASML 和设备股跌约 20%，更多对应对华管制加码，而不是 capex 方向变化。",
+  "【CPU 节点需要自我修正】Intel DCAI +78%（15 年最强），Xeon 供不应求；AMD 数据中心 +97%，EPYC 需求强。这与上轮 09 篇「CPU 单位多、美元少、通用云 10–20%/年」的量级假设明显冲突。tool call 吃 CPU 的机制仍未被证明，但服务器 CPU 景气这个结果确实出现了，可能来自价格（缺货涨价）、AI head-node、通用服务器换代和 agent 沙箱的混合。量和价拆不开之前，我们的结论应从「论点不成立」降级为「机制存疑、结果已发生」。",
+  "【宏观是混合路径】油价走了路径 A（WTI 100.5→87.6，-13%），Fed 却仍在路径 B（加息预期 70–88%，就业和 CPI 偏热），DXY 升到 105（52 周 99% 位置）。黄金 -11%、BTC -27% 与科技股同跌，说明这是流动性收紧，不是避险。对 AI 链来说，油价回落带来的通胀缓解被美元和加息抵消了，长久期估值没有获得上轮期待的路径 A 修复。",
+  "【中继置信度建议从 60–65% 降到 50–60%（点估计 55%）】支持维持的：上轮四个推翻条件没有一个完全触发；需求和盈利修正继续上行；机构仓位已出清；估值明显压缩。支持下调的：两个条件部分触发（存储价格路径有了终点、HY 融资通道关闭）；市场开始惩罚 capex 和 FCF；价格结构破位（SMH 在 200 日线下 13.5%，NVDA/ASML 死亡交叉，SMH 距 6 月高点粗估约 -36%，由上轮 SOX -23% 叠加本轮 SMH -17% 估算，口径混合）；Fed 加息叠加对华管制。降幅控制在 7–8pp 而不是更多，是因为最核心的两个推翻条件（2027 capex 持平、主体违约）都还没有出现。"
+ ],
+ "implications_for_framework": [
+  "global_triggers[0]（四大云厂 capex 总闸门）：维持 ok。note 改为：Q3 无一下修，META 2026 收窄到 $135–145B，GOOGL 维持 $195–205B，AMZN 维持约 $220B，MSFT CY26 约 $170B（会计口径）；2027 只有口头上修（GOOGL「显著增加」、AMZN「meaningfully more」），没有数字。新增子观察：『FCF 转负 + 股价对 capex 负反应』（GOOGL 单季 FCF -$9.1B、AMZN TTM -$42.4B）。下一检查点改为 2027 年 1 月底 Q4 财报的首次量化口径：任一家 2027 低于 2026 或说『持平』→ warning。",
+  "global_triggers DRAM 合约价：ok → warning。理由：TrendForce 11/25–27 称中国云厂削减 2027 订单，DRAM 涨幅 2H27 走平、2028 转跌（熊市情形 4Q27），NAND 1Q27 起跌。fired 条件不变（季度合约价环比转负）。补数据项：TrendForce 1Q27 DRAM 季度百分比（本轮未查到）、11 月现货与合约价差。",
+  "global_triggers『AI 融资层收缩』：维持 warning，标注为「最接近 fired」。重写 fired 条件，去掉已被证伪的『发行 <$30B/月』，改成分层阈值：(a) IG 层：Oracle 新发债票息 >9% 或 5 年 CDS >400bp，或被下调至垃圾级；(b) HY/neocloud 层：CoreWeave 债价 <60 美分、CDS >1,500bp、出现利息违约或有担保再融资失败。现值：Oracle 票息 7–8.65%、CDS 峰值 325bp；CRWV 债价约 74 美分、CDS 约 1,155–1,289bp、已停发无担保债。",
+  "global_triggers 覆盖度、周期面板、终端需求：三项维持 warning。周期面板计数更新为：融资（加重）、利率（12/9 大概率加息）、终端需求（Intel PC 疲软至 1H27、AMD Gaming -40%）、存储价格路径（新增）。基本面六项更新为 0 红 2 黄（合约价路径、盈利修正暂缺数据）。终端需求 note 补充 Intel 『PC 放缓至少持续到 2027 上半年』。",
+  "GPU 租金触发器：维持 ok，但注明「数据口径冲突」。Silicon Data H100 $2.97 / B200 $6.94，AIMultiple H100 $3.92，Ornn B200 $9.70，不同源不可比。框架动作：固定一个主指数（建议 Silicon Data 或 Ornn）做时间序列，其他只作旁证。Token 触发器维持 ok，但本轮没有新的 OpenRouter 周量，last_checked 不应刷新为已核。",
+  "新增全局触发器『治理/监管/政策事件风险』，状态 warning：NVDA CEO 辞职又回任、SEC 会计调查传闻、对华管制两轮加码（11/16、11/24–25）、Q4 中国 DC 收入按零计。fired 条件：SEC 正式立案或财报重述，或新管制把 TSMC/ASML 的对华收入指引下调超过 10%。",
+  "hbm_memory『SK 砍 HBM4』触发器：正式关闭（结论 ok，证伪）。证据：SK 3Q26 营业利润 ₩83.3T，HBM4 的 4Q 出货和收入将超过 HBM3E，订单到 2029。供给纪律触发器维持 ok，新增证据：SK 14 份长协、₩100T 股东回报（回购而非扩产）。",
+  "power_cooling『Vertiv 披露质量』：warning → ok。Q3 有机 +55%，远高于原指引；有机订单 >+100% 已披露；FY26 有机指引上调到 37–39%。保留一个小问题：backlog 金额和 book-to-bill 仍未查到。另需复核上轮记录的 Q2 有机 17.8% 与本季 55% 之间是否有口径差。",
+  "cpu_agentic_compute 节点：新增证据 Intel DCAI +78%（Xeon 供不应求）、AMD DC +97%（EPYC 和 MI450）。新增触发器『服务器 CPU 收入同比增速连续 2 季 >30% → 重审 09 篇的『CPU 美元很少』量级假设』，状态 warning（针对我们自己的论点）。『AMD DC 中 CPU/GPU 拆分』触发器保持待定（公司未披露）。open_question『管理层 agentic AI 原话』维持 deferred，搜索中只找到 Intel Q2 新闻稿里的 agentic 表述。",
+  "macro_regime：『FOMC 12/9 再加息』ok → warning（各源概率 70–88%，12/02 标题称将加息），会后按结果改为 fired 或撤销。Brent >$120 维持 ok（WTI 已回落到约 $87）。『VIX/VIX3M >1 且 HY >400bp』维持 ok，但记录 11/20 VIX 收 35.89，VIX 这一条腿可能短暂满足，HY 腿未满足（HYG/IEF 平稳）。10Y >5.5% 维持 ok（5.08%）。",
+  "token_datacenter_demand 证据追加：NVDA FQ3 $115.8B / DC $107.6B / Q4 指引 $130B（含额外一周）/ FY28 约 +75% / 供应承诺 $390B；Rubin NVL72 已出货，占比未披露。『NVL（Grace）占比 >50%』触发器仍无数据，保持 ok/待定。",
+  "SMH 中继判定：60–65% → 50–60%（点估计 55%）。机会仓条件 ② 继续不满足：SMH 在 200 日线下 13.5%，NVDA/ASML 死亡交叉，维持关闭。纪律仓按 §7 照常执行，不因下调暂停。可以写成预先承诺：『SMH 收复 200 日线 + 1 月云厂量化 2027 capex 上修』→ 机会仓第一笔 ≤5%；『任一 2027 capex 持平/下修 或 CRWV 违约』→ 中继置信度降到 ≤40%，周期面板转红。",
+  "新事件日历：12/9 FOMC（含 SEP）+ AVGO FQ4（回应 Google TPU 8i 传闻）；约 12/10 TSMC 11 月营收；12 月中旬 Oracle FQ2（capex 与融资）；12 月中下旬 Micron FQ1（日期待核）；TrendForce 1Q27 季度价格报告；1 月底四大云厂 Q4（首次量化 2027 capex）；2 月下旬 NVDA FQ4（14 周季度口径）。",
+  "数据基础设施（写入 frontier）：(1) 资金流数据源要固定，并在报告里标注口径，至少包括 ICI 周度、BofA/EPFR 周报、ETF 份额变动法（可用 yfinance 的 sharesOutstanding 差分乘以 NAV 做自建 ETF 流量代理）；(2) 本会话 WebFetch 访问 morningstar.com、247wallst.com 被网络策略拒绝，如需原文，要在 session 网络设置中放行；(3) 本地日报的新闻标题（带 URL）可以作为免费事件流，建议加一个 grep 式事件提取命令；(4) HY OAS 和 VIX/VIX3M 仍依赖 FRED 接入。"
+ ],
+ "open_questions": [
+  "Huang 回任的正式时间和条款，以及 SEC 会计调查的范围（是否与 2025 年地区收入口径变更有关、是否会正式立案）？目前只有新闻标题与 Reuters 匿名信源。",
+  "NVDA Q4 FY27 是否确为 14 周季度？按 13 周换算后环比约 +4% 是否成立？Rubin 占 DC 收入多少？NVL 与 HGX 的出货比例是多少？",
+  "Google 削减 2027 TPU 8i 约 100 万颗（约 20%）的传闻，AVGO 会不会在 12/9 FQ4 电话会上证实或否认？这会是第一条云厂层面的 2027 订单下修证据。",
+  "四大云厂 2027 capex 的量化数字（1 月底 Q4 财报）：GOOGL「超过 $300B」的单一来源说法能否证实？MSFT 改租赁口径后，FY27 真实投资额是多少？",
+  "TrendForce 1Q27 常规 DRAM 合约价的具体季度涨幅是否 ≤+5%？11 月 DDR5 现货是否已低于合约价？中国云厂削减 2027 订单的规模有多大？",
+  "Intel DCAI +78% 和 AMD EPYC 强劲，其中量与价（ASP）各占多少？Mercury Research Q3 服务器 CPU 份额是多少？agent 沙箱对 vCPU 需求的实际贡献能否量化？",
+  "CoreWeave 停发无担保债之后，2027 年到期债务和 capex 怎么融资（资产担保？供应商融资？股权？），成本多少？Oracle FQ2 会不会再上调 capex 或追加股权融资？",
+  "暴跌期间和之后（11/5–12/2）的机构资金流：BofA/EPFR 周报、ICI 周度、Goldman 主经纪的半导体净卖出数据，能否证实「机构卖、零售买」的剪刀差在 11 月下旬仍在扩大？",
+  "12/9 FOMC 是否加息？SEP 点阵图对 2027 的路径如何？10Y 回到 5.08%、DXY 到 105，对长久期科技估值的压制会不会继续？",
+  "Anthropic IPO（11/19）及后续 AI 公司上市带来的股权供给，是否在系统性地从芯片股抽走资金（11/19 当天芯片股走弱、11/24 Anthropic 破发同日 SOX -7.9%）？"
+ ],
+ "unavailable": [
+  "Rubin 占 NVDA Q3 数据中心收入的比例；NVL（Grace）与 HGX 机柜的出货比例",
+  "任何一家云厂经官方确认的 2027 capex 具体数字（只有口头定性；GOOGL「超过 $300B」只有 aiweekly 单一来源，未证实）",
+  "AMD 数据中心收入的 CPU/GPU 拆分；AMD Q3 财报后的股价反应（AMD、INTC 不在本地自选池）",
+  "Intel 管理层在 Q3 财报中关于 agentic AI 拉动 CPU 的原话；Intel 盘前 -25% 只有单一来源，未交叉验证",
+  "Samsung 3Q26 分部数据（DS/存储营业利润）",
+  "TrendForce 1Q27 DRAM 合约价季度百分比；11 月 DRAM 现货与合约价走势；Micron FQ1 FY27 财报日期",
+  "Vertiv Q3 backlog 金额与 book-to-bill",
+  "AXT、Coherent、Lumentum 最新季度数据（搜索配额用尽，未查）",
+  "TSMC 11 月营收（约 12/10 公布）；ASML Q3 订单（公司已停止披露季度订单）",
+  "OpenRouter 最新周 token 量（本地日报只有「Google 在 OpenRouter 支出首超 Anthropic」的标题）",
+  "同一口径、可比较的 11 月 H100/B200 租金趋势（各指数口径冲突）",
+  "Goldman Prime Book 半导体净买卖的原始数据；EPFR 原始周报；暴跌后（11/5 之后）BofA Flow Show 的周度数字；ICI 周度数据",
+  "AI 相关债券 10 月和 11 月的整月发行总额（只有 10/29–11/4 一周约 $66.9B 的统计）",
+  "HY OAS 最新值和 VIX/VIX3M 比值（只能用 HYG/IEF 和 VIX 收盘价代理）",
+  "最新 CME FedWatch 12 月加息概率（各源 70–88% 不一致，时点不同）",
+  "WebFetch 被网络策略拒绝的站点：morningstar.com、247wallst.com（需在 session 网络设置中放行才能读原文）；本轮全部数字来自 WebSearch 摘要和本地 yfinance 日报"
+ ]
+}

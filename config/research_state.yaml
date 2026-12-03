@@ -39,12 +39,21 @@ meta:
       合约价二阶导转负；2027 CoWoS/InP 供给追平为前置风险。Agent→CPU：推理链第③环（tool call 重 CPU）不成立，新建 cpu_agentic_compute 节点单独立论。工具：新增
       finloop macro（多资产总览）与 finloop dca（定投回测）。⚠️ 状态：6 组员中 macro/ai_chain/chip_heat/agentic_cpu/nasdaq_dca 已完成；cash_hedge、逐主题红队核查与批评者阶段因用量限制暂停，待续（Workflow
       run wf_8987a6d2-6ea 可 resume，已完成结果有缓存）。本轮触发器状态变更以组员 web 证据为准，尚未经红队核查。
+  - date: '2026-12-03'
+    scope: 第七轮——11 月两段去杠杆复盘 + 资金流向三层证据 + AI 链 Q3 财报核对（4 组员 web 调研 + 4 红队逐条核查 + 1 批评者）
+    new_nodes: 1
+    new_tickers: 0
+    notes: 资金流：快钱（对冲基金/CTA）去风险，慢钱（VOO 11/2–11/25 +$44.5B 纪录、QQQ +$19.0B）逆势买，散户集中押 NVDA，比特币 ETF 月度纪录流出，货基 11/4 峰值后连续流出——组员「机构撤离+散户加杠杆接盘+现金是唯一避风港」经红队只保留「快钱去风险」。仓位：FMS
+      科技超配 37%→12%（仍超配）、现金 3.6%、半导体仍最拥挤 39%（均早于第二段冲击）。宏观：路径 C（油价走 A、Fed 走 B）。AI 链：Q3 基本面全面超预期，但存储价格见顶时间表、无担保 HY
+      通道暂停、capex/FCF 惩罚、纸面供给创纪录；中继置信度 60–65%→50%。SK 砍单传闻正式关闭；Vertiv 披露黄灯撤销；DRAM 合约价转黄；新增治理/监管黄灯与 flows_positioning
+      节点。CPU 节点自我修正：Intel DCAI +78%、AMD DC +97%，09 篇量级假设待重审。工具：finloop flows；macro 加 VIX 期限结构。
 global_triggers:
 - condition: 四大云厂 capex 指引环比走平或下修（总闸门）
   status: ok
-  last_checked: '2026-10-20'
-  note: Q2 轮四家 2026 指引合计 $720-745B 仍上修（GOOGL $195-205B、META $130-145B、MSFT CY26 ~$175B 为会计口径非削减、AMZN ~$220B 待核）；Alphabet
-    口头 2027「显著增加」；GS 预计 2027 ~$1.2T、约 35% 举债。Q3 检查点 10/21-10/29：任一家 2026 下修或 2027 首次口径为「持平」→ warning
+  last_checked: '2026-12-03'
+  note: Q3 无一下修：GOOGL 维持 $195–205B，AMZN 约 $220B，META 收窄到 $135–145B，MSFT CY26 约 $170B（租赁摊销 15→25 年的会计口径）。2027 仅口头上修（GOOGL「显著增加」、AMZN「meaningfully
+    more」），无数字。子观察：FCF 转负 + 股价对 capex 负反应（GOOGL 单季 FCF −$9.1B、AMZN TTM −$42.4B、AMZN 财报后 −7~9%）。下一检查点：1 月底 Q4 首次量化
+    2027：任一家低于 2026 或「持平」→ warning
 - condition: Token 量增速跌破效率增速（~3x/年）——悲观情景启动线
   status: ok
   last_checked: '2026-10-20'
@@ -52,37 +61,42 @@ global_triggers:
     2027 I/O
 - condition: GPU 租金指数转跌（算力供需反转最快信号）
   status: ok
-  last_checked: '2026-10-20'
-  note: B200 ~$8.0/hr（SemiAnalysis 9/25，3 个月 +79%；Ornn 10/19 $8.41）；H100 中位 $3.81（12 个月 +28%）。注意与 6 月 $4.08 基线口径不同
+  last_checked: '2026-12-03'
+  note: 口径冲突，无法确认 11 月方向：Silicon Data H100 $2.97（11/5）、B200 $6.94（11/19）；AIMultiple H100 $3.92；Ornn B200 $9.70（10/25）。框架动作：固定一个主指数做时间序列，其他只作旁证
 - condition: DRAM 合约价环比转负（挤出效应红利结束）
-  status: ok
-  last_checked: '2026-10-20'
-  note: 4Q26 常规 DRAM 合约价 +10-15% QoQ（1Q26 +90% → 持续减速，二阶导为负）；TrendForce 1Q27 预测（约 12 月）若 ≤+5% → warning
+  status: warning
+  last_checked: '2026-12-03'
+  note: TrendForce（11/25–27）：中国云厂削减长协外的 2027 服务器 DRAM 订单（北美云厂已吸收释放的供给）；常规 DRAM 合约价涨幅 2H27 走平、2028 转跌（熊市情形 4Q27）；NAND
+    2027 进入下行。价格路径终点信号，不是需求断崖。fired 条件不变：季度合约价环比转负
 - condition: 终端 AI 收入对 capex 覆盖度持续恶化
   status: warning
-  last_checked: '2026-10-20'
-  note: 缺口未缩小且融资结构恶化：Oracle FY27 capex $90-95B（FY26 capex/营收 82.6%）举债+股权 $40B；GS 估 2027 云厂 capex 35% 靠举债；CoreWeave
-    5 年 CDS 10/15 >1,000bp、Oracle CDS 282bp——信用市场已成为本轮 AI 回撤的领先指标
+  last_checked: '2026-12-03'
+  note: 缺口未缩小：超大规模云 FCF 转负（GOOGL 单季 −$9.1B、AMZN TTM −$42.4B）；BofA FMS 认为企业「过度投资」比例达纪录 38%
 - condition: 周期面板 ≥3 信号同时转向（docs/chain/08）
   status: warning
-  last_checked: '2026-10-20'
-  note: 按面板口径已达 3 黄：融资层（AI 债发行腰斩）、宏观利率（10Y 5.1-5.3%、Fed 加息）、终端需求破坏（PC 萎缩）+ 结构黄（覆盖度）+ 政治黄（PJM/州级）；基本面 6 项（合约价/现货倒挂/库存/capex
-    方向/盈利修正/租金）0 红 1 黄（盈利修正减速）。综合判定「牛市中继」置信度 60-65%，低于 2024-08 与 2026-07 回调时；剩余概率的主路径是 2000 式「融资收缩→2027 capex 下修→盈利修正转负」而非
-    2022 式库存周期
-- condition: AI 融资层收缩（债券发行/信用利差/银行风险转移）——2000 年电信泡沫的杀伤机制是「需求没问题→融资先断」
+  last_checked: '2026-12-03'
+  note: 黄灯项：融资层（无担保 HY 通道暂停）、利率（12/9 加息约 98% 定价）、终端需求（Intel PC 疲软至 1H27）、存储价格路径（新增）、治理/监管（新增）、覆盖度（结构）。基本面六项：0 红
+    2 黄（合约价路径、NVDA 指引按周折算环比 +4%）。中继置信度 50%（45–55%）
+- condition: AI 融资层收缩（分层阈值）——IG 层：Oracle 新发债票息 >9% 或 5 年 CDS >400bp 或被降至垃圾级；HY/neocloud 层：CoreWeave 债价 <60 美分、CDS
+    >1,500bp、利息违约或有担保再融资失败
   status: warning
-  last_checked: '2026-10-20'
-  note: AI 相关债券发行 6 月 $113B → 9 月 $23B（FT/MS）；CoreWeave 债收益率 >15%、CDS >1,000bp；Oracle 新墨西哥 $18B 贷款承压、银行探索 SRT；Hock
-    Tan 10/12「获取资本比芯片/电力更可能成为瓶颈」。fired 条件：任一 neocloud/Oracle 级主体违约或再融资失败，或 10-11 月发行继续 <$30B/月
+  last_checked: '2026-12-03'
+  note: 最接近 fired。IG 发行井喷（5 家云厂年内 >$370B，约占美国 IG 五分之一；10/29–11/4 一周约 $66.9B）——旧条件「发行 <$30B/月」方向错误，已改写。IG 层：Oracle
+    新债票息 7.0–8.65% 并同时申请增发 $10B 股票，5 年 CDS 10 月峰值约 325bp。HY 层：CoreWeave 2031 无担保债 11/25 报 74.23 美分、收益率 17.91%；CEO
+    称当前收益率下不发无担保债，转向 ≥$4B 有担保贷款（7–7.5%）。宽信用 HYG/IEF 最大回撤仅 −2.4%（本地）
 - condition: 终端需求破坏（内存挤出效应的反身性：PC/手机/游戏机萎缩 → 常规 DRAM 位元需求下滑）
   status: warning
-  last_checked: '2026-10-20'
-  note: HP 向 SEC 表示因内存涨价预计全球 PC 出货萎缩至 2027；游戏机销量 13 年新低——2018 下行周期的起点形态（当时手机/PC 先弱）。此前框架把挤出效应视为纯红利，需加入反身性路径；TrendForce
-    1Q27 合约价预测为首个验证点
+  last_checked: '2026-12-03'
+  note: 补充：Intel 称 PC 疲软至少持续到 2027 上半年（CCG −5%）；AMD Gaming 大幅下滑。挤出效应的反身性仍在
+- condition: 治理/监管/政策事件风险（单一龙头治理、SEC、出口管制）
+  status: warning
+  last_checked: '2026-12-03'
+  note: NVIDIA：黄仁勋 11/12 辞职、11/23 董事会一致投票恢复其 CEO 职务，外国情报相关独立调查继续，新设合规官与国家安全/出口管制委员会；Reuters 匿名报道 SEC 审查会计；对华管制 11/16、11/24–25
+    两轮加码；NVDA Q4 中国数据中心收入按零计。fired 条件：SEC 正式立案或财报重述，或新管制使 TSMC/ASML 对华收入指引下调 >10%
 nodes:
   token_datacenter_demand:
     label: Token→数据中心需求锚（全链有效期）
-    last_verified: '2026-10-20'
+    last_verified: '2026-12-03'
     evidence:
     - claim: Google token 量 480T→3,200T/月（YoY 7x）；agentic 乘数 5-100x/任务且渗透刚起步
       asof: 2026-06-12
@@ -108,11 +122,16 @@ nodes:
     - claim: 需求锚不确定性：OpenAI 10/8 告知投资人 9 月底年化收入 ~$50B（Q3 环比 +77%），低于流传的 $68B（后者含合作伙伴毛收入）；当日 NVDA -3%、ORCL -6%、CRWV
         -8%
       asof: '2026-10-20'
+    - claim: NVDA FQ3 FY27（11/17）：营收 $115.8B（+103%，指引 $108B），数据中心 $107.6B；FQ4 指引 $130B±3% 含第 14 周（按周折算环比约 +4%，FQ3
+        为 +20%）、毛利率 71–72%、中国 DC 按零计；FY28 增速展望上调到约 75%；供应承诺 $279B→$390B（多为内存长协）；回购授权 +$150B
+      asof: '2026-12-03'
+    - claim: 云收入加速：AWS +39.3%（backlog $578B）、Azure +48%、Google Cloud +103%（backlog 约 $561B）；CoreWeave backlog $132.5B
+      asof: '2026-12-03'
     triggers:
     - condition: 七信号面板 ≥3 越线（报告第五章，与 docs/chain/08 联动）
       status: ok
-      last_checked: '2026-10-20'
-      note: 七信号面板：需求侧三件套（租金/token/capex）全部向上；新增黄灯为电力政治与融资结构，未达 3 信号
+      last_checked: '2026-12-03'
+      note: 需求侧仍向上；黄灯集中在融资、利率、存储价格路径与治理。本轮未取得新的 OpenRouter 周量
     - condition: PJM 类电力政治风险升级为强制立法（接入冻结/强制自建）
       status: warning
       last_checked: '2026-10-20'
@@ -190,7 +209,7 @@ nodes:
       reason: 先完成 Tier 1 核验，下轮处理
   hbm_memory:
     label: HBM与存储
-    last_verified: '2026-10-20'
+    last_verified: '2026-12-03'
     evidence:
     - claim: 三强全部通过 NVDA HBM4 认证；SK 拿 Rubin 配额 60-70%
       asof: 2026-06-11
@@ -214,16 +233,21 @@ nodes:
     - claim: 估值与供给种子：MU $905 较 52 周高 $1,255 回撤 -28%（6 月「62x 正常化盈利/P/B 14x」基准需重算）；SK hynix 规划 DRAM 月产能从 ~55 万片扩至
         2030-31 年 ~100 万片——未来供给过剩的种子，设为 2028 监控项；CXMT 全球 DRAM 份额 9 月 ~10%
       asof: '2026-10-20'
+    - claim: SK hynix 3Q26（10/28，初步未审计）：营收 ₩104.6T、营业利润 ₩83.3T（利润率 80%）；预计 4Q HBM4 出货与收入超过 HBM3E；产能订到 2029、14 份长协；₩100T
+        股东回报（回购 ₩20T）
+      asof: '2026-12-03'
+    - claim: TrendForce（11/25–27）：2027 DRAM 营收 $1.15T（+69%）；合约价涨幅 2H27 走平、2028 转跌；中国云厂削减长协外 2027 订单，北美云厂吸收。MU 自
+        10/19 −20.5%（最深 −34%），可能已提前定价
+      asof: '2026-12-03'
     triggers:
     - condition: SK 砍 2026 HBM4 出货 20-30%（Rubin 延迟）传闻坐实
       status: ok
-      last_checked: '2026-10-20'
-      note: 黄灯撤销：传闻未获官方证实，Rubin 已进 NVDA Q3 指引、SK/Samsung/MU 三季度同创纪录。10/29 SK 财报核对 HBM4 出货 vs 原计划后正式关闭
+      last_checked: '2026-12-03'
+      note: 正式关闭（证伪）：SK 3Q 营业利润 ₩83.3T，HBM4 4Q 出货将超过 HBM3E，订单到 2029
     - condition: 三强任一放弃供给纪律（2028 位元供给增速 >25% 或 2027/28 capex 指引再上修 >30%）
       status: ok
-      last_checked: '2026-10-20'
-      note: 进入观察期：Micron 被问「FY27 capex >$50B 是否新常态」、Samsung/SK 均加码——若三强任一给出 2028 位元供给增速 >25% 或 2027/28 capex 指引再上修
-        >30% → warning
+      last_checked: '2026-12-03'
+      note: SK 以回购而非扩产回馈股东；TrendForce 认为 2027 供给继续偏紧
     open_questions: []
   silicon_wafer:
     label: 硅片与晶圆材料
@@ -313,7 +337,7 @@ nodes:
     open_questions: []
   power_cooling:
     label: 电源与散热
-    last_verified: '2026-10-20'
+    last_verified: '2026-12-03'
     evidence:
     - claim: VRT backlog $15B(+109%)；Rubin 冷却液流量×2 全无风扇；台达 AI 电源 >60%（⚠️ backlog $15B(+109%) 为 Q4'25 数据，已过期；此后公司连续三季未披露订单/B2B/backlog）
       asof: 2026-06-11
@@ -327,15 +351,18 @@ nodes:
     - claim: Rubin 电源：NVIDIA 公布 800VDC 合作伙伴 14 家（Infineon/MPS/Renesas 等），800V 大规模部署在 2027 Rubin Ultra；MPWR vs Infineon/Renesas
         份额仍无任何量化披露
       asof: '2026-10-20'
+    - claim: Vertiv Q3（10/28）：净销售 $4.313B（+61%）、有机 +55%、有机订单 >+100%、调整后营业利润率 25.2%；2026 有机增长指引上调到 37–39%；backlog
+        金额与 book-to-bill 未查到
+      asof: '2026-12-03'
     triggers:
     - condition: Rubin 部件定点结果公布——现有份额假设重检
       status: ok
       last_checked: '2026-10-20'
       note: 「待公布」状态已持续四个月；MPWR Q3（10 月下旬）/Infineon FQ4（11 月）电话会为下一检查点
     - condition: Vertiv 连续不披露订单/B2B/backlog 且 organic 低于自身指引
-      status: warning
-      last_checked: '2026-10-20'
-      note: Q2 organic 17.8% vs 指引 20-24%；全线上调指引同时收窄披露 = 「需求好但执行/供应链开始卡」。10/28 Q3 若恢复披露或 organic 回到指引内则撤销
+      status: ok
+      last_checked: '2026-12-03'
+      note: 撤销：Q3 有机 +55% 远高于原指引，有机订单增速已披露；需复核 Q2 有机 17.8% 与 Q3 55% 的口径差
     open_questions: []
   datacenter_power:
     label: 数据中心电力
@@ -361,7 +388,7 @@ nodes:
     open_questions: []
   cpu_agentic_compute:
     label: Agent 工作负载与 CPU（AMD/Intel 论点单独立论）
-    last_verified: '2026-10-20'
+    last_verified: '2026-12-03'
     evidence:
     - claim: 推理链逐环检验（docs/chain/09）：①agent 火热 成立；②本地部署为下一步 部分成立（隐私/离线/高频小任务）；③tool call 需要很多 CPU 不成立（调用本身微秒级，重的是工具内容且多为
         IO 等待）；④因此买 AMD/Intel 因果链断裂
@@ -375,6 +402,11 @@ nodes:
     - claim: 估值（yfinance 2026-10-19）：AMD $538、1 年 +131%、距 52 周高 -18%、fwd PE 34、trailing 137、PEG 0.53、营收增速 +50%（GPU
         驱动）；INTC $92、1 年 +149%、距高 -35%、fwd PE 44、PEG 1.36、营收 +25%——市场已为「AI 带动 CPU」付过钱
       asof: '2026-10-19'
+    - claim: Intel Q3：DCAI $7.3B（+78%，CFO 称 15 年最强），CEO 称首要任务是增加 Xeon 供给、需求「extraordinary」；11/19 首个外部 18A 客户；CCG
+        −5%，PC 疲软至 1H27；Q4 指引 $15–16B
+      asof: '2026-12-03'
+    - claim: AMD Q3：数据中心 $8.5B（+97%，占营收 64%），EPYC 需求 + MI450；Q4 指引约 $17B；CPU/GPU 拆分未披露
+      asof: '2026-12-03'
     triggers:
     - condition: Mercury Research 服务器 CPU 份额：AMD 年增 <2pp（份额故事停滞）
       status: ok
@@ -392,13 +424,17 @@ nodes:
       status: ok
       last_checked: '2026-10-20'
       note: AMD Q3 财报 11/3
+    - condition: 服务器 CPU 收入同比连续 2 季 >30% → 重审 09 篇「CPU 单位多、美元少」的量级假设
+      status: warning
+      last_checked: '2026-12-03'
+      note: 针对本仓库自己的论点：Intel DCAI +78%、AMD DC +97%。tool call 吃 CPU 的机制仍未被证明，但结果已发生；需拆分量 vs 价（缺货涨价）与 head node/沙箱贡献
     open_questions:
     - q: AMD/Intel 最新季度管理层关于「agentic AI 拉动 CPU 需求」的原话与量化口径（Q3 财报 10/29 INTC、11/3 AMD）
       status: deferred
       reason: 事件未发生，财报后核
   macro_regime:
     label: 宏观象限（全链上位约束）
-    last_verified: '2026-10-20'
+    last_verified: '2026-12-03'
     evidence:
     - claim: Fed 9/16 加息 25bp 至 3.75-4.00%（2023 年来首次，12-0），点阵图 2026 末 4.1% 暗示再加一次；9 月 CPI 同比 3.7%（核心 2.6%）、8 月 PCE
         3.4%；9 月非农 +29K、失业率 4.2%；GDPNow Q3 3.6%——「名义强、实际弱、通胀再加速」
@@ -417,27 +453,43 @@ nodes:
       asof: '2026-10-19'
     - claim: AI 信用压力：CoreWeave 5 年 CDS >1,000bp、Oracle 282bp、HY 利差 ~316bp、CCC ~1,267bp——半导体回撤发生在 TSMC 上调指引的背景下，是估值/融资成本驱动而非终端需求崩塌
       asof: '2026-10-15'
+    - claim: 路径 C 兑现：油价走 A（WTI $100.5→$87.6，Brent 截至 11/6 一周跌超 13%，霍尔木兹出口恢复），Fed 走 B（Q3 GDP 二次估计 4.3%、10 月非农 +165K、10
+        月核心 CPI 月率 +0.3%；10/28 按兵不动 10–2，两票主张加息；12/9 加息约 98% 定价，11/27 二手转述）
+      asof: '2026-12-03'
+    - claim: 利率与美元（本地 yfinance）：10Y 5.14%（10/19）→ 4.84%（11/5）→ 4.91%（11/20）→ 5.08%（12/2）；3M T-bill 4.22%；DXY 105.0
+        创 52 周新高；黄金期货 −11%、比特币 −27%（与科技同跌 = 流动性收紧而非避险）
+      asof: '2026-12-03'
+    - claim: 两段去杠杆（本地计算）：VIX 11/5 收 28.18（+70%）、11/20 收 35.89；VIX/VIX3M 倒挂 11/5–6、11/17–25 合计 9 个交易日，12/2 回到 0.91；VVIX
+        峰值 138、MOVE 106.3（11/20）；HYG/IEF 最大回撤仅 −2.4%（无信用事件）。QQQ 10/6→11/20 −19.9%，SMH 6/22→11/20 −40.2%
+      asof: '2026-12-03'
+    - claim: 估值：标普 forward PE 17.7（11/5，FactSet，2023-11 以来最低）→ 18.3（11/13）→ 约 17.1；EPS 年初至今上修 33.6%。ERP 对名义 10Y
+        约 0.4–0.8pp，对 10Y TIPS（约 2.88%）约 2.6–2.9pp——两种算法信号相反，均不作择时依据
+      asof: '2026-12-03'
     triggers:
     - condition: Brent >$120 或霍尔木兹实质关闭（滞胀路径 B）
       status: ok
-      last_checked: '2026-10-20'
-      note: Trump 称中期选举（11/3）后达成协议→路径 A（油价回落/Fed 暂停）；FedWatch 10/28 不加息 86%
+      last_checked: '2026-12-03'
+      note: WTI 回落到约 $87；霍尔木兹运量接近战前
     - condition: FOMC 12/8-9 再加息 25bp 至 4.00-4.25%
-      status: ok
-      last_checked: '2026-10-20'
-      note: 点阵图暗示再加一次；10/28 声明措辞与 Warsh 发布会为前哨
+      status: warning
+      last_checked: '2026-12-03'
+      note: 12/9 加息约 98% 定价（11/27，二手转述 CME）；增量信息在 2027 点阵与措辞。会后按结果改写
     - condition: VIX/VIX3M >1.0（backwardation）且 HY 利差 >400bp（系统性压力）
       status: ok
-      last_checked: '2026-10-20'
-      note: 10/15 VIX/VIX3M 0.89、HY 316bp；10/16 VIX 盘中 22.3 未改变结构
+      last_checked: '2026-12-03'
+      note: VIX 腿满足 9 个交易日（11/5–6、11/17–25，本地计算），HY 腿未满足（HYG/IEF 最大回撤 −2.4%，HY OAS 待 FRED 接入）。双腿未同时满足
     - condition: 10Y >5.5%（长久期与成长估值的第二道门槛）
       status: ok
-      last_checked: '2026-10-20'
-      note: 10/7 盘中 5.31% 为本轮高点
+      last_checked: '2026-12-03'
+      note: 10Y 5.08%（12/2），本期区间 4.84–5.14%
     - condition: 四大云厂 Q3 财报 2027 capex 首次口径为「持平/放缓」（与 global_triggers[0] 联动）
       status: ok
-      last_checked: '2026-10-20'
-      note: META 10/21、MSFT/GOOGL 10/28、AMZN 10/29
+      last_checked: '2026-12-03'
+      note: Q3 没有一家给出「持平/放缓」；2027 仅口头上修。检查点顺延到 1 月底 Q4
+    - condition: 路径 C 延续：12/9 点阵图 2027 中位数上移，或核心 CPI 月率连续 ≥0.3%
+      status: warning
+      last_checked: '2026-12-03'
+      note: 现金仓中间档 50–60%（路径 C）。若 12/9 出现「最后一次加息」措辞且 12/10 核心月率 <0.3% → 路径 A 推迟而非取消
     open_questions:
     - q: 10Y 升至 5.3% 中通胀预期 vs 期限溢价/财政/海外需求的分解（决定长久期是否已具配置价值）
       status: deferred
@@ -445,6 +497,55 @@ nodes:
     - q: 能源 CPI 是否二次传导至核心服务与工资（8 月实际时薪已转负）
       status: deferred
       reason: 等 10/29 PCE 与 11/10 CPI
+  flows_positioning:
+    label: 资金流与仓位面板（上位约束，周度刷新；口径见 docs/flows.md）
+    last_verified: '2026-12-03'
+    evidence:
+    - claim: 被动/顾问渠道逆势买入：VOO 11/2–11/25 +$44.5B（单月纪录，前纪录 8 月 $27.1B）、QQQ +$19.0B（同期 QQQ −8.2%）；美国 ETF 截至 11/20 一周
+        +$33.9B（etf.com/TD，经转述）
+      asof: '2026-11-25'
+    - claim: 快钱去风险：Goldman Prime 截至 11/12 当周连续第 2 周净卖美股（6 周中 5 周），科技多空比 1.5（2016 年以来最低）；Goldman 模型 CTA 一个月卖出约 $57B
+        美股、净空约 $19B（模型值）
+      asof: '2026-11-13'
+    - claim: LSEG Lipper：截至 11/25 当周全球股基 −$22.73B（14 个月最大）、美股基金 11 周最大流出；截至 11/11 当周全球股基 +$98B（6 月以来最大）；EM 股基连续
+        8 周流入
+      asof: '2026-11-25'
+    - claim: 主题资金撤离：比特币现货 ETF 11 月 ≥ −$5.39B（SoSoValue，月度纪录）；黄金 ETF 10 月 +19t → 11 月截至 11/20 一周 −20.4t（WGC）
+      asof: '2026-11-26'
+    - claim: 现金：ICI 货基 11/4 当周峰值 $8.016T → 截至 11/11 当周 −$35.7B（零售 $3.11T / 机构 $4.87T），之后 Lipper 口径连续第 3 周流出；无证据显示流入股票
+      asof: '2026-11-25'
+    - claim: 散户：截至 11/13 一周买入 NVDA 近 $2B（占散户买入 61%，Vanda）；11/12 开盘 30 分钟净买 NVDA $111M（纪录）；SOXL 10 月 +$7.27B、11 月流入低于
+        10 月；本地 SOXL/SOXS 多头成交额占比 68% vs 基线 77%
+      asof: '2026-12-02'
+    - claim: BofA FMS 11 月（11/6–12 调查，早于第二段冲击）：现金 3.6%、科技净超配 37%→12%（2006 年以来最大降幅）、做多半导体 39% 仍最拥挤、衰退预期 3%
+      asof: '2026-11-17'
+    - claim: 价量代理（finloop flows，自 10/20）：SPY/QQQ/XLK/SMH/GLD/IBIT/HYG 均「下跌+派发」；XLU、IWM、TLT「上涨+吸筹」；XLP 成交额 1.94x；反弹缩量（SPY
+        日均成交额 11/20 当周 $60.2B → 本周 $33.5B）
+      asof: '2026-12-02'
+    triggers:
+    - condition: 机构层拥挤未出清：FMS 现金 <4% 且做多半导体仍为第一拥挤交易
+      status: warning
+      last_checked: '2026-12-03'
+      note: 现金 3.6%、半导体 39% 居首（均为第二段冲击前读数）。12 月 FMS 现金 ≥4.5% 且半导体不再居首 → 撤销
+    - condition: 快钱加速撤离：GS Prime 美股连续 ≥3 周净卖，且 Lipper 全球股基单周流出 >$20B
+      status: warning
+      last_checked: '2026-12-03'
+      note: GS 6 周中 5 周净卖（截至 11/12）；Lipper 全球股基 −$22.73B（截至 11/25）
+    - condition: 慢钱转向：VOO/QQQ 月度净流出（被动/顾问渠道开始撤离）
+      status: ok
+      last_checked: '2026-12-03'
+      note: 11 月 VOO/QQQ 均为纪录级流入。这是 AI 主题继续破裂时最大的未出清仓位所在，一旦转向即升级
+    - condition: 主题资金撤离：比特币现货 ETF 与黄金 ETF 同月净流出（流动性收紧）
+      status: warning
+      last_checked: '2026-12-03'
+      note: 11 月两者同时流出；12 月 WGC 月报与 SoSoValue 月度数据复核
+    open_questions:
+    - q: 12 月 BofA FMS：机构层是否出清（现金 ≥4.5%、半导体不再居首、科技转为净低配）
+      status: deferred
+      reason: 12 月中旬发布，事件未发生
+    - q: 官方流量源本地接入（FRED 净流动性/HY OAS、CFTC TFF 期货持仓、ICI、SPDR/iShares 份额历史、GLD 吨数）
+      status: deferred
+      reason: 网络已放行，但自动模式权限拦截直接下载；需用户在权限设置中放行后接入（公式已实现并测试）
 # 下轮探索边界（饱和度判断：上轮已挖角落不重复，资源投向这里）
 frontier:
 - EUV 光刻胶链再往上（树脂单体/光酸发生剂供应商）
@@ -458,3 +559,7 @@ frontier:
 - 州级大负荷费率法对 DC 运营商成本模型的量化（NJ/VA/NY）
 - 按资本开支资金来源（经营现金流 vs 债务/租赁）给 AI 产业链公司分层，CDS 进监控面板
 - 基本面数据第二来源（yfinance .info 单点故障，screen 在 429 时不可用）
+- 官方资金流源本地化：放行权限后为 FRED/CFTC/ICI/SSGA/iShares/SPDR Gold 写 provider（用真实文件验证解析器，不盲写）
+- AI 纸面供给追踪：AI 相关 IPO（Anthropic 约 $92B）与超大规模云 IG 月度发行额，作为估值压缩的供给侧变量
+- GPU 租金固定主指数（Silicon Data 或 Ornn）时间序列，其他源只作旁证
+- 服务器 CPU 量 vs 价拆分（Mercury 份额 + Intel/AMD ASP 口径），裁决 09 篇量级假设

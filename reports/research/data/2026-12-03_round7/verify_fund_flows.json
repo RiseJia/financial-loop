@@ -1,0 +1,98 @@
+{
+ "topic": "资金流向：钱从哪里来、到哪里去（红队复核，基准日 2026-12-03）",
+ "verdicts": [
+  {
+   "claim": "ETF.com：美国 ETF 11 月全市场净流入 +$221B，YTD $1.963T；其中股票 ETF 约 +$192B（ETF Trends 转述）",
+   "verdict": "unverifiable",
+   "correction": "$221B 和 $192B 都没有找到独立来源。能核实的是：截至 11/20 的一周美国 ETF 净流入 +$33.9B，YTD 约 $1.9T（as-of 11/20，InvestmentNews 引 TD Securities，周度/累计，美元）。YTD 量级与研究员一致，月度 $221B 与股票 ETF $192B 只能暂列待核。etf.com 原页在本会话网络中无法解析，没能直接抓取。",
+   "source_url": "https://www.investmentnews.com/etfs/etf-market-surges-past-15-trillion-in-a-selloff-driven-week/269168"
+  },
+  {
+   "claim": "VOO 11 月 +$45.6B（单月纪录，前纪录 8 月 $27.1B），QQQ +$20.4B（单月纪录），QQQ 月内 6 天净流出",
+   "verdict": "corrected",
+   "correction": "能核实的窗口只到 11/25：11/2–11/25 VOO +$44.5B（单月纪录，前纪录 8 月 $27.1B 这一点确认）；QQQ +$19.0B，同期 QQQ 下跌 8.2%，有 7 天净流出，不是 6 天（etf.com 数据，经 Benzinga/KuCoin 转述，美元）。全月 $45.6B/$20.4B 没有核实。研究员说的『月内最大跌幅约 12%、月末收跌不足 5%』与『截至 11/25 下跌 8.2%』口径不同，需要统一。",
+   "source_url": "https://www.kucoin.com/news/flash/voo-and-qqq-record-63-6-billion-inflows-in-november-despite-market-dips"
+  },
+  {
+   "claim": "SOXL 11 月净流入约 +$7B；截至 11/20 一周 +$2.7B；韩国散户 10/20–11/19 买入约 $1.85B；本轮杠杆散户买入幅度大于上一轮",
+   "verdict": "corrected",
+   "correction": "『约 $7B』很可能是 10 月的数字：247wallst 报道 SOXL 10 月净流入 $7.27B，同月 SOXL 下跌 47.89%。11 月能核实的是：截至 11/20 一周约 +$2.7B（Crypto Briefing）；11/23 当周截至 11/26 累计 +$1.9B，其中周一一天 +$1.7B（Kobeissi，经 technews.tw 转述）。Crypto Briefing 给出的『一个月』区间是 $4.4–5.2B。韩国散户 $1.85B（10/20–11/19）确认。所以『这一轮整月约 $7B、幅度更大』不成立：11 月杠杆散户的流入并没有超过 10 月。",
+   "source_url": "https://247wallst.com/investing/2026/11/03/dip-buyers-in-leveraged-tech-etfs-are-getting-crushed/"
+  },
+  {
+   "claim": "LSEG Lipper 截至 11/25 当周：全球股基 -$22.73B，14 个月最大；EM 股基 +$0.971B，连续第 8 周流入；货基第三周流出，报道数字 $49.42B",
+   "verdict": "confirmed",
+   "correction": "确认：全球股基 -$22.73B，为 2025-09-17 以来最大单周流出；EM +$971M，连续第 8 周；货基连续第 3 周流出，报道数字 $49.42B（原文措辞仍可能指当周金额）；另有全球债基连续第 3 周流出 -$3.51B。补充背景：MSCI ACWI 在该周触及 4/8 以来最低点，随后反弹约 3.5%，所以这一周同时包含了低点和反弹。（Reuters/LSEG Lipper，美元，周度，含共同基金+ETF）",
+   "source_url": "https://www.devdiscourse.com/article/international/4013123-graphic-global-equity-funds-log-biggest-weekly-outflow-in-14-months"
+  },
+  {
+   "claim": "LSEG Lipper 截至 11/25 当周美股基金 -$30.57B（9/9 以来最大）",
+   "verdict": "unverifiable",
+   "correction": "方向确认：Reuters 11/27 标题为『美股基金录得 11 周来最大流出，科技股抛售拖累』，约等于『近三个月最大』，与『9/9 以来最大』吻合。具体金额 $30.57B 没有在搜索摘要里找到，原页在本会话网络中无法解析。",
+   "source_url": "https://thedailyguardian.com/business/us-equity-funds-post-biggest-outflows-in-11-weeks-as-tech-rout-weighs-778534/"
+  },
+  {
+   "claim": "ICI：截至 11/11 当周 MMF -$35.72B 至 $7.98T；零售 -$4.40B 至 $3.11T，机构 -$31.32B 至 $4.87T（11/4 当周为 $8.016T 峰值）",
+   "verdict": "confirmed",
+   "correction": "确认（ICI 周度，美元）：其中政府型 -$32.76B、优先型 -$1.11B、免税型 -$1.86B。$7.98T + $35.72B ≈ $8.016T，与 11/4 当周的峰值自洽。11/18 之后的周度数据仍未取得。",
+   "source_url": "https://www.ici.org/research/stats/mmf"
+  },
+  {
+   "claim": "BofA Flow Show（EPFR）截至 11/4 当周：货基 +$140.4B、股基 +$89.2B、科技 +$9.8B",
+   "verdict": "unverifiable",
+   "correction": "搜索没有找到任何 2026 年 11 月 Flow Show 报道 $140.4B，命中的都是 2022–2025 年的旧周报。在独立来源出现之前，这条 EPFR 数字不应进报告正文。",
+   "source_url": "https://ca.investing.com/news/stock-market-news/bofa-flow-show-money-market-crypto-funds-log-big-inflows-3804941"
+  },
+  {
+   "claim": "Goldman 主经纪：截至 11/13 的六周科技净卖出为十年来最激进；单周单股做空为 2022 年 6 月以来最多；6 周中 5 周净卖",
+   "verdict": "corrected",
+   "correction": "能核实的是：(a) 截至 11/12 当周连续第 2 周净卖美股，6 周中有 5 周净卖；当周 11 个板块中 8 个被净卖，IT、金融、医疗、必需消费领跑（Hedgeweek 11/17）。(b) 『2016 年有数据以来最大比例的科技减仓』说的是截至 10/15 的 5 个交易日，在本轮窗口之前；10 月两周科技净卖约 $20B。(c) 10 月主经纪净杠杆 -4.2pp 至 73.4%；科技多空比为 2016 年以来最低。研究员把『十年纪录』套在了『截至 11/13 的六周』上，日期错位。『单股做空为 2022 年 6 月以来最多』没有核实。",
+   "source_url": "https://hedgeweek.com/news/hedge-funds-sell-us-equities-for-second-week-as-technology-positions-unwind"
+  },
+  {
+   "claim": "Goldman 主经纪：截至 11/26 当周对冲基金一个月来首次净买入美股（主要通过指数/ETF）",
+   "verdict": "unverifiable",
+   "correction": "没有找到 2026 年的对应报道。命中的『净买入』报道都是 2025 年 11 月的。Hedgeweek 11/26 的报道方向相反：客户连续 5 周降低敞口，随后在 ETF 上加空（覆盖的大概是截至 11/20 的一周）。所以『对冲基金已转为净买入』目前不能作为支撑性事实使用。",
+   "source_url": "https://hedgeweek.com/news/hedge-funds-cut-equity-exposure-for-fifth-week-as-inflows-hit-150bn"
+  },
+  {
+   "claim": "Goldman 交易台：CTA 一个月卖出约 $57B 并转为净空约 $19B；之后一周系统性基金卖出约 $70B 全球股票；12/1 称 CTA 卖出基本完成、仓位指向买入",
+   "verdict": "corrected",
+   "correction": "$57B 卖出、净空约 $19B 确认，口径是美股、Goldman 模型估算。时序和性质需要修正：11/27 的交易台报告说上一周系统性基金已卖出约 $70B 全球股票，并预计下一周再卖约 $100B；基准情景是 12 月初企稳、转为温和净买入，这是预测。『接近衰竭』的另一份 Goldman 文本给出的是过去一个月全球卖出约 $190B，日期不明。所以『CTA 卖完转买』是模型情景，不是已发生的资金流；$57B（美股）、$70B/$100B/$190B（全球）口径不同，不能并列。",
+   "source_url": "https://www.roic.ai/news/goldman-sachs-warns-of-100-billion-more-in-systematic-selling-sees-early-december-stabilization-11-27-2026"
+  },
+  {
+   "claim": "JPMorgan：散户日均净买入从 1 月约 $2.3B 降到 11 月约 $0.5B，为 2025 年 1 月以来最低",
+   "verdict": "unverifiable",
+   "correction": "没有找到任何来源。能找到的散户数据方向相反：Vanda 显示截至 11/13 一周散户买入 NVDA 近 $2B，占散户买入股票+ETF 的 61%；另有报道称散户三个交易日买入 NVDA 约 $1.6B。JPM 的『$0.5B/日』在核实前不能用作『散户广度收缩』的证据。",
+   "source_url": "https://hedgeweek.com/news/retail-investors-pour-1-6bn-into-nvidia-despite-ai-selloff"
+  },
+  {
+   "claim": "Vanda：11/12 开盘 30 分钟散户净买入 NVDA $111M，为有记录以来最大；11 月散户净买 NVDA+Anthropic $4.4B、净卖其他单股 $1.4B",
+   "verdict": "confirmed",
+   "correction": "$111M 确认：毛买约 $455M、毛卖约 $345M，为纪录开盘半小时净流入，当天是周四（11/12 确为周四）。另据报道，11/16 前后散户买盘已在 NVDA 财报前明显降温。『+$4.4B / -$1.4B』拆分没有在搜索中核实到，只能标为单一来源。",
+   "source_url": "https://cryptobriefing.com/retail-investors-pull-back-nvidia-record-buying/"
+  },
+  {
+   "claim": "美国比特币现货 ETF 11 月净流出 -$5.78B 至 -$6.20B，为月度纪录（前纪录 6 月 $4.51B）；IBIT 单日最大流出约 $541–545M（11/19）",
+   "verdict": "corrected",
+   "correction": "『月度纪录、超过 6 月 $4.51B』确认，但能核实的数字较低：SoSoValue 截至约 11/26 为 -$5.39B；Farside 截至 11/23 为 -$4.71B，其中 IBIT 约占 85%。全月 -$5.78B 至 -$6.20B 没有核实。日期也需修正：IBIT -$541.1M 发生在 11/19，-$544.7M 是下一个交易日（11/20）刷新的纪录，两者不是同一天。",
+   "source_url": "https://www.digitaltoday.co.kr/en/view/131599/bitcoin-etfs-post-5-39-billion-november-outflows-biggest-monthly-net-redemption"
+  },
+  {
+   "claim": "WGC：10 月全球黄金 ETF +19t（+$2.7B），持仓纪录 4,275t；北美 -4.5t（-$512M）",
+   "verdict": "confirmed",
+   "correction": "确认（WGC 月报，吨/美元）。Q3 全球黄金 ETF +211t。WGC 11 月整月月报尚未查到，研究员截至 11/20 的周度数据（-20.4t）这轮没有复核。",
+   "source_url": "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/11"
+  },
+  {
+   "claim": "BofA 11 月 FMS：现金 3.9%→3.6%（卖出区）；做多半导体仍最拥挤，39%（10 月 45%）",
+   "verdict": "confirmed",
+   "correction": "确认。需要补充两点关键背景：(1) 调查时间是 11/6–11/12，早于 11/16–20 的暴跌周，所以『现金 3.6% = 未出清』是暴跌前的读数，现金 3.6% 为 8 月以来最低；(2) 同一份调查里科技净超配从 37% 降到 12%，半导体拥挤度从 7 月峰值 82% 降到 10 月 45%、11 月 39%。也就是说，机构的科技仓位在暴跌前一个月就已大幅下调。",
+   "source_url": "https://benzinga.com/z/48922720"
+  }
+ ],
+ "counter_thesis": "最强反方：这 6 周的资金图不是『机构撤离 + 散户接盘 + 现金是唯一避风港』，而是三件事：快钱（对冲基金、CTA）去风险；慢钱和被动渠道照常买；半导体去拥挤已进入后段。短端现金反而在漏钱。\n\n（1）慢钱和被动渠道没有撤。同一个下跌窗口里，etf.com 数据显示 11/2–11/25 VOO +$44.5B（单月纪录），QQQ +$19.0B，同期 QQQ 下跌 8.2%。美国 ETF 截至 11/20 一周 +$33.9B，YTD 约 $1.9T。研究员自己的清单里，Lipper 截至 11/18 当周美股基金 +$45.71B（本轮未复核），EPFR 同周全球股基 +$66.6B、科技基金连续 8 周流入。被卖出的主要是对冲基金和 CTA 的敞口（Goldman 模型估算 CTA 一个月卖出约 $57B 美股），不是长线资金在撤。把 VOO/QQQ 的纪录流入归为『散户接盘』也有问题：这类产品的主力买家是 RIA、模型组合和税损换仓。\n\n（2）『散户加杠杆接盘、幅度更大』被高估。SOXL 的 $7.27B 是 10 月的数字。11 月可核实的是截至 11/20 一周 +$2.7B、11/23 当周前三日 +$1.9B，Crypto Briefing 的一个月区间是 $4.4–5.2B，都低于 10 月。杠杆散户在 10 月已经承受了 SOXL -47.9% 的损失，『还需要一次二次下探让杠杆散户止损』的前提不扎实。真正能确认的散户行为是高度集中：截至 11/13 一周散户买入 NVDA 近 $2B，占散户买入的 61%；11/12 开盘半小时净买 $111M，创纪录。这是单票押注，不是广泛加杠杆。JPM『散户日均 $2.3B→$0.5B』查无来源。\n\n（3）去拥挤处在后段，不是中段。BofA 11 月 FMS（11/6–12 调查，在 11/16–20 暴跌之前）显示，科技净超配一个月从 37% 降到 12%，半导体拥挤度从 7 月 82% 降到 10 月 45%、11 月 39%。Goldman 统计的对冲基金科技多空比降到 2016 年以来最低，10 月主经纪净杠杆下降 4.2pp，CTA 已净空约 $19B。研究员用来证明『未出清』的 FMS 现金 3.6%，采样时间早于最恐慌的一周。\n\n（4）『短端现金是唯一真正吸钱的避风港』与数据相反。ICI 截至 11/11 当周 MMF -$35.72B；Lipper 截至 11/25 货基连续第 3 周流出（报道数字 $49.42B）。T-bill ETF 约 +$8B/月是二手数字，不到 VOO 单只 11 月流入的五分之一（两者同为 ETF 月度口径）。EPFR『11/4 货基 +$140.4B』查无来源。\n\n（5）研究员给出的『当下支撑』里，两条是预测或未核实的信息：『CTA 卖完转买』是 Goldman 模型情景，11/27 交易台还在预计下一周全球系统性卖出约 $100B；『对冲基金 11/26 当周转为净买入』只找到 2025 年的同类报道，而 Hedgeweek 11/26 报道的是对冲基金在 ETF 上加空。\n\n反方对研究员也有一点部分支持：如果 AI 主题真的破裂，最大的未出清仓位是被动/顾问渠道和 NVDA 单股散户，而不是已经降杠杆的对冲基金。出清的主体与研究员说的不同。",
+ "survives": false,
+ "revised_summary": "【资金流向修订结论（as-of 2026-12-02，红队复核后）】\n一句话：过去 6 周（10/20–12/02）是快钱（对冲基金、CTA）去风险，被动与顾问渠道照常买入，散户把买盘押在 NVDA 和杠杆半导体上。短端现金没有成为吸金主力，半导体去拥挤已进入后段。研究员原结论中『机构撤离 + 散户接盘 + 现金是唯一避风港』只有『快钱去风险』这一条完整成立。\n\n一、已核实的事实（口径各不相同，不可相加）\n- LSEG Lipper（周度，基金+ETF，美元）：截至 11/25 当周全球股基 -$22.73B，为 2025-09-17 以来最大；EM 股基 +$0.971B，连续第 8 周流入；货基连续第 3 周流出（报道数字 $49.42B）；全球债基 -$3.51B。同周美股基金为 11 周来最大流出，具体金额未核实。MSCI ACWI 该周先触及 4/8 以来低点，再反弹约 3.5%。\n- etf.com（经 Benzinga 转述，美元）：11/2–11/25 VOO +$44.5B（单月纪录，前纪录 8 月 $27.1B），QQQ +$19.0B（同期 -8.2%，7 天净流出）。美国 ETF 截至 11/20 一周 +$33.9B，YTD 约 $1.9T（TD Securities）。\n- ICI（周度）：截至 11/11 当周 MMF -$35.72B 至 $7.98T（零售 $3.11T / 机构 $4.87T），11/4 当周为 $8.016T 峰值。\n- Goldman 主经纪：截至 11/12 当周对冲基金连续第 2 周净卖美股（6 周中 5 周），IT、金融领跑；10 月净杠杆 -4.2pp 至 73.4%，科技多空比为 2016 年以来最低。Goldman 交易台模型：CTA 一个月卖出约 $57B 美股，净空约 $19B。\n- BofA FMS（11/6–12 调查，早于 11/16–20 暴跌）：现金 3.9%→3.6%；科技净超配 37%→12%；做多半导体仍居最拥挤首位，但已从 7 月 82%、10 月 45% 降到 39%。\n- 散户：Vanda 数据显示截至 11/13 一周散户买入 NVDA 近 $2B，占散户买入的 61%；11/12 开盘 30 分钟净买 $111M，创纪录。SOXL 10 月净流入 $7.27B（同月 SOXL -47.9%）；11 月可核实的是截至 11/20 一周 +$2.7B、11/23 当周前三日 +$1.9B；韩国散户 10/20–11/19 净买约 $1.85B。\n- 避险资产：比特币现货 ETF 11 月流出创月度纪录（超过 6 月 $4.51B），SoSoValue 截至约 11/26 为 -$5.39B，Farside 截至 11/23 为 -$4.71B；IBIT 11/19 -$541M、11/20 -$545M 先后刷新单日纪录。WGC：10 月黄金 ETF +19t（+$2.7B），持仓纪录 4,275t；11 月整月待 WGC 月报。\n\n二、解读（非事实）\n1. 卖方以快钱为主：对冲基金和 CTA 在去风险，加密和黄金 ETF 也在流出，与 BTC、金价下跌一致。长线和被动渠道没有撤离，VOO/QQQ 逆势创纪录。这部分流入的主体是顾问、模型组合和税损换仓，不宜解读为『散户抄底』。\n2. 散户行为的准确说法是『集中押注 NVDA』，而不是『广泛加杠杆接盘』。11 月 SOXL 流入低于 10 月，杠杆散户在 10 月已承受重大损失。\n3. 半导体去拥挤处在后段：FMS 科技超配一个月下降 25 个百分点，对冲基金科技多空比为 10 年最低，CTA 已净空。剩余未出清的仓位主要在被动渠道和 NVDA 单股散户，不在对冲基金。chip_heat 维持黄灯；『出清确认』条件建议改为 12 月 FMS（调查覆盖暴跌后）中半导体拥挤度不再居首、科技净超配转为低配，并配合 SOXL 连续净赎回。\n4. 短端现金不是吸金主力：MMF 11 月中下旬连续流出，没有证据显示这些钱流入股票。『MMF 是 Fed 转向后的燃料、不是当下买盘』这一判断保留。\n5. 『CTA 卖完转买』『对冲基金 11/26 当周转为净买入』目前只是模型情景或未核实信息，不能当作已发生的支撑。11/27 Goldman 交易台仍预计下一周全球系统性卖出约 $100B，基准情景是 12 月初企稳。\n\n三、未核实、暂不进正文：11 月全市场 ETF +$221B、股票 ETF +$192B；VOO/QQQ 全月数字；EPFR 11/4 货基 +$140.4B；JPM 散户日均 $2.3B→$0.5B；Vanda『NVDA+Anthropic +$4.4B / 其他 -$1.4B』；美股基金 -$30.57B 的具体金额；Goldman 对冲基金 11/26 当周净买入；BTC ETF 全月 -$5.78B 至 -$6.20B。etf.com、hedgeweek.com、investing.com 等原页在本会话网络中无法解析，以上全部基于搜索摘要。研究输入，不是投资建议。"
+}

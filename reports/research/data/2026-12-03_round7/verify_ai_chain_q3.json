@@ -1,0 +1,98 @@
+{
+ "topic": "AI 产业链 Q3 财报季核对（红队复核）",
+ "verdicts": [
+  {
+   "claim": "NVIDIA FQ3 FY27 营收 $115.8B（+103%），数据中心 $107.6B（+110%），GAAP 毛利率 74.8%，non-GAAP EPS $2.68；Q4 指引 $130.0B ±3%，毛利率 71–72%，Q4 多一周，不计中国 DC 算力收入",
+   "verdict": "confirmed",
+   "correction": "官方新闻稿确认全部数字：GAAP/non-GAAP 毛利率 74.8%/74.9%，GAAP EPS $2.70，non-GAAP EPS $2.68；Q4 含额外一周、中国 DC 按零计。『比一致预期约 $109B 高』本轮未独立核实。『剔除第 14 周后环比约 +4%』是研究员按 13/14 线性折算的计算值（$120.7B），不是公司口径。",
+   "source_url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx"
+  },
+  {
+   "claim": "Huang 11/12 辞职；约 11/23『传出』将回任，正式条款未核实（仅有新闻标题）",
+   "verdict": "corrected",
+   "correction": "复职不是传闻，是正式公告：11/12 公司宣布 CEO 交接（Kress 任临时 CEO，Harvey C. Jones 任首位董事会主席）；11/18 主席还称无意让 Huang 复职；11/23 董事会一致投票恢复 Huang 的 President、CEO 和董事职务，理由是收到美国政府高层意见、认定复职无国家安全风险。附带条款：外国情报相关的独立调查继续进行到结束；新设 Chief Compliance Officer 职位；成立全部由独立董事组成的 National Security and Export Control Committee；Kress 继续任 CFO。当日 NVDA 涨近 30%（与本地 +31.5% 一致）。",
+   "source_url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/ ; https://www.scmp.com/tech/article/3374812/nvidia-board-says-it-has-no-plans-reinstate-jensen-huang-ceo"
+  },
+  {
+   "claim": "11/5 SOX 单日 -12.25%，收于 9,011.14，是有记录以来第二大单日跌幅、2020/3/16 以来最大",
+   "verdict": "confirmed",
+   "correction": "数字确认，但只有 247wallst 一个来源（AlphaMaven 转载，文中提到 Reuters 专栏作者的说法），属单一来源。研究员漏了一个关键背景：当日 SOX 已比 6/22 创纪录收盘 14,634.72 低 38.4%，5 个交易日跌 21.8%，是 4/28 以来首次收在 10,000 下方。也就是说，在 Huang 辞职、SEC 传闻、Anthropic IPO 之前，半导体已经处于 4 个多月的技术性熊市。当日 SMH -11.21% 收 $447.73（12/02 收 $455.42，基本回到同一水平），SOXX -12.15%。",
+   "source_url": "https://247wallst.com/investing/2026/11/06/chip-stocks-just-had-their-second-worst-day-on-record/"
+  },
+  {
+   "claim": "BofA 11 月 FMS：科技净超配从 37% 降到 12%，为 2006 年 6 月以来最大单月降幅（研究员据此解读为『机构仓位已大幅出清』）",
+   "verdict": "confirmed",
+   "correction": "读数确认（口径：净超配占比，调查窗口 11/6–11/12，样本 169–193 位经理、AUM $461–526B）。解读需要修正：(1) 调查在 11/20 第二轮暴跌之前完成；(2) 科技仍是净超配 12%，不是低配；(3) 现金比例 3.6%（另一来源为 3.7%），是 8 月以来最低，低于 BofA 自己的 4%『卖出信号』线；(4) BofA 明确说科技历史上最好的入场点出现在投资者转为『低配』时。所以只能说『从高位减配』，不能说『已出清』。",
+   "source_url": "https://www.wealthprofessional.ca/investments/equity-markets/us-fund-managers-drop-tech-to-a-net-12-overweight-bofa/394053 ; https://hedgeco.net/news/?p=92646"
+  },
+  {
+   "claim": "对冲基金去杠杆速度追平 2020 年 3 月；2023 年以来首次低配 AI（数据商未标明，仅有标题）",
+   "verdict": "corrected",
+   "correction": "能查到的 Goldman 主经纪（Prime）数据与这个量级不符：10 月全书净杠杆降到 73.4%，是 7 个月来最大的单月降幅（Hedgeweek 标题『fastest pace since March』应指 2026 年 3 月，不是 2020 年 3 月）；两周卖出约 $200 亿科技股，接近 7 月的 $230 亿；11 月中旬对冲基金连续第二周净卖美股，Goldman 自称是『轮动而不是全面撤离』；连续 4 周净卖半导体后，半导体净敞口仍处于过去 5 年第 98 百分位（该文日期未确证）。『去杠杆追平 2020/3』找不到原始数据支持；『首次低配 AI』与 98 百分位的说法冲突，在找到原始数据前应删去。",
+   "source_url": "https://hedgeweek.com/news/hedge-funds-slash-leverage-at-fastest-pace-since-march-amid-october-losses ; https://hedgeweek.com/news/hedge-funds-sell-us-equities-for-second-week-as-technology-positions-unwind ; https://thenextweb.com/news/hedge-funds-sell-chip-stocks-fourth-week"
+  },
+  {
+   "claim": "SOXL 截至 11/20 当周流入约 $2.7B，一个月累计 $4.4–5.2B；韩国散户 20 个交易日净买入 SOXL 约 $1.3B",
+   "verdict": "corrected",
+   "correction": "『约 $2.7B/周』和『$4.4–5.2B/月』有 Crypto Briefing、Econotimes 两个来源，均为估算值（口径：单只 ETF 净申购，美元）；technews.tw 把 $2.7B 写成『上一周』的数，并称下一周至今又流入 $1.9B，所以周次可能差一周。韩国散户的数字写错了：Econotimes 给出的是韩国投资者 10/20–11/19 净买入 SOXL 约 $1.85B；$1.3B 是 technews 给出的『美国散户』20 个交易日净买入，两个数是不同口径。",
+   "source_url": "https://cryptobriefing.com/soxl-inflows-traders-buy-chip-dip/ ; https://econotimes.com/SOXL-Draws-2-7-Billion-as-Traders-Seek-Leveraged-Chip-Exposure-1780867 ; https://finance.technews.tw/2026/11/27/us-semiconductor-stocks-bloodbath-korean-retail-investors-buy-dip-soxl/"
+  },
+  {
+   "claim": "SOXX 11/25 单日流入约 $1.85B（11/11 以来最大），作为散户和 ETF 在抄底的证据",
+   "verdict": "corrected",
+   "correction": "日期错了：Unusual Whales 的文章发于 11/25，但这笔流入发生在 11/23（周一，即董事会宣布 Huang 复职、芯片暴涨的那天）。这是追涨，不是抄底。口径是按当日价格和份额创设推算的估算值，约占 AUM（$33.95B）的 5.4%，是此前 3 个月日均的约 4 倍。次日（11/24）SOXX 跌 8.3%，仍有约 $470.5M 流入；但 SOXX 近 3 个月合计仍净流出约 $511.6M，并不支持『ETF 持续吸金』的说法。",
+   "source_url": "https://unusualwhales.com/news/soxx-semiconductor-etf-outsized-inflow-2026-11-25"
+  },
+  {
+   "claim": "BofA 周报（底层 EPFR）：科技基金截至 11/4 当周净流入 $9.8B，4 周累计 +$44.6B",
+   "verdict": "confirmed",
+   "correction": "确认，但只有二手来源（FourWeekMBA 转述 Investing.com，作者自称没有读过 BofA 原文）。补充：4 周 $44.6B 是 7 月以来最多，占全球股票基金同期创纪录 $265.6B 的 16.8%；同周货币基金流入 $140.4B。这是 11/5 暴跌前的数据，只能说明暴跌前的拥挤程度，不能用来判断暴跌后机构是否已经离场。",
+   "source_url": "https://fourweekmba.com/ai-bofa-marks-peak-ai-concentration-as-tech-funds-draw-44-6b/"
+  },
+  {
+   "claim": "LSEG Lipper：科技行业基金截至 11/11 当周净流入 $2.62B，年初至今约 $222B",
+   "verdict": "confirmed",
+   "correction": "数字确认（二手来源；该文同时引用了 BofA 和 LSEG Lipper，口径归属有点模糊）。研究员漏了更重要的同源数据：截至 11/11 当周，全球股票基金净流入约 $98B（另一来源为 $98.3B），是 6 月以来最大。也就是说，11/5 暴跌后的第一周，基金端非但没有投降，反而是大幅流入，这与『机构已出清』相反。",
+   "source_url": "https://cryptobriefing.com/global-equity-funds-98-billion-inflows/"
+  },
+  {
+   "claim": "资金流剪刀差：机构卖、散户和杠杆 ETF 买，散户还没投降",
+   "verdict": "refuted",
+   "correction": "散户这一半与数据不符：截至 11/21 当周，散户净卖出科技 ETF 约 $250M，是至少两年来最大的单周卖出；散户股票 ETF 总买入降到约 $2.5B，接近 2023 年末以来的最低周度水平（Crypto Briefing 转述 Kobeissi Letter，底层数据商未标明，属单一来源）。本地价量代理显示，SOXL/SOXS 多头成交额占比近 20 日为 68%，低于前 120 日基线 77%（-9pp）。更准确的描述是：散户内部分化，杠杆 ETF 在事件日追涨，非杠杆科技 ETF 在卖。机构这一半见上面 FMS 和 Goldman 两条（仍净超配）。",
+   "source_url": "https://cryptobriefing.com/retail-investors-sell-250m-tech-etfs/ ; /home/user/financial-loop/reports/flows/2026-12-03.md"
+  },
+  {
+   "claim": "SK hynix 3Q26（初步、未审计）营收 ₩104.6T，营业利润 ₩83.3T，营业利润率 80%；预计 4Q26 HBM4 的出货和收入都将超过 HBM3E",
+   "verdict": "confirmed",
+   "correction": "确认：营收 ₩104.6155T，营业利润 ₩83.3338T，营业利润率 80%（10/28 公布，初步未审计），高于 LSEG SmartEstimates。『HBM4 超过 HBM3E』是公司对 4Q 的预期，不是 3Q 已经发生的事实；3Q 的 DRAM 增长主要来自服务器 DDR5，HBM4 当季才开始规模出货。",
+   "source_url": "https://www.koreatimes.co.kr/business/companies/20261028/sk-hynix-logs-record-q3-operating-profit-of-628-bil"
+  },
+  {
+   "claim": "TrendForce（11/25–27）：中国云厂削减 2027 年存储订单；2027 DRAM 营收 $1.15T（+69%）；DRAM 合约价涨幅 2H27 走平、2028 转跌（熊市情形 4Q27）；NAND 1Q27 起跌",
+   "verdict": "confirmed",
+   "correction": "数字确认，但研究员漏了一个影响解读的细节：中国云厂从 2026 年 Q4 初开始削减的是长协以外的 2027 服务器 DRAM 订单，释放出来的供给已被北美云厂迅速吸收，TrendForce 认为 DRAM 整体需求仍然强劲、2027 年供给继续偏紧。基准情形下 2028 年转跌（1Q28 起）与服务器出货增速放缓挂钩。NAND 2027 年营收 +29% 至 $419.3B，价格进入下行周期。结论：这是价格路径的终点信号，不是需求断崖。",
+   "source_url": "https://trendforce.com/presscenter/news/20261125-13321.html ; https://trendforce.com/presscenter/news/20261127-13327.html ; https://www.kitguru.net/components/memory/joao-silva/trendforce-forecasts-nand-flash-price-fall-starting-in-q1-2027/"
+  },
+  {
+   "claim": "CoreWeave 债收益率 16–18%、宣布不再发无担保债，等于 HY/neocloud 融资通道基本关闭",
+   "verdict": "corrected",
+   "correction": "价格部分确认：11/25 的 2031 年 9% 无担保票据报 74.23 美分，收益率 17.91%（Tradeweb，经 Yahoo 转述）；另一只债的创纪录低价对应收益率约 18.6%；11/11 的 2032 年票据收益率 14.21%（FINRA TRACE）。『不再发无担保债』原话有限定条件，CEO 在 11/10 电话会上说的是『在当前收益率下』不会用无担保债融资，『也不需要』。『融资通道关闭』说过头了：公司计划发行至少 $4B 投资级（有担保）贷款，CFO 指引收益率 7–7.5%；同时 neocloud 转向客户预付款。准确说法是：无担保 HY 通道暂时关闭，融资转向有担保结构和客户现金，成本分化很大。",
+   "source_url": "https://fourweekmba.com/ai-coreweave-plans-4b-investment-grade-loan-bonds-yield-14/ ; https://magica.com/news/coreweave-bond-yield-tops-17-percent-record-low-prices"
+  },
+  {
+   "claim": "12/9 FOMC 加息概率 70–88%（各来源不一）",
+   "verdict": "corrected",
+   "correction": "数字过时。88% 是 11 月中旬 CPI 偏热后的 FedWatch 读数；247wallst 11/27 的摘要称，CME FedWatch 对 12/9 加息 25bp 的定价约为 98%，市场还计入了 2027 年再加 1–2 次。今天是 12/03，这个读数已经一周，属二手转述，发报告前应以 FedWatch 实时页面为准。",
+   "source_url": "https://247wallst.com/cards/the-rate-debate-has-flipped-mold-frames-december-as-a-hike-podcast-episode-01m8f2qge2601b7d44j1bvsqmq ; https://www.hellenicshippingnews.com/fed-rate-hike-odds-in-december-at-88-after-hot-cpi-cme-fedwatch/"
+  },
+  {
+   "claim": "Anthropic 11/19 IPO：首日收盘比发行价高 17%，当天 NVDA/AMD/MU 走弱；11/24 跌破发行价；认购约 7 倍、Altimeter 认购约 $5B",
+   "verdict": "corrected",
+   "correction": "首日 +17% 和 11/24 盘前跌破 $83 发行价都已确认。研究员漏了最关键的数字：毛募资创纪录，约 $91.6B（另一来源加上绿鞋后为 $93.5B），这是『资金被吸走』这条论点的核心量化证据。『认购 7 倍』和『Altimeter $5B』本轮没有查到，属于 unverifiable。注意：11/23 芯片大涨时 Anthropic 没有跟涨；破发当天（11/24）SOXX 跌 8.3%。",
+   "source_url": "https://www.businessday.co.za/world/international-companies/2026-11-24-anthropic-falls-below-83-ipo-price-in-reversal-after-record-listing/ ; https://decrypt.co/383669/nvidia-amd-micron-ai-stocks-sink-anthropic-ipo-price"
+  }
+ ],
+ "counter_thesis": "最强反方：研究员结论里『机构仓位已大幅出清，只差散户投降』这根资金流支柱，在数据上站不住。下跌的起点也早于他列出的所有公司特有事件。这更像是周期性的估值下修，加上贴现率冲击和 AI 纸面供给冲击，而不是一次很快能修复的仓位踩踏。\n\n① 机构没有出清（口径分开看）。\n- BofA FMS（净超配占比，调查窗口 11/6–11/12，在 11/20 第二轮暴跌之前）：科技仍净超配 12%，现金只有 3.6%（8 月以来最低，低于 BofA 自己的 4%『卖出信号』线）。BofA 明确说，科技最好的入场点历史上出现在『转为低配』时。\n- Goldman Prime：10 月净杠杆 73.4%，只是『7 个月来最大降幅』，不是 2020 年 3 月那个级别；连续 4 周净卖之后，半导体净敞口仍处于 5 年第 98 百分位（日期待核）；11 月中旬 Goldman 自己称之为『轮动而非撤离』。\n- 基金周度流：LSEG Lipper 截至 11/11 当周全球股票基金 +$98B（6 月以来最大），科技基金 +$2.62B，年初至今 +$222B；BofA/EPFR 截至 11/4 的四周科技基金 +$44.6B（7 月以来最多）。暴跌之后的第一周，基金端没有投降，反而是流入。\n\n② 散户不是『还在买』，而是分化且在变弱。\n- 截至 11/21 当周，散户净卖科技 ETF 约 $250M（两年来最大）；散户股票 ETF 周买入降到约 $2.5B（2023 年末以来低位）。来源是 Kobeissi 转述，底层数据商未标明。\n- SOXX 的 $1.85B 发生在 11/23 Huang 复职暴涨日，是追涨；次日 SOXX 跌 8.3%；近 3 个月仍净流出约 $512M。\n- 本地价量代理：SOXL/SOXS 多头成交占比 68%，低于基线 77%。\n- 所以不存在一个『机构空、散户满』的干净剪刀差。两边都还有仓位，都在边际减少。按这个读法，仓位出清还没完成，接下来更可能是供给压力，而不是逆向买点。\n\n③ 下跌起点早于所有特有事件。SOX 在 6/22 收盘创纪录 14,634.72，11/5 收 9,011（-38.4%）。这一切发生在 Huang 辞职（11/12）、SEC 传闻（11/20）、Anthropic 上市（11/19）之前，熊市已经持续 4 个多月。10/19→12/02 的下跌也很普遍：SMH -17%、MU -20.5%、ASML -20.4%、TSM -11.8%。把跌幅主要归因到 NVDA 治理事件，是一种事后叙事。\n\n④ 贴现率和纸面供给是结构性的。CME FedWatch 11/27 显示 12/9 加息概率约 98%（研究员写的是 70–88%），2027 年还定价了 1–2 次加息；10Y 5.08%，DXY 约 105。同期 AI 纸面供给创纪录：Anthropic IPO 毛募资约 $91.6–93.5B（史上最大）；Oracle 一次发 $10B 债，同时申请 $10B 股；一周 5 笔云厂债合计约 $66.9B；IG 年内仅这 5 家就超过 $370B。估值压缩可能是新的均衡，而不是等待修复的偏离。\n\n⑤ 需求的二阶导在边际转弱。NVDA Q4 指引如果剔除第 14 周，环比约 +4%（计算值；Q3 实际约 +20%），毛利率指引降约 3pp，中国 DC 按零计；TrendForce 确认中国云厂在削减长协外的 2027 订单（不过北美云厂已经吸收了释放的供给）。市场在定价『增速见顶』，而不是『增速水平』。Q3 的超预期是后视镜数据，不足以否定这一点。",
+ "survives": true,
+ "revised_summary": "【结论是否成立：部分成立】『Q3 基本面强、股价大跌，主因不是当期需求』这一判断仍然成立。但支撑它的资金流论据『机构已出清、散户未投降』被数据否定，需要撤回。中继置信度应在研究员 55% 的基础上再下调。\n\n【事实｜基本面】\n- NVDA FQ3 营收 $115.8B（自身指引 $108B），数据中心 $107.6B；Q4 指引 $130B ±3%，含第 14 周，中国 DC 按零计，毛利率 71–72%（as-of 11/17，NVIDIA IR）。\n- SK hynix 3Q26 营业利润 ₩83.3T，利润率 80%（初步未审计，10/28）。\n- TrendForce（11/25–27）：中国云厂削减长协外的 2027 DRAM 订单，北美云厂已吸收释放的供给；2027 DRAM 营收 +69%；合约价涨幅 2H27 走平、2028 转跌；NAND 2027 进入价格下行。\n\n【事实｜价格与事件】\n- SOX 11/5 单日 -12.25%，当日已较 6/22 高点 -38.4%（247wallst，单一来源）。\n- 10/19→12/02（本地 yfinance）：SMH -17%，NVDA -30%，MU -20.5%，ASML -20.4%。\n- NVDA 治理事件已正式收尾：11/12 辞职，11/23 董事会一致投票恢复 Huang 的 CEO 和董事职务（官方新闻稿），独立调查继续，新设合规官和国家安全/出口管制委员会。\n- CME FedWatch 对 12/9 加息的定价约 98%（11/27，二手转述；研究员写的是 70–88%）。\n- Anthropic IPO 毛募资约 $91.6–93.5B（史上最大），11/24 跌破 $83 发行价。\n\n【资金流｜口径分开，不可相加】\n- 机构仓位：\n  - BofA FMS 科技净超配 37%→12%（2006/6 以来最大降幅），但仍是净超配；现金 3.6%（低于 4% 卖出信号线）；调查窗口 11/6–12，在 11/20 第二轮暴跌之前。\n  - Goldman Prime：10 月净杠杆 73.4%，为 7 个月最大降幅；半导体净敞口仍在 5 年 98 百分位（日期待核）。\n  - 『去杠杆追平 2020/3』和『首次低配 AI』没有原始数据支持，应删除。\n- 基金周度流：BofA/EPFR 科技基金截至 11/4 +$9.8B（四周 +$44.6B，暴跌前）；LSEG Lipper 截至 11/11 科技 +$2.62B，全球股票基金 +$98B（6 月以来最大）。\n- 单只 ETF 估算（媒体 / Unusual Whales）：\n  - SOXL 截至 11/20 前后一周约 +$2.7B（周次可能差一周）。\n  - SOXX 约 +$1.85B，发生在 11/23 复职暴涨日，不是 11/25；近 3 个月仍净流出约 $512M。\n  - 韩国投资者 10/20–11/19 净买入 SOXL 约 $1.85B（$1.3B 是美国散户的口径）。\n- 散户（Kobeissi 转述，单一来源）：截至 11/21 当周净卖科技 ETF 约 $250M，为两年最大。\n\n【解读｜修订】\n1. 下跌始于 6 月，早于所有特有事件。除仓位和治理之外，贴现率（加息、5% 的 10Y、强美元）和 AI 纸面供给（IPO、超大额 IG 发债）是结构性压制，不宜视为一次性冲击。\n2. 资金流的正确读法：机构是从高位减配但仍超配，散户是杠杆追涨而非杠杆在卖。仓位出清没有完成，这是近期的下行风险，不是中继的支撑。\n3. HY 融资是『无担保通道暂停』，不是『关闭』：CoreWeave 转向至少 $4B、收益率 7–7.5% 的有担保投资级贷款和客户现金，压力集中在 neocloud 一层。\n\n【框架动作】\n- 『牛市中继』置信度建议 45–55%，点估计 50%。\n- 机会仓条件不变：SMH 收复 200 日线，且 1 月云厂量化的 2027 capex 上修。\n- 新增『仓位出清确认』条件：FMS 科技转为净低配或现金 >5%，且 Goldman 半导体净敞口回到 5 年中位数以下；在此之前不把『机构已出清』当作加分项。\n- 下一检查点：12/9 FOMC（含 SEP）与 AVGO FQ4；约 12/10 TSMC 11 月营收；1 月底云厂 Q4。\n\n以上为研究输入，不是投资建议。"
+}

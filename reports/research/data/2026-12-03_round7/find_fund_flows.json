@@ -1,0 +1,268 @@
+{
+ "topic": "资金流向：钱从哪里来、到哪里去",
+ "summary": "过去 6 周（2026-10-20 至 12-02），资金地图的主线可以概括为三句话：机构在去杠杆，散户在集中、加杠杆地接盘，美元短端现金是唯一真正吸钱的避风港。\n（1）机构端：Goldman 主经纪数据显示，截至 11/13 的六周里，对冲基金净卖科技股的力度是十年来最猛的，单股做空是 2022 年 6 月以来最多；趋势跟踪基金（CTA）一个月卖出约 $57B 股票并转为净空。基本面多空基金（fundamental L/S）的净杠杆降到 42.3%，波动调整后处在近三年最低的 1%。\n（2）散户与 ETF 渠道：11 月美国 ETF 净流入 $221B（ETF.com），VOO +$45.6B、QQQ +$20.4B 都是单月纪录。3 倍杠杆半导体 ETF SOXL 11 月净流入约 $7B，Vanda 记录到散户对 NVDA 创纪录的开盘抄底。所以半导体/AI 的下跌是「机构撤离 + 散户（杠杆化、高度集中在 NVDA 上的散户）接盘」，不是全面撤离。但散户的广度在收缩：据 JPMorgan，散户日均净买入从 1 月约 $2.3B 降到 11 月约 $0.5B；Vanda 统计 11 月散户卖出了 NVDA/Anthropic 以外的单股净 $1.4B。\n（3）最恐慌的一周（截至 11/25，LSEG Lipper 口径）：美股基金净流出 $30.6B，全球股票基金 -$22.7B，为 14 个月来最大；欧洲股基 +$7.3B，EM 连续 8 周流入，钱在往非美市场轮动。\n（4）传统避险资产在被卖：比特币现货 ETF 11 月净流出约 $5.8–6.2B，为月度纪录；黄金 ETF 10 月还净流入 19t，11 月转为流出（截至 11/20 一周 -20.4t）。真正吸钱的只有 T-bill ETF（SGOV+BIL 约 +$8B）和短久期国债基金。\n（5）货币基金：ICI 口径 11/4 当周首次突破 $8.0T，之后连续数周流出。但机构份额约占六成（$4.87T vs 零售 $3.11T），BofA 基金经理调查（FMS）的现金仅 3.6%，仍在卖出区。所以「现金堆积=潜在买盘」只对家庭部门部分成立，大规模释放通常要等 Fed 转向。当下更直接的支撑来自仓位出清：CTA 卖出接近尾声、对冲基金在截至 11/26 的一周重新净买入、BofA 卖出信号已解除。\n数据可信度：几乎所有数字都来自搜索摘要的二手转述，原页被代理拦截，没能逐页核对原文。方向性结论置信度中等，单点数字需要按 open_questions 补核。",
+ "facts": [
+  {
+   "claim": "美国上市 ETF 11 月全市场净流入（ETF.com 口径，美元，月度），较 10 月增约 9%；年初至今累计接近 $2T",
+   "value": "11 月 +$221B；YTD $1.963T",
+   "asof": "2026-11-30",
+   "source_url": "https://www.etf.com/sections/monthly-etf-flows/etfs-pull-221b-november-closing-2t-year",
+   "confidence": "medium"
+  },
+  {
+   "claim": "11 月美国股票类 ETF 净流入（ETF Trends/VettaFi 转述，美元，月度）——占全市场 $221B 的绝大部分",
+   "value": "约 +$192B",
+   "asof": "2026-11-30",
+   "source_url": "https://www.etftrends.com/equity-etf-content-hub/etfs-knock-door-2-trillion-flows-after-november-equity-surge/",
+   "confidence": "medium"
+  },
+  {
+   "claim": "VOO 11 月净流入创单月纪录（前纪录为 2026 年 8 月 $27.1B）；YTD 累计；据报道 11 月每个交易日均为净流入，单日最大 11/5 +$9.1B（ETF.com/Benzinga 口径）",
+   "value": "11 月 +$45.6B；YTD +$162B",
+   "asof": "2026-11-30",
+   "source_url": "https://www.etf.com/sections/monthly-etf-flows/etfs-pull-221b-november-closing-2t-year",
+   "confidence": "medium"
+  },
+  {
+   "claim": "QQQ 11 月净流入创单月纪录（前纪录 8 月 $16.9B），月内有 6 天净流出；SPY 11 月净流入。同期 QQQ 月内最大跌幅约 12%，月末收跌不足 5%（ETF.com 口径）",
+   "value": "QQQ +$20.4B；SPY +$10.5B",
+   "asof": "2026-11-30",
+   "source_url": "https://www.etf.com/sections/monthly-etf-flows/etfs-pull-221b-november-closing-2t-year",
+   "confidence": "medium"
+  },
+  {
+   "claim": "单日：SPY 与 SOXX 合计净流出（ETF.com 日度资金流标题口径，美元，单日），同日 QQQ 净流入",
+   "value": "SPY+SOXX -$8.3B；QQQ +$2.4B（11/10）",
+   "asof": "2026-11-10",
+   "source_url": "https://finance.yahoo.com/markets/options/articles/etf-fund-flows-nov-10-235434793.html",
+   "confidence": "medium"
+  },
+  {
+   "claim": "3 倍做多半导体 SOXL 11 月净流入、3 倍做空 SOXS 11 月净流出（ETF.com 月度榜单口径，美元）；截至 11/20 的一周 SOXL 净流入约 $2.7B（Cryptobriefing 转述）",
+   "value": "SOXL 约 +$7B（月）；SOXS -$5.29B（月）；SOXL 周 +$2.7B",
+   "asof": "2026-11-30",
+   "source_url": "https://cryptobriefing.com/soxl-inflows-traders-buy-chip-dip/",
+   "confidence": "medium"
+  },
+  {
+   "claim": "韩国散户一个月内买入 SOXL（MoneyToday 口径，韩元；10/20–11/19 约合 $1.85B）",
+   "value": "约 6.6 万亿韩元",
+   "asof": "2026-11-19",
+   "source_url": "https://www.mt.co.kr/en/stock/2026/11/10/2026111014050989834",
+   "confidence": "medium"
+  },
+  {
+   "claim": "LSEG Lipper：截至 11/25 当周，全球股票基金净流出，为 14 个月来最大；其中美股基金 -$30.57B（9/9 以来最大），亚洲股基 -$2.75B，欧洲股基 +$7.29B，EM 股基 +$0.971B（连续第 8 周流入）；货币基金第三周净流出，报道数字 $49.42B（原文措辞可理解为当周或三周合计，待核）。口径：美元，周度，含 ETF+共同基金",
+   "value": "全球股基 -$22.73B；美股基金 -$30.57B；货基 -$49.42B",
+   "asof": "2026-11-25",
+   "source_url": "https://kfgo.com/2026/11/27/global-equity-funds-log-biggest-weekly-outflow-in-14-months/",
+   "confidence": "medium"
+  },
+  {
+   "claim": "LSEG Lipper：截至 11/18 当周，美股基金连续第三周净流入，为 9/23 以来最大；中盘 -$1.15B、小盘 -$0.535B；长期政府/国债基金 -$2.64B，高收益债基金 -$2.31B，短中期政府/国债基金 +$1.27B，贷款基金 +$0.859B（美元，周度）",
+   "value": "美股基金 +$45.71B；HY -$2.31B",
+   "asof": "2026-11-18",
+   "source_url": "https://www.aol.com/articles/us-equity-funds-draw-inflows-124434000.html",
+   "confidence": "medium"
+  },
+  {
+   "claim": "BofA Flow Show（EPFR 口径，美元，周度）截至 11/4 当周：货币基金 +$140.4B，股票基金 +$89.2B，债券基金 +$11.6B，科技基金 +$9.8B，加密基金 -$1.8B。同周 LSEG Lipper 口径美国货基 +$117.97B（6 个月最大）——两家数据商口径不同，不可相加",
+   "value": "EPFR 货基 +$140.4B / Lipper 美国货基 +$117.97B",
+   "asof": "2026-11-04",
+   "source_url": "https://tech-insider.org/money-market-fund-inflows-117-97-billion-midterms-ai-cash-burn-2026/",
+   "confidence": "medium"
+  },
+  {
+   "claim": "BofA Flow Show（EPFR 口径）截至 11/12 当周：科技基金净流入，原材料与能源基金流出（美元，周度）",
+   "value": "科技 +$8.9B；原材料 -$2.4B；能源 -$1.1B",
+   "asof": "2026-11-12",
+   "source_url": "https://thoughtsfortheday.substack.com/p/thoughts-for-the-day-news-821",
+   "confidence": "medium"
+  },
+  {
+   "claim": "EPFR 截至 11/18 当周（BofA/Deutsche Bank 解读）：全球股票基金 +$66.6B（三周低点；其中 ETF +$73.5B、共同基金约 -$68M），科技基金 +$5.4B（连续第 8 周流入），美国成长基金 +$9.1B（2024 年 12 月以来最大）；同周标普 -3.9%；债券基金 -$7.4B（4 月以来首次流出）",
+   "value": "股基 +$66.6B；科技 +$5.4B；美国成长 +$9.1B",
+   "asof": "2026-11-18",
+   "source_url": "https://www.briefs.co/news/global-equity-funds-pull-in-record-cash-even-as-tech-stumble/",
+   "confidence": "medium"
+  },
+  {
+   "claim": "BofA 11 月全球基金经理调查（FMS）：现金比例从 3.9% 降到 3.6%，仍在「卖出」区；「做多半导体」仍是最拥挤交易，选择比例 39%（10 月为 45%）",
+   "value": "现金 3.6%；半导体拥挤度 39%",
+   "asof": "2026-11 (FMS)",
+   "source_url": "https://www.kucoin.com/news/insight/NVDA/6afe954c9278e40007d8a0e1",
+   "confidence": "medium"
+  },
+  {
+   "claim": "BofA Bull & Bear 指标：先从 8.1 降到 7.4，跌破 8.0，5/26 触发的卖出信号解除；随后（约 11 月下旬）再降到 7.1。Hartnett 的说法是「价格投降了、仓位没有」，不构成买入信号。两次读数的确切日期未能核实",
+   "value": "8.1→7.4→7.1",
+   "asof": "2026-11 下旬（日期待核）",
+   "source_url": "https://thedarksideoftheboom.substack.com/p/the-sell-signal-is-gone-but-hartnett",
+   "confidence": "low"
+  },
+  {
+   "claim": "ICI 货币市场基金总资产（周度，美元）：截至 11/4 当周 +$114.5B 至 $8.016T，ICI 序列首次突破 $8T、创纪录，52 周 +$481B（+6.4%）；截至 11/11 当周 -$35.72B 至 $7.98T，其中零售 -$4.40B 至 $3.11T，机构 -$31.32B 至 $4.87T。11/18、11/25 两周数值未取得",
+   "value": "$8.016T（11/4 峰值）→ $7.98T（11/11）",
+   "asof": "2026-11-11",
+   "source_url": "https://www.ici.org/research/stats/mmf",
+   "confidence": "medium"
+  },
+  {
+   "claim": "Goldman 主经纪：截至 11/12 当周，对冲基金连续第二周净卖美股（过去 6 周中有 5 周），主要通过单股做空；科技净卖出名义金额最大，金融股净卖出为 8 个月最大；截至 11/13 的六周科技净卖出为十年来最激进；单周单股做空为 2022 年 6 月以来最多",
+   "value": "5/6 周净卖；科技净卖出近 2016 年有记录以来纪录",
+   "asof": "2026-11-13",
+   "source_url": "https://hedgeweek.com/news/hedge-funds-sell-us-equities-for-second-week-as-technology-positions-unwind",
+   "confidence": "medium"
+  },
+  {
+   "claim": "Goldman 主经纪：截至 11/26 当周，对冲基金一个月来首次净买入美股，主要买的是指数/ETF 产品（宏观产品，更像空头回补）；全球范围仍连续第 4 周净卖",
+   "value": "美股转为净买入（一个月来首次）",
+   "asof": "2026-11-26",
+   "source_url": "https://www.roic.ai/news/hedge-funds-flip-to-net-buyers-of-us-stocks-ending-four-week-selling-streak-11-30-2026",
+   "confidence": "medium"
+  },
+  {
+   "claim": "Goldman：基本面多空基金净杠杆 42.3%，为 2025 年 4 月以来最低，波动调整后处在近三年最低的 1%。另有报道称 10 月对冲基金净杠杆降 4.2 个百分点至 73.4%（不同统计范围，不可直接比较）",
+   "value": "42.3%",
+   "asof": "2026-11 下旬",
+   "source_url": "https://ceoeconomy.com/article/goldman-cta-selling-hedge-fund-leverage-nov-2026",
+   "confidence": "low"
+  },
+  {
+   "claim": "Goldman 交易台模型估算：趋势跟踪 CTA 一个月卖出约 $57B 股票，转为净空约 $19B；之后一周系统性基金卖出约 $70B 全球股票；12/1 报告称 CTA 卖出基本完成，当前仓位指向买入",
+   "value": "-$57B（月）；净空 $19B",
+   "asof": "2026-12-01",
+   "source_url": "https://www.investing.com/news/stock-market-news/cta-selling-in-global-stocks-near-exhaustion-goldman-says-93CH-5057887",
+   "confidence": "medium"
+  },
+  {
+   "claim": "JPMorgan 2027 全球股票展望：散户日均净买入从 1 月约 $2.3B 的历史峰值降到 11 月约 $500M，为 2025 年 1 月以来最低；纳指 100 单日跌超 4% 的日子散户转为大额净卖出，唯独 NVDA 例外",
+   "value": "$2.3B/日 → ~$0.5B/日",
+   "asof": "2026-11",
+   "source_url": "https://www.chaincatcher.com/en/article/2309048",
+   "confidence": "medium"
+  },
+  {
+   "claim": "Vanda Research：11 月美国散户净买入 NVDA 与 Anthropic 合计 $4.4B，同时净卖出其他全部单股合计 $1.4B；11/12（CEO 离职消息后）开盘 30 分钟散户净买入 NVDA $111M，为 Vanda 有记录以来最大的开盘买单",
+   "value": "+$4.4B（NVDA+Anthropic）/ -$1.4B（其他单股）",
+   "asof": "2026-11-29",
+   "source_url": "https://vanda.com/blog/nvidias-ceo-stepped-down.-retail-bought-a-record-111m-at-the-open",
+   "confidence": "medium"
+  },
+  {
+   "claim": "美国比特币现货 ETF 11 月净流出创月度纪录（前纪录为 2026 年 6 月 $4.51B）；IBIT 约占 84%（$4.83–5.24B）；IBIT 单日最大流出约 $541–545M（11/19，Farside 口径）。不同数据商（Farside/SoSoValue）总额不一致",
+   "value": "-$5.78B 至 -$6.20B（月）",
+   "asof": "2026-11-30",
+   "source_url": "https://dailycryptobriefs.com/news/bitcoin-etf-record-outflows-november-2026/",
+   "confidence": "medium"
+  },
+  {
+   "claim": "WGC：10 月全球黄金 ETF 净流入 19t（+$2.7B），持仓创纪录 4,275t；北美 -4.5t（-$512M，美国流出、加拿大流入），亚洲 +9.8t（+$1.3B），英国基金领涨；按美元计 AUM 降 6% 至 $542B",
+   "value": "+19t / +$2.7B；总持仓 4,275t",
+   "asof": "2026-10-31",
+   "source_url": "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/11",
+   "confidence": "high"
+  },
+  {
+   "claim": "WGC 周度监测：11/1–11/20 黄金 ETF 北美 -7t、欧洲 -16t、亚洲 -5t；截至 11/20 一周全球 -20.4t（6 月以来最大周度流出，北美 -11.8t），其中 GLD 约 -10t，占一半",
+   "value": "11/1–20 合计约 -28t",
+   "asof": "2026-11-20",
+   "source_url": "https://www.gold.org/download/file/21413/WMM-23-Nov-2026-AI-reckoning.pdf",
+   "confidence": "medium"
+  },
+  {
+   "claim": "美国财政部 TIC（9 月数据，11/18 发布）：TIC 净流入 $261.0B（私人 +$267.0B，官方 -$6.0B）；外国净买入美国长期证券 $186.7B（私人 $148.3B，官方 $38.4B）；外国持有美债总额 -$75.5B 至 $9.241T；中国 $563.9B，为 2008 年以来最低；日本 $1,063.1B。10 月数据 12/15 发布；股票单项未取得",
+   "value": "净流入 $261.0B；长期证券 +$186.7B",
+   "asof": "2026-09-30（发布 2026-11-18）",
+   "source_url": "https://gsmglobalnews.com/article/d20261118-ticsep1.html",
+   "confidence": "medium"
+  },
+  {
+   "claim": "日本财务省周度数据：截至 11/14 当周，日本投资者净卖外债 ¥440.7B（连续第 2 周）、净买外股 ¥363.1B；截至 11/21 当周，净买外债 ¥423.5B、净卖外股 ¥350.8B，外资净卖日股 ¥571.6B。东证所口径：11/16–20 外资净卖日股 ¥918.8B，连续 4 周净卖，为 6 月以来最大",
+   "value": "外股：+¥363.1B → -¥350.8B",
+   "asof": "2026-11-21",
+   "source_url": "https://theedgemalaysia.com/node/827598",
+   "confidence": "medium"
+  },
+  {
+   "claim": "LSEG（Reuters 转述）：截至 11/4，2026 年美国投资级债发行累计 $1.88T，超过 2020 年纪录；其中超大规模云厂约 $370.7B，约占五分之一。另有 Fitch 统计五大云厂截至 11 月初 $277B（统计口径不同）",
+   "value": "IG $1.88T；云厂 $370.7B（YTD）",
+   "asof": "2026-11-04",
+   "source_url": "https://tech-insider.org/big-tech-us-corporate-bond-record-1-88-trillion-2026/",
+   "confidence": "medium"
+  },
+  {
+   "claim": "Pimco（Bloomberg）：以超大规模云厂租约为支撑的数据中心投资级债，相对承租方自身债务的利差从 9 月下旬约 180bp 收窄到 11/10 约 146bp",
+   "value": "约 180bp → 约 146bp",
+   "asof": "2026-11-10",
+   "source_url": "https://www.bloomberg.com/news/articles/2026-11-17/pimco-says-ai-bond-spreads-may-tighten-as-data-center-boom-slows",
+   "confidence": "medium"
+  },
+  {
+   "claim": "T-bill/国债 ETF（ETF Trends 转述，美元，月度）：SGOV+BIL 11 月合计约 +$8B，TLT 约 +$1.7B（位列月度吸金前五）；截至 11/25 的五个交易日 SGOV +$2.40B、BIL +$1.45B、TLT +$0.973B（FinzData 口径）",
+   "value": "SGOV+BIL 约 +$8B；TLT 约 +$1.7B",
+   "asof": "2026-11-30",
+   "source_url": "https://www.etftrends.com/equity-etf-content-hub/etfs-knock-door-2-trillion-flows-after-november-equity-surge/",
+   "confidence": "medium"
+  },
+  {
+   "claim": "市场背景（解读资金流的事件锚点）：11/16–20 当周 AI 股集中抛售。NVDA 11/17 公布财季营收 $115.8B（同比 +103%），股价仍在 11/20 下跌约 14%；纳指当日据报 -5.28%，抹去全年涨幅；VIX 盘中破 40，收 35.89。报道提到的原因包括 SEC 对 NVDA 会计的问询、CEO 离职又复职、Fed 官员鹰派、Anthropic 上市后股价下跌。多个来源数字相互矛盾，均未经一手核实",
+   "value": "VIX 峰值约 36–40；纳指单日约 -5.3%",
+   "asof": "2026-11-20",
+   "source_url": "https://finance.biggo.com/news/043478e7-bc61-4b24-9ca3-1d86519ea63c",
+   "confidence": "low"
+  },
+  {
+   "claim": "FINRA 保证金负债：能找到的最新读数是 2026 年中的纪录值，9 月、10 月数据未取得",
+   "value": "约 $1.50T（$1,502,072M）",
+   "asof": "2026-06（数据月份待核）",
+   "source_url": "https://www.advisorperspectives.com/dshort/updates/2026/06/24/margin-debt-finra",
+   "confidence": "low"
+  }
+ ],
+ "interpretations": [
+  "【资金地图·被系统性卖出】（1）半导体/科技的机构多头：Goldman 主经纪六周十年来最快的科技净卖出，加上单股做空创 2022 年来新高，再加上报道中长线资金对 NVDA 的持续卖压。（2）趋势跟踪基金（CTA）：约 -$57–70B，转为净空。（3）比特币现货 ETF：月度纪录流出，与 BTC 自 10/19 以来 -26.8% 一致——流动性最好的高贝塔资产最先被去杠杆。（4）黄金 ETF：10 月还在流入（亚洲/英国），11 月转为欧洲、北美领跑的流出，与金价 -10.8% 一致；在实际利率高位、美元走强（DXY +3%）的环境里，黄金没有起到对冲作用。（5）长久期国债基金和高收益债基金：都是小幅流出。（6）外资卖日股，连续 4 周。",
+  "【资金地图·流入】（1）宽基指数 ETF：VOO/QQQ/SPY 11 月合计约 +$76B，均为纪录或接近纪录。（2）杠杆做多半导体：SOXL 约 +$7B，同时 SOXS -$5.3B，空头在兑现离场。（3）T-bill ETF 与短久期国债：SGOV+BIL 约 +$8B，加上 Lipper 短中期政府基金流入。（4）欧洲与 EM 股票基金：在美股基金单周 -$30.6B 的同一周，欧洲 +$7.3B、EM 连续 8 周流入，说明美股的相对配置在被下调。（5）9 月 TIC 显示外资仍净买美国长期证券（+$186.7B），但外国官方持有的美债在减少，中国持仓降到 2008 年以来最低。",
+  "【谁在买、谁在卖】卖方是专业资金：对冲基金、CTA、长线机构，以及持有加密/黄金 ETF 的配置型资金。买方是散户和顾问/养老金渠道，主要通过宽基 ETF（可能含年末税损收割换仓和共同基金转 ETF，见下条）、杠杆 ETF 和 NVDA 单股，再加上韩国散户跨境买 SOXL。这和上一轮（10-20 报告）记录的「机构卖、杠杆散户买」剪刀差一脉相承，而且幅度更大：上一轮 SOXL 是单周 $3.8–7B，这一轮是整月约 $7B，同时 SOXS 大额流出。",
+  "【口径冲突的解释——不要误读「散户抄底」】ETF.com 显示 11 月股票 ETF 净流入约 $192B，而 LSEG Lipper 显示截至 11/25 一周美股基金净流出 $30.6B，两者并不矛盾：Lipper 包含共同基金，而 11 月正是共同基金分红/税损季，常见「共同基金赎回 → 同类 ETF 申购」的换仓；SPY 这类机构用于对冲和流动性管理的工具也会单日大额赎回（11/10 SPY+SOXX 合计 -$8.3B）。因此 VOO 的纪录流入有一部分是渠道迁移和税损换仓，不全是新增风险偏好。这一条是解读，不是已核实的拆分。",
+  "【回答问题一：半导体/AI 下跌是「机构撤离 + 散户接盘」还是「全面撤离」？】答案是前者，但需要加两个限定。（1）接盘的散户是窄而杠杆化的：资金集中在 NVDA 单股（Vanda：NVDA+Anthropic +$4.4B，其他单股 -$1.4B）和 3 倍杠杆 ETF；JPM 口径下散户整体日均净买入已从 $2.3B 降到 $0.5B，纳指大跌日除 NVDA 外散户是净卖出。这说明散户的风险偏好在收缩、只押最强龙头，是「信仰型集中」，不是「广泛抄底」。（2）机构仓位还没出清：FMS 里半导体仍是最拥挤交易（39%），Goldman 10 月时半导体配置仍在 90 分位。所以这是去拥挤的中段，不是投降式底部。历史经验是杠杆散户接盘、机构持续减仓的组合，往往需要一次让杠杆散户止损的二次下探才算出清。这一点是推断，需要用 SOXL 份额变化和保证金负债验证。",
+  "【回答问题二：MMF 现金堆积是否意味着潜在买盘？】只能部分成立，而且时机不对。（1）$8T 是存量不是流量：在 4%+ 收益率下，利息再投资本身就让 MMF 每年自然增长约 $300B，创新高本身不说明有「场外资金等待入场」。（2）约 61% 是机构份额（$4.87T），多为企业运营现金和机构流动性管理，不会因为股市回调就转投股票；零售份额 $3.11T 才是潜在买盘。（3）11/4 当周大幅流入之后，11/11、11/18、11/25 连续流出（ICI -$35.7B；Lipper 第三周流出），但同期美股基金也在流出，所以这些钱更可能去了 T-bill ETF/直接买国债、缴税或年末结算，没有证据显示流进了股票。（4）历史上 MMF 资产明显下降通常发生在 Fed 降息周期；当前 Fed 处在加息后的高位（3.75–4.00%），现金的机会成本门槛高。结论：MMF 是 Fed 转向之后的燃料，不是当下的买盘。当下真正的买盘来源是仓位修复：CTA 从净空转向买入、对冲基金低净杠杆下的空头回补（11/26 当周主要通过指数/ETF 净买入）、BofA 卖出信号解除。这解释了 11 月下旬的反弹和 VIX 5 日 -35%，但这类买盘是一次性的，力量有限。",
+  "【仓位读数综合】偏向「已部分出清」的信号：对冲基金净杠杆处在波动调整后近三年最低 1%、CTA 净空、B&B 降到 7.1（卖出信号解除）、全球股基单周 14 个月最大流出。偏向「未出清」的信号：FMS 现金只有 3.6%（卖出区）、半导体仍是最拥挤交易、杠杆 ETF 和 NVDA 散户单股仓位上升、B&B 仍高于 6。两边大致各占一半，属于「短线超卖反弹窗口」加「中期拥挤未解」的组合。",
+  "【美元与跨境】DXY 上涨 3% 的同时，美股基金流出、欧洲/EM 股基流入、外国官方减持美债，说明美元走强更多由利率驱动（10Y 5.08%、Fed 鹰派），并非资金大举回流美国股市。日本投资者对外债/外股周度方向来回切换，没有形成单向的回流美国。",
+  "【AI 融资层】能拿到的数据不支持「融资断裂」：云厂投资级发行全年累计约 $370.7B，仍在创纪录；Pimco 统计的数据中心租约债利差从 180bp 收窄到 146bp。压力体现在价格端（报道称云厂 CDS 年内至少翻倍、AA/A 利差倒挂），而不是融资可得性。高收益债基金小幅流出（-$2.3B/周），也不是信用恐慌级别。这与上一轮担心的「融资先断」机制不同：目前更像「融资变贵」，还没到「融资关门」。"
+ ],
+ "implications_for_framework": [
+  "在 config/research_state.yaml 新增「资金流面板」（flow_panel），每周更新、固定口径：①LSEG Lipper 美股基金、全球股基周度流向；②EPFR/BofA 科技基金周度流向及连续周数；③ICI MMF 总额与零售/机构拆分（周四发布）；④Goldman 主经纪美股净买卖方向与基本面多空净杠杆；⑤Goldman CTA 净仓位估算；⑥半导体剪刀差 = SOXL 月净流入 − (SOXX+SMH) 月净流入；⑦比特币现货 ETF 月度净流向；⑧WGC 黄金 ETF 吨数。每项写明数据商和单位，禁止跨口径相加。",
+  "更新 chip_heat 节点：上一轮「机构卖、杠杆散户买」剪刀差本轮扩大（SOXL 11 月约 +$7B，同期 Goldman 十年来最快科技净卖出），FMS 半导体拥挤度 45%→39%，仍居第一。判定维持「去拥挤中段、未出清」，黄灯不变。新增出清确认条件：SOXL 份额连续 2 个月净赎回（杠杆散户投降），加上 FMS 半导体拥挤度不再居首，两项同时满足才算出清。",
+  "全局触发器「AI 融资层收缩」：原 fired 条件「10–11 月发行继续 <$30B/月」与本轮能拿到的口径不匹配（只有云厂全年累计 $370.7B，没有月度数）。建议把触发器拆成两层：(a) 超大规模云厂 IG（现金流自融资）：只监控利差和 CDS，目前是价格黄灯、可得性绿灯；(b) neocloud/Oracle 级（债务驱动）：监控发行量、再融资和 CDS。维持黄灯，不升级为红灯。",
+  "现金仓规则补充：MMF 总额创新高不作为入场信号。改用「投降复合信号」4 选 3：FMS 现金 >5%、B&B <2、对冲基金净杠杆处于 3 年最低 10% 以内、CTA 净空接近模型上限。当前大约满足 2/4（对冲基金低杠杆、CTA 净空），按已有规则，机会仓最多允许试探性的第一笔（≤5%），纪律仓按原计划分批不变。",
+  "在「事件→改变判断的结果」日历加入资金流检查点：12/15 TIC（10 月数据，看外资是否净卖美股、官方是否继续减持美债）；每周四 ICI MMF（看零售份额是否转为流出、流向股票）；每周五 Lipper/EPFR（美股基金能否重回净流入、欧洲/EM 流入能否延续）；12 月初 WGC 11 月黄金 ETF 月报；FINRA 9/10 月保证金负债（判断散户杠杆是否在去化）。改变判断的规则：若零售 MMF 连续 3 周流出且美股基金同时转为净流入，「现金是燃料」的判断上调；若 SOXL 大额净赎回伴随 SOX 新低，视为杠杆散户投降，是潜在的出清信号。",
+  "数据工程（finloop）：沙盒内 WebFetch 被代理拦截（longbridge.com 等不在允许域名内）。建议在 finloop macro 里接入可程序化拉取的公开序列：FRED 的 WRMFNS（零售 MMF）、WIMFNS（机构 MMF）、BAMLH0A0HYM2（HY OAS），以及财政部 TIC 表格，降低对搜索摘要的依赖。所有来自二手转述的资金流数字在状态文件中标注 confidence=medium/low。"
+ ],
+ "open_questions": [
+  "ICI 截至 11/18、11/25、12/2 三周的 MMF 数值，以及零售份额在 11 月下旬反弹中是否转为流出、去向何处（股票、T-bill ETF 还是缴税）？",
+  "VOO/QQQ 的纪录流入中，有多少是共同基金转 ETF、年末税损收割换仓，有多少是新增资金？需要 ICI 共同基金月度数据或 Morningstar 11 月报来拆分。",
+  "SOXX/SMH 11 月的真实净流向：搜索到「SOXX +$23.9B」的说法，疑似 YTD 或口径错误，需要 ETF.com 或发行商数据核对。",
+  "10 月、11 月 AI 相关债券的月度发行额，要与上一轮「6 月 $113B → 9 月 $23B」同一口径（是否 Bloomberg AI-related 分类），才能判定融资层触发器。",
+  "FINRA 9 月、10 月保证金负债：散户杠杆是否在 11 月的波动中被强制去化？",
+  "NVDA CEO 离职又复职、SEC 会计问询、Anthropic IPO 后股价下跌等事件的一手核实（Reuters/公司 8-K），以及 11/16–20 当周标普、纳指的确切跌幅（各来源互相矛盾）。",
+  "BofA Bull & Bear 指标 7.4 与 7.1 两次读数的确切发布日期，以及截至 11/26、12/3 两周的 Flow Show（EPFR 科技、金融、能源、医疗、日本、欧洲各类基金流向，以及 YTD 累计）。",
+  "Goldman 主经纪 11 月半导体子行业的净买卖，以及总杠杆读数；12/1 之后 CTA 是否真的开始回补买入。",
+  "11 月企业回购的执行量（Goldman 回购交易台、S&P 授权统计），在静默期结束后是否成为主要买方。",
+  "杠杆 ETF 行业整体（全部多头/空头杠杆产品）以及 ARK/主题 ETF 在 11 月的净流向。"
+ ],
+ "unavailable": [
+  "BofA Flow Show / EPFR：截至 11/26 和 12/3 两周的周报；医疗、金融（主经纪数据除外）、日本、欧洲的 EPFR 分类数据；2026 年年初至今股票基金累计（来源互相矛盾：『全年节奏 $1.3T』与『年化 $1.5T』，未采用）",
+  "ICI MMF：11/18、11/25 两周数值，因此无法给出完整的 6 周变化（10/21→12/2）",
+  "SOXX、SMH 11 月净流向的可靠数字（来源冲突）；ARK/主题 ETF 流向；杠杆 ETF 行业整体流向",
+  "TLT/SGOV/BIL 只有二手月度和周度汇总，日度数据来源互相冲突；投资级债基金 11 月周度流向（只有高收益债和政府债基金的数字）",
+  "AI 相关公司债 10 月、11 月单月发行额（与上一轮同口径）",
+  "GLD 持仓吨数绝对值；WGC 11 月整月黄金 ETF 数据（只有截至 11/20 的部分数据）",
+  "比特币现货 ETF 10 月月度净流向",
+  "TIC 数据中外资净买美股的单项数字；10 月 TIC（12/15 才发布）；欧洲投资者对美资产的流向",
+  "Goldman 主经纪总杠杆、11 月半导体子行业净买卖；对冲基金净杠杆的统一口径",
+  "企业回购授权与执行（11 月静默期结束后）",
+  "FINRA 保证金负债 9 月、10 月（只找到 2026 年中约 $1.50T 的纪录读数）",
+  "WebFetch 抓取 longbridge.com 失败（该域名不在本会话的网络允许列表内），所有数字均来自 WebSearch 摘要，没有逐页核对原文"
+ ]
+}

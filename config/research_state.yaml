@@ -91,8 +91,13 @@ global_triggers:
 - condition: 治理/监管/政策事件风险（单一龙头治理、SEC、出口管制）
   status: warning
   last_checked: '2026-12-03'
-  note: NVIDIA：黄仁勋 11/12 辞职、11/23 董事会一致投票恢复其 CEO 职务，外国情报相关独立调查继续，新设合规官与国家安全/出口管制委员会；Reuters 匿名报道 SEC 审查会计；对华管制 11/16、11/24–25
-    两轮加码；NVDA Q4 中国数据中心收入按零计。fired 条件：SEC 正式立案或财报重述，或新管制使 TSMC/ASML 对华收入指引下调 >10%
+  note: NVIDIA：黄仁勋 11/12 辞职、11/23 董事会一致投票恢复其 CEO 职务，外国情报相关独立调查继续，新设合规官与国家安全/出口管制委员会；对华管制 11/16、11/24–25 两轮加码；NVDA
+    Q4 中国数据中心收入按零计。（SEC 会计审查为匿名报道，未证实，不作为依据）fired 条件：SEC 正式立案或财报重述，或新管制使 TSMC/ASML 对华收入指引下调 >10%
+- condition: AI 纸面供给（IPO + 增发 + IG 发行）压估值——与 HY 融资成本层方向相反，分开监控
+  status: warning
+  last_checked: '2026-12-03'
+  note: Anthropic IPO 约 $92B；5 家云厂年内 IG >$370B（约占美国 IG 五分之一），一周 $66.9B；Oracle 发债同时申请增发 $10B 股票。fired 条件：单月 AI 相关股权+IG
+    发行 >$150B 且 SMH 同月创新低（供给压倒需求）
 nodes:
   token_datacenter_demand:
     label: Token→数据中心需求锚（全链有效期）
@@ -473,7 +478,7 @@ nodes:
     - condition: FOMC 12/8-9 再加息 25bp 至 4.00-4.25%
       status: warning
       last_checked: '2026-12-03'
-      note: 12/9 加息约 98% 定价（11/27，二手转述 CME）；增量信息在 2027 点阵与措辞。会后按结果改写
+      note: 大概率加息：24/7 Wall St. 转述 CME 约 98%（11/27，单一来源；10 月下旬多家 85–94%）。增量信息在 2027 点阵与措辞。会后按结果改写
     - condition: VIX/VIX3M >1.0（backwardation）且 HY 利差 >400bp（系统性压力）
       status: ok
       last_checked: '2026-12-03'
@@ -507,10 +512,10 @@ nodes:
     - claim: 快钱去风险：Goldman Prime 截至 11/12 当周连续第 2 周净卖美股（6 周中 5 周），科技多空比 1.5（2016 年以来最低）；Goldman 模型 CTA 一个月卖出约 $57B
         美股、净空约 $19B（模型值）
       asof: '2026-11-13'
-    - claim: LSEG Lipper：截至 11/25 当周全球股基 −$22.73B（14 个月最大）、美股基金 11 周最大流出；截至 11/11 当周全球股基 +$98B（6 月以来最大）；EM 股基连续
-        8 周流入
+    - claim: LSEG Lipper：截至 11/25 当周全球股基 −$22.73B（14 个月最大）、美股基金 11 周最大流出；EM 股基连续 8 周流入但金额很小（+$0.97B），EEM 同期 −5.3%，不支持「向非美轮动」
       asof: '2026-11-25'
-    - claim: 主题资金撤离：比特币现货 ETF 11 月 ≥ −$5.39B（SoSoValue，月度纪录）；黄金 ETF 10 月 +19t → 11 月截至 11/20 一周 −20.4t（WGC）
+    - claim: 主题资金撤离：比特币现货 ETF 11 月 ≥ −$5.39B（SoSoValue，月度纪录，多源，证据最强）；IBIT 11/20→12/2 仅 +2.1%（同期 SMH +13.8%）。黄金 ETF：10
+        月 +19t、Q3 创纪录 +$31B（WGC）；11 月只有截至 11/20 一周 −20.4t 一个读数，待 WGC 月报
       asof: '2026-11-26'
     - claim: 现金：ICI 货基 11/4 当周峰值 $8.016T → 截至 11/11 当周 −$35.7B（零售 $3.11T / 机构 $4.87T），之后 Lipper 口径连续第 3 周流出；无证据显示流入股票
       asof: '2026-11-25'
@@ -522,11 +527,14 @@ nodes:
     - claim: 价量代理（finloop flows，自 10/20）：SPY/QQQ/XLK/SMH/GLD/IBIT/HYG 均「下跌+派发」；XLU、IWM、TLT「上涨+吸筹」；XLP 成交额 1.94x；反弹缩量（SPY
         日均成交额 11/20 当周 $60.2B → 本周 $33.5B）
       asof: '2026-12-02'
+    - claim: 新增供给是急迫卖方：Anthropic IPO 毛募资约 $91.6–93.5B（史上最大，11/24 破发）；10/29–11/4 一周 5 笔云厂债约 $66.9B
+      asof: '2026-11-24'
     triggers:
     - condition: 机构层拥挤未出清：FMS 现金 <4% 且做多半导体仍为第一拥挤交易
       status: warning
       last_checked: '2026-12-03'
-      note: 现金 3.6%、半导体 39% 居首（均为第二段冲击前读数）。12 月 FMS 现金 ≥4.5% 且半导体不再居首 → 撤销
+      note: 现金 3.6%、半导体 39% 居首（均为第二段冲击前读数）。统一出清确认标准：长仓层 12 月 FMS 科技净配置 ≤0 或现金 ≥4.5%；慢钱层同一数据商口径下 SMH+SOXX 或科技基金连续
+        ≥2 周净流出；两层至少满足一层，再叠加机会仓条件 ②
     - condition: 快钱加速撤离：GS Prime 美股连续 ≥3 周净卖，且 Lipper 全球股基单周流出 >$20B
       status: warning
       last_checked: '2026-12-03'
@@ -538,7 +546,7 @@ nodes:
     - condition: 主题资金撤离：比特币现货 ETF 与黄金 ETF 同月净流出（流动性收紧）
       status: warning
       last_checked: '2026-12-03'
-      note: 11 月两者同时流出；12 月 WGC 月报与 SoSoValue 月度数据复核
+      note: 比特币 ETF 11 月纪录流出已确认；黄金 ETF 11 月流出只有一周读数，待 WGC 11 月月报确认后才算两者同月流出
     open_questions:
     - q: 12 月 BofA FMS：机构层是否出清（现金 ≥4.5%、半导体不再居首、科技转为净低配）
       status: deferred
